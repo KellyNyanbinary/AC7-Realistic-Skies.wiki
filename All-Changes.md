@@ -218,6 +218,7 @@ Based on AIM-120D AMRAAM.
     LoadTime                    11        -> 12  
     LockonAngle                 32.5      -> 60  
     LockonRange                 45000     -> 300000  
+    TargetSelectionMidRange     100000    -> 500000
     HomingForesightAmount       N/A       -> 1  
     IgnitionInitialSpeed        N/A       -> 500  
 
@@ -235,6 +236,7 @@ Based on AIM-120D AMRAAM.
     LifeTime                    9         -> 40  
     LockonAngle                 32.5      -> 60  
     LockonRange                 45000     -> 300000  
+    TargetSelectionMidRange     100000    -> 500000
     IgnitionInitialSpeed        416.6667  -> 500  
     HomingForesightAmount       N/A       -> 1  
 
@@ -254,6 +256,7 @@ Based on AIM-120D AMRAAM.
     LoadTime                    18        -> 24  
     LockonAngle                 32.5      -> 60  
     LockonRange                 55000     -> 300000  
+    TargetSelectionMidRange     100000    -> 500000
     HomingForesightAmount       N/A       -> 1  
     IgnitionInitialSpeed        N/A       -> 500  
 
@@ -286,6 +289,7 @@ AIM-7 Sparrow on crack.
     LifeTime                    9         -> 40  
     LockonAngle                 27.5      -> 60  
     LockonRange                 50000     -> 350000  
+    TargetSelectionMidRange     100000    -> 500000
     HomingForesightAmount       N/A       -> 1  
     LoadTime                    N/A       -> 8  
 
@@ -302,6 +306,7 @@ Based on AIM-54 Phoenix and Meteor.
     LifeTime                    15        -> 40  
     LockonAngle                 27.5      -> 60  
     LockonRange                 50000     -> 400000  
+    TargetSelectionMidRange     100000    -> 500000
     HomingForesightAmount       N/A       -> 1  
 
 ### 4AGM
