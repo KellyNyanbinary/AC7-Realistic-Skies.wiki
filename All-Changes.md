@@ -63,7 +63,7 @@
     DistanceToFullyDisplay      6000      -> 15000  
 
 # Weapons
-## AI
+## AI Base
 ### MSL
 Based on Aim-9M Sidewinder. 
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
@@ -84,42 +84,6 @@ Based on Aim-9M Sidewinder.
     FCSVolleyRestInterval       10        -> 8
     FCSActivationDist           25000     -> 30000
     HomingForesightAmount       N/A       -> 1
-
-### MSL No Damage Variant
-Variation of MSL.
-Based on Aim-9M Sidewinder. 
-`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noDmg.uasset`
-
-    Damage                      0         -> 80
-
-### MSL X5_Hihoming Variant
-Variation of MSL.
-Based on Aim-9M Sidewinder. 
-`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_X5_Hihoming.uasset`
-    
-    InitialSpeed                1111.111  -> 500
-    HomingForesightAmount       0.3       -> 1
-
-### MSL X2 Variant
-Variation of MSL.
-Based on Aim-9M Sidewinder. 
-`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX2.uasset`
-    
-    Damage                      80        -> 160
-
-### MSL X3 Variant
-Variation of MSL.
-Based on Aim-9M Sidewinder. 
-`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX3.uasset`
-    
-    Damage                      120       -> 240
-
-### MSL X5 Variant
-Variation of MSL.
-Based on Aim-9M Sidewinder. 
-`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
-    
-    Damage                      200       -> 400
 
 ### SAM
 Based on 9K33 Osa. 
@@ -185,7 +149,63 @@ Based on main guns on ZSU-23-4 Shilka.
     FCSForesightAmount(0)       0.09      -> 1
     FCSActivationDist           22000     -> 30000
 
-## Player
+## VLS
+Based on S-300 9M96E2
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
+
+    MaxRotationAngle            55        -> 40
+    HomingReductionInCloud      0.3       -> 0
+    SpeedMaximum                13333.33  -> 10000
+    Acceleration                1527.778  -> 1500 
+    InitialSpeed                833.3334  -> 500  
+    Damage                      40        -> 80  
+    LifeTime                    9         -> 40  
+    LoadTime                    11        -> 5  
+    HomingForesightAmount       0.2       -> 1  
+    LockonRange                 42000     -> 300000
+    FCSVolleyTime               5         -> 2
+    FCSVolleyFireInterval       5         -> 2
+    FCSVolleyRestInterval       9         -> 5
+    FCSActivationDist           38000     -> 250000 
+
+## AI Variation
+### MSL No Damage Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noDmg.uasset`
+
+    Damage                      0         -> 80
+
+### MSL X5_Hihoming Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_X5_Hihoming.uasset`
+    
+    InitialSpeed                1111.111  -> 500
+    HomingForesightAmount       0.3       -> 1
+
+### MSL X2 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX2.uasset`
+    
+    Damage                      80        -> 160
+
+### MSL X3 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX3.uasset`
+    
+    Damage                      120       -> 240
+
+### MSL X5 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
+    
+    Damage                      200       -> 400
+
+## Player Base
 ### MSL
 Based on Aim-9M Sidewinder. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_msl_a0.uasset`
@@ -494,6 +514,7 @@ Based on M61 Vulcan cannon.
     LifeTime                    1.224     -> 3  
     LoadTime                    0.05      -> 0.01  
 
+## Player Variation
 ### Gun_x1 
 Variation of Gun for GSh-30-1. 
 Based on GSh-30-1. 
