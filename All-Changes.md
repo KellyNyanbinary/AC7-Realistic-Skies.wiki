@@ -1,6 +1,16 @@
 # AI
-## AIPlane_Pawn
+### AIPlane_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
+
+    bRegulateTick               N/A       -> False
+
+### AIGroundVehicle_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
+
+    bRegulateTick               N/A       -> False
+
+### AIShip_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
 
     bRegulateTick               N/A       -> False
 
@@ -55,6 +65,7 @@
 # Weapons
 ## AI
 ### MSL
+Based on Aim-9M Sidewinder. 
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
 
     MaxHomingAngle              60        -> 90
@@ -70,12 +81,113 @@
     LoadTime                    5         -> 8
     LockonRangeReductionInCloud 0.5       -> 0.2
     FCSAngleLimit               45        -> 90
+    FCSVolleyRestInterval       10        -> 8
     FCSActivationDist           25000     -> 30000
-    
+    HomingForesightAmount       N/A       -> 1
 
+### MSL No Damage Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noDmg.uasset`
+
+    Damage                      0         -> 80
+
+### MSL X5_Hihoming Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_X5_Hihoming.uasset`
+    
+    InitialSpeed                1111.111  -> 500
+    HomingForesightAmount       0.3       -> 1
+
+### MSL X2 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX2.uasset`
+    
+    Damage                      80        -> 160
+
+### MSL X3 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX3.uasset`
+    
+    Damage                      120       -> 240
+
+### MSL X5 Variant
+Variation of MSL.
+Based on Aim-9M Sidewinder. 
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
+    
+    Damage                      200       -> 400
+
+### SAM
+Based on 9K33 Osa. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
+
+    MaxHomingAngle              60        -> 90
+    MaxRotationAngle            15        -> 60
+    SpeedMaximum                8333.334  -> 10200
+    Acceleration                833.3334  -> 3000
+    InitialDropSpeed            5555.556  -> 0
+    InitialSpeed                1388.889  -> 1000
+    Damage                      40        -> 80
+    LifeTime                    10        -> 20
+    LockonRange                 35000     -> 30000
+    HomingForesightAmount       N/A       -> 1
+
+### Gun
+Based on M61 vulcan cannon. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun.uasset`
+
+    SpeedInitial                8333.334  -> 10500
+    Damage                      1         -> 10
+    LifeTime                    1.5       -> 3
+    MaxSpawnAngle               3         -> 0.6
+    FCSVolleyTime               1.5       -> 0.2
+    FCSVolleyFireInterval       0.15      -> 0.01
+    FCSVolleyRestInterval       1         -> 2
+
+### Gun No Damage Variant
+Based on M61 vulcan cannon. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_gun_noDmg.uasset`
+
+    Damage                      0         -> 10
+
+### AA Gun
+Based on main guns on ZSU-23-4 Shilka. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
+
+    SpeedInitial                4166.667  -> 9800
+    Damage                      1         -> 15
+    MaxSpawnAngle               3         -> 0.6
+    FCSVolleyTime               4.5       -> 2
+    FCSVolleyFireInterval       0.3       -> 0.015
+    FCSVolleyRestInterval       3         -> 5
+    FCSActivationDist           20000     -> 30000
+
+### AA Gun Emitter
+Based on main guns on ZSU-23-4 Shilka. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_emitter.uasset`
+
+    Damage                      1         -> 15
+    MaxSpawnAngle               12        -> 0.6
+    FCSForesightAmount(0)       0.09      -> 1
+    FCSActivationDist           20000     -> 30000
+
+### AA Gun Vessel Emitter
+Based on main guns on ZSU-23-4 Shilka. 
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_vessels_emitter.uasset`
+
+    Damage                      1         -> 15
+    LifeTime                    6.5       -> 6
+    MaxSpawnAngle               2         -> 0.6
+    FCSForesightAmount(0)       0.09      -> 1
+    FCSActivationDist           22000     -> 30000
 
 ## Player
 ### MSL
+Based on Aim-9M Sidewinder. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_msl_a0.uasset`
 
     SpeedMaximum                10833.33  -> 8500  
@@ -92,6 +204,7 @@
     MaxRotationAngle            N/A       -> 60  
 
 ### 4AAM
+Based on AIM-120D AMRAAM. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_4aam_a0.uasset`
 
     MaxRotationAngle            43.5      -> 40  
@@ -109,6 +222,7 @@
     IgnitionInitialSpeed        N/A       -> 500  
 
 ### 6AAM
+Based on AIM-120D AMRAAM. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_6aam_a0.uasset`
 
     MaxRotationAngle            38        -> 40  
@@ -125,6 +239,7 @@
     HomingForesightAmount       N/A       -> 1  
 
 ### 8AAM
+Based on AIM-120D AMRAAM. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_8aam_a0.uasset`
 
     MaxRotationAngle            35        -> 40  
@@ -143,6 +258,7 @@
     IgnitionInitialSpeed        N/A       -> 500  
 
 ### HCAA
+Modified AIM-9 Sidewinder. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hcaa_a0.uasset`
 
     MaxHomingAngle              70        -> 75  
@@ -157,6 +273,7 @@
     HomingForesightAmount       N/A       -> 1  
 
 ### HVAA
+AIM-7 Sparrow on crack. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hvaa_a0.uasset`
 
     MaxHomingAngle              65        -> 60  
@@ -173,6 +290,7 @@
     LoadTime                    N/A       -> 8  
 
 ### LAAM
+Based on AIM-54 Phoenix and Meteor. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_laam_a0.uasset`
 
     MaxHomingAngle              70        -> 60  
@@ -187,6 +305,7 @@
     HomingForesightAmount       N/A       -> 1  
 
 ### 4AGM
+Based on Maverick. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_4agm_a0.uasset`
 
     MaxHomingAngle              120       -> 90  
@@ -198,6 +317,7 @@
     LockonRange                 35000     -> 40000  
 
 ### 8AGM
+Based on SPEAR 3 and Brimstone. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_8agm_a0.uasset`
 
     MaxHomingAngle              120       -> 90  
@@ -210,6 +330,7 @@
     LockonRange                 40000     -> 100000  
 
 ### LACM
+Based on Storm Shadow / SCALP. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lacm_f0.uasset`
 
     MaxRotationAngle            45        -> 30  
@@ -224,6 +345,7 @@
     LockonAngle                 N/A       -> 120  
 
 ### LAGM
+Based on AGM-88 HARM. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lagm_a0.uasset`
 
     MaxRotationAngle            45        -> 30  
@@ -239,6 +361,7 @@
     LockonRange                 65000     -> 300000  
 
 ### LASM
+Based on AGM-84 Harpoon and Kh-31. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lasm_a0.uasset`
 
     MaxRotationAngle            45        -> 30  
@@ -357,6 +480,7 @@
     HomingForesightAmount       N/A       -> 1  
 
 ### Gun
+Based on M61 Vulcan cannon. 
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gun_x0.uasset`
 
     EffectiveTime               1.08      -> 2  
@@ -365,20 +489,26 @@
     LifeTime                    1.224     -> 3  
     LoadTime                    0.05      -> 0.01  
 
-### Gun_x1
+### Gun_x1 
+Variation of Gun for GSh-30-1. 
+Based on GSh-30-1. 
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x1.uasset`
 
     SpeedInitial                N/A       -> 9000  
     Damage                      15        -> 35  
     LoadTime                    0.15      -> 0.0333  
 
-### Gun_x2
+### Gun_x2 
+Variation of Gun for GAU-8 Avenger. 
+Based on GAU-8 Avenger. 
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x2.uasset`
 
     Damage                      7.5       -> 40  
     LoadTime                    N/A       -> 0.015  
 
-### Gun_35 (Copy of Gun_x2) (Broken)
+### Gun_35 (Copy of Gun_x2) (Broken) 
+Variation of Gun for GAU-22. 
+Based on GAU-22. 
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_35.uasset`
 
     Import Data
