@@ -1,0 +1,1 @@
+# Welcome to the Ace Combat 7: Realistic Skies wiki!
