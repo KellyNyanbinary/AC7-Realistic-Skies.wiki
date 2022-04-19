@@ -2,44 +2,44 @@
 `Nimbus\Content\Information\AntiPlayerStealthDataTable.uasset`
 
     Lv0  
-    DistanceToStartDisplaying    15000     -> 60000  
-    DistanceToFullyDisplay       15000     -> 60000  
+    DistanceToStartDisplaying    15000     -> 50000  
+    DistanceToFullyDisplay       15000     -> 50000  
 
     Lv1  
-    DistanceToStartDisplaying    14250     -> 56000  
-    DistanceToFullyDisplay       12750     -> 51000  
+    DistanceToStartDisplaying    14250     -> 47000  
+    DistanceToFullyDisplay       12750     -> 42000  
 
     Lv2  
-    DistanceToStartDisplaying    13500     -> 52000  
-    DistanceToFullyDisplay       12000     -> 47000  
+    DistanceToStartDisplaying    13500     -> 44000  
+    DistanceToFullyDisplay       12000     -> 39000  
 
     Lv3  
-    DistanceToStartDisplaying    12750     -> 48000  
-    DistanceToFullyDisplay       11250     -> 43000  
+    DistanceToStartDisplaying    12750     -> 41000  
+    DistanceToFullyDisplay       11250     -> 36000  
 
     Lv4  
-    DistanceToStartDisplaying    12000     -> 44000  
-    DistanceToFullyDisplay       10500     -> 39000  
+    DistanceToStartDisplaying    12000     -> 38000  
+    DistanceToFullyDisplay       10500     -> 33000  
 
     Lv5  
-    DistanceToStartDisplaying    11250     -> 40000  
-    DistanceToFullyDisplay       9750      -> 35000  
+    DistanceToStartDisplaying    11250     -> 35000  
+    DistanceToFullyDisplay       9750      -> 30000  
 
     Lv6  
-    DistanceToStartDisplaying    10500     -> 36000  
-    DistanceToFullyDisplay       9000      -> 31000  
+    DistanceToStartDisplaying    10500     -> 32000  
+    DistanceToFullyDisplay       9000      -> 27000  
 
     Lv7  
-    DistanceToStartDisplaying    9750      -> 32000  
-    DistanceToFullyDisplay       8250      -> 27000  
+    DistanceToStartDisplaying    9750      -> 29000  
+    DistanceToFullyDisplay       8250      -> 24000  
 
     Lv8  
-    DistanceToStartDisplaying    9000      -> 28000  
-    DistanceToFullyDisplay       7500      -> 23000  
+    DistanceToStartDisplaying    9000      -> 26000  
+    DistanceToFullyDisplay       7500      -> 21000  
 
     Lv9  
-    DistanceToStartDisplaying    8250      -> 24000  
-    DistanceToFullyDisplay       6750      -> 19000  
+    DistanceToStartDisplaying    8250      -> 23000  
+    DistanceToFullyDisplay       6750      -> 18000  
 
     Lv10  
     DistanceToStartDisplaying    7500      -> 20000  
