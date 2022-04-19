@@ -89,6 +89,7 @@ Based on main guns on ZSU-23-4 Shilka.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
 
+    OmnidirectionalDuration      3.3       -> 5
     MaxRotationAngle             55        -> 40
     HomingReductionInCloud       0.3       -> 0
     SpeedMaximum                 13333.33  -> 10000
@@ -98,14 +99,13 @@ Based on S-300 9M96E2.
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 5  
-    HomingForesightAmount        0.2       -> 1
+    HomingForesightAmount        0.2       -> 0.8
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 2
     FCSVolleyRestInterval        9         -> 1
     FCSActivationDist            38000     -> 250000 
-    TickDistanceUU               N/A       -> 500000
-    FullEffectDistanceUU         N/A       -> 600000
+    FullEffectDistanceUU         N/A       -> 500000
 
 ### VLS 2
 Based on S-300 9M96E2.  
@@ -113,9 +113,8 @@ Based on S-300 9M96E2.
     
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
-    MaxRotationAngle             43        -> 30
+    MaxRotationAngle             43        -> 60
     Acceleration                 1111.111  -> N/A
-    LoadTime                     13        -> 1
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
 
