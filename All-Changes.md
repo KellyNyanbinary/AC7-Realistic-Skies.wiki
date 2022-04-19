@@ -6,19 +6,19 @@
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
     Fire Control System
-    EnemySearchLockRadius        30000     -> 250000
-    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
-    EnemySearchLossRadius        35000     -> 300000
-    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
 ##### common_gors_3r14 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
 
     Fire Control System
-    EnemySearchLockRadius        30000     -> 250000
-    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
-    EnemySearchLossRadius        35000     -> 300000
-    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
 #### krov
 ##### common_krov_3k95 
@@ -58,6 +58,20 @@
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+
+## Difficulty 
+### WpnConfig
+#### WpnPilotRankConfig
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WpnPilotRankConfig.uasset`
+
+    3
+    FCSForesightAmount          1.05       -> 1
+
+    4
+    FCSForesightAmount          1.1        -> 1
+    
+    5
+    FCSForesightAmount          1.1        -> 1
 
 ## Pawn
 ### AIAlicornHatch_Pawn
@@ -461,7 +475,7 @@ Based on S-300 9M96E2.
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 5  
-    HomingForesightAmount        0.2       -> 0.8
+    HomingForesightAmount        0.2       -> 1
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 2
@@ -474,13 +488,13 @@ Based on S-300 9M96E2.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
     
-    FullEffectDistanceUU         500       -> 600000
-    MaxHomingAngle               75        -> 90
-    MaxRotationAngle             43        -> 40
-    Acceleration                 1111.111  -> 1000 
-    Damage                       40        -> 80  
-    LifeTime                     9         -> 40  
-    LoadTime                     13        -> 1 
+    FullEffectDistanceUU         500       -> N/A
+    MaxHomingAngle               75        -> N/A
+    MaxRotationAngle             43        -> 30
+    Acceleration                 1111.111  -> N/A
+    LoadTime                     13        -> 1
+    LockonRange                  N/A       -> 160000
+    FCSActivationDist            N/A       -> 150000 
 
 ### Variation
 #### MSL No Damage
