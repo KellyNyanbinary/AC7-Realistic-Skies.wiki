@@ -70,6 +70,31 @@
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
 # Difficulty 
+## FlrConfig 
+### AI_Flr_Config
+`Nimbus\Content\Blueprint\AI\Difficulty\FlrConfig\AI_Flr_Config.uasset`
+
+    1
+    ReloadTime                   15        -> 1
+    MaxCount                     1         -> 2
+    Delay                        0.8       -> 0.5
+    2
+    ReloadTime                   15        -> 1
+    MaxCount                     1         -> 2
+    Delay                        0.8       -> 0.5
+    3
+    ReloadTime                   15        -> 1
+    MaxCount                     1         -> 2
+    Delay                        0.8       -> 0.5
+    4
+    ReloadTime                   15        -> 1
+    MaxCount                     1         -> 2
+    Delay                        0.8       -> 0.5
+    5
+    ReloadTime                   15        -> 1
+    MaxCount                     1         -> 2
+    Delay                        0.8       -> 0.5
+
 ## WpnConfig
 ### WpnPilotRankConfig
 `Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WpnPilotRankConfig.uasset`
