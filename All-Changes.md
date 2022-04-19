@@ -1,5 +1,14 @@
 # AI
 ## Pawn
+### AIAlicornHatch_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
+
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
 ### AIDummy_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
 
@@ -7,6 +16,24 @@
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
     EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+### AIHeli_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIHeli_Pawn.uasset`
+
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+### AIMapObj_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIMapObj_Pawn.uasset`
+
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
     bRegulateTick                N/A       -> False
 
 ### AIPlane_Pawn
