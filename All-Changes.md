@@ -398,6 +398,20 @@ Based on S-300 9M96E2.
     FCSVolleyFireInterval        5         -> 2
     FCSVolleyRestInterval        9         -> 5
     FCSActivationDist            38000     -> 250000 
+    TickDistanceUU               N/A       -> 500000
+    FullEffectDistanceUU         N/A       -> 600000
+
+#### VLS 2
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
+    
+    FullEffectDistanceUU         500       -> 600000
+    MaxHomingAngle               75        -> 90
+    MaxRotationAngle             43        -> 40
+    Acceleration                 1111.111  -> 1000 
+    Damage                       40        -> 80  
+    LifeTime                     9         -> 40  
+    LoadTime                     13        -> 5  
 
 ### Variation
 #### MSL No Damage
@@ -435,6 +449,18 @@ Based on Aim-9M Sidewinder.
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
     
     Damage                       200       -> 400
+
+#### VLS Mission 11
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls.uasset`
+    
+    LoadTime                     20        -> 5  
+
+#### VLS 2 Mission 11
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls_2.uasset`
+    
+    LoadTime                     20        -> 5  
 
 ## Player
 ### Base
