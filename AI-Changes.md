@@ -1,0 +1,165 @@
+# Actors
+## Vessel 
+### Gors
+#### common_gors_3k96 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+
+#### common_gors_3r14 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+
+### krov
+#### common_krov_3k95 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+#### common_krov_s300fm
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+### kuzn
+#### common_kuzn_ak630
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
+
+    Import Data
+    /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0) | wp_gun_AAGun_C(0) | -58 | Default__wp_gun_AAGun_C(0)
+    /Script/CoreUObject(0)                          | Package(0)        | 0   | /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0)
+
+    Fire Control System
+    Weapon1                      -2        -> -58
+
+### slav
+#### common_slav_s300f
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+### udal
+#### common_udal_3k95
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+
+# Difficulty 
+## WpnConfig
+### WpnPilotRankConfig
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WpnPilotRankConfig.uasset`
+
+    3
+    FCSForesightAmount          1.05       -> 1
+
+    4
+    FCSForesightAmount          1.1        -> 1
+    
+    5
+    FCSForesightAmount          1.1        -> 1
+
+# Pawn
+## AIAlicornHatch_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AIDummy_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AIHeli_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIHeli_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AIMapObj_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIMapObj_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AIPlane_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
+
+    Fire Control System
+    bRegulateTick                N/A       -> False
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+
+## AIGroundVehicle_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AIShip_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
+## AITurret_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AITurret_Pawn.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
