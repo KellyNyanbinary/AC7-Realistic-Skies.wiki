@@ -1,8 +1,69 @@
 # AI
+## Actors
+### Vessel 
+#### Gors
+##### common_gors_3k96 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+##### common_gors_3r14 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+#### krov
+##### common_krov_3k95 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+##### common_krov_s300fm
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+#### slav
+##### common_slav_s300f
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> 250000
+    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
+    EnemySearchLossRadius        35000     -> 300000
+    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+
+#### udal
+##### common_udal_3k95
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+
 ## Pawn
 ### AIAlicornHatch_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -12,6 +73,7 @@
 ### AIDummy_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -21,6 +83,7 @@
 ### AIHeli_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIHeli_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -30,6 +93,7 @@
 ### AIMapObj_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIMapObj_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -39,6 +103,7 @@
 ### AIPlane_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
 
+    Fire Control System
     bRegulateTick                N/A       -> False
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
@@ -48,6 +113,7 @@
 ### AIGroundVehicle_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -57,6 +123,7 @@
 ### AIShip_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -66,6 +133,7 @@
 ### AITurret_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AITurret_Pawn.uasset`
 
+    Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -388,15 +456,16 @@ Based on S-300 9M96E2.
     HomingReductionInCloud       0.3       -> 0
     SpeedMaximum                 13333.33  -> 10000
     Acceleration                 1527.778  -> 1500 
+    DistanceFromTargetSquared    8.1E+07   -> 9E+10
     InitialSpeed                 833.3334  -> 500  
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 5  
-    HomingForesightAmount        0.2       -> 1  
+    HomingForesightAmount        0.2       -> 0.8
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 2
-    FCSVolleyRestInterval        9         -> 5
+    FCSVolleyRestInterval        9         -> 1
     FCSActivationDist            38000     -> 250000 
     TickDistanceUU               N/A       -> 500000
     FullEffectDistanceUU         N/A       -> 600000
@@ -411,7 +480,7 @@ Based on S-300 9M96E2.
     Acceleration                 1111.111  -> 1000 
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
-    LoadTime                     13        -> 5  
+    LoadTime                     13        -> 1 
 
 ### Variation
 #### MSL No Damage
@@ -454,13 +523,13 @@ Based on Aim-9M Sidewinder.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls.uasset`
     
-    LoadTime                     20        -> 5  
+    LoadTime                     20        -> N/A
 
 #### VLS 2 Mission 11
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls_2.uasset`
     
-    LoadTime                     20        -> 5  
+    LoadTime                     20        -> N/A
 
 ## Player
 ### Base
