@@ -1,64 +1,19 @@
 # AI
-## Actors 
-### Vessel 
-#### Gors
-##### common_gors_3k96
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
-##### common_gors_3r14
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
-#### krov
-##### common_krov_3k95
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
-##### common_krov_s300fm
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
-#### slav
-##### common_slav_s300f
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
-#### udal
-##### common_udal_3k95
-`Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
-
-    EnemySearchLockRadius        30000     -> 300000
-    EnemySearchLockRadiusSquared 9E+08     -> 9E+10
-    EnemySearchLossRadius        35000     -> 350000
-    EnemySearchLockRadiusSquared 1.225E+09 -> 1.225E+11
-
 ## Pawn
+### AIDummy_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
+
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
+    bRegulateTick                N/A       -> False
+
 ### AIPlane_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
 
     bRegulateTick                N/A       -> False
-    EnemySearchLockRadius        N/A       -> 5000000
+    EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
     EnemySearchLockRadiusSquared N/A       -> 3.6E+11
@@ -66,19 +21,19 @@
 ### AIGroundVehicle_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
 
-    EnemySearchLockRadius        40000     -> 400000
-    EnemySearchLockRadiusSquared 1.6E+09   -> 1.6E+11
-    EnemySearchLossRadius        45000     -> 450000
-    EnemySearchLockRadiusSquared 2.025E+09 -> 2.025E+11
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
     bRegulateTick                N/A       -> False
 
 ### AIShip_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
 
-    EnemySearchLockRadius        40000     -> 400000
-    EnemySearchLockRadiusSquared 1.6E+09   -> 1.6E+11
-    EnemySearchLossRadius        45000     -> 450000
-    EnemySearchLockRadiusSquared 2.025E+09 -> 2.025E+11
+    EnemySearchLockRadius        40000     -> 500000
+    EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
+    EnemySearchLossRadius        45000     -> 600000
+    EnemySearchLockRadiusSquared 2.025E+09 -> 3.6E+11
     bRegulateTick                N/A       -> False
 
 ### AITurret_Pawn
@@ -639,7 +594,7 @@ Based on AGM-88 HARM.
 Based on AGM-84 Harpoon and Kh-31.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lasm_a0.uasset`
 
-    ReducedHomingDuration        2.1       -> 1  
+    ReducedHomingDuration        2.1       -> 0
     ReducedHomingRotationAngle   10        -> 15  
     SpeedMaximum                 16666.67  -> 5000  
     Acceleration                 2777.778  -> 1000  
