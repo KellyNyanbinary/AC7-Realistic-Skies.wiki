@@ -58,6 +58,10 @@
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
 
     bRegulateTick                N/A       -> False
+    EnemySearchLockRadius        N/A       -> 5000000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
 
 ### AIGroundVehicle_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
@@ -75,6 +79,15 @@
     EnemySearchLockRadiusSquared 1.6E+09   -> 1.6E+11
     EnemySearchLossRadius        45000     -> 450000
     EnemySearchLockRadiusSquared 2.025E+09 -> 2.025E+11
+    bRegulateTick                N/A       -> False
+
+### AITurret_Pawn
+`Nimbus\Content\Blueprint\AI\Pawn\AITurret_Pawn.uasset`
+
+    EnemySearchLockRadius        N/A       -> 500000
+    EnemySearchLockRadiusSquared N/A       -> 2.5E+11
+    EnemySearchLossRadius        N/A       -> 600000
+    EnemySearchLockRadiusSquared N/A       -> 3.6E+11
     bRegulateTick                N/A       -> False
 
 # Information
@@ -626,7 +639,6 @@ Based on AGM-88 HARM.
 Based on AGM-84 Harpoon and Kh-31.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lasm_a0.uasset`
 
-    MaxRotationAngle             45        -> 30  
     ReducedHomingDuration        2.1       -> 1  
     ReducedHomingRotationAngle   10        -> 15  
     SpeedMaximum                 16666.67  -> 5000  
