@@ -26,7 +26,7 @@ Based on Aim-9M Sidewinder.
 Based on Aim-9M Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_msl.uasset`
 
-    Damage                       N/A       -> 400
+    Damage                       N/A       -> 800
 
 ### SAM
 Based on 9K33 Osa.  
@@ -59,7 +59,7 @@ Based on M61 vulcan cannon.
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_gun.uasset`
 
-    Damage                       N/A       -> 50
+    Damage                       N/A       -> 80
 
 ### AA Gun
 Based on main guns on ZSU-23-4 Shilka.  
@@ -112,7 +112,7 @@ Based on S-300 9M96E2.
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
-    FullEffectDistanceUU         N/A       -> 500000
+    FullEffectDistanceUU         N/A       -> 500
 
 ### VLS 2
 Based on S-300 9M96E2.  
@@ -165,6 +165,13 @@ Based on Aim-9M Sidewinder.
 Variation of MSL.  
 Based on Aim-9M Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
+    
+    Damage                       200       -> N/A
+
+### MSL X10
+Variation of MSL.  
+Based on Aim-9M Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX10.uasset`
     
     Damage                       200       -> N/A
 
