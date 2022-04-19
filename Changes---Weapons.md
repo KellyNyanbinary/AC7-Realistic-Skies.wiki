@@ -173,7 +173,7 @@ Variation of MSL.
 Based on Aim-9M Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX10.uasset`
     
-    Damage                       200       -> N/A
+    Damage                       400       -> N/A
 
 ### Gun No Damage
 Variation of Gun.  
