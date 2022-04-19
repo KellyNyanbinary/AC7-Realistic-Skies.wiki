@@ -59,7 +59,7 @@ Based on M61 vulcan cannon.
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_gun.uasset`
 
-    Damage                       N/A       -> 80
+    Damage                       N/A       -> 100
 
 ### AA Gun
 Based on main guns on ZSU-23-4 Shilka.  
@@ -130,7 +130,7 @@ Based on S-300 9M96E2.
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_gun_noDmg.uasset`
 
-    Damage                       0         -> 50
+    Damage                       0         -> N/A
 
 ### MSL No Damage
 Variation of MSL.  
