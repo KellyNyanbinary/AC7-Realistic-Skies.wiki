@@ -39,6 +39,17 @@
     EnemySearchLossRadius        35000     -> 300000
     EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
 
+#### kuzn
+##### common_kuzn_ak630
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
+
+    Import Data
+    /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0) | wp_gun_AAGun_C(0) | -58 | Default__wp_gun_AAGun_C(0)
+    /Script/CoreUObject(0)                          | Package(0)        | 0   | /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0)
+
+    Fire Control System
+    Weapon1                      -2        -> -58
+
 #### slav
 ##### common_slav_s300f
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
