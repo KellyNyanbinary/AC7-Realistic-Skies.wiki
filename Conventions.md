@@ -1,6 +1,6 @@
-The weapon range is ⅕ of real life. 
-The weapon capacity is 10x hardpoints… mostly 
-The weapon load limit is the same as hardpoints… mostly  
+The weapon range is ⅕ of real life.  
+The weapon capacity is 10x hardpoints… mostly.  
+The weapon load limit is the same as hardpoints… mostly.  
 
 Weapon maneuverability (rotation angle): 
 * Long-range: 30
