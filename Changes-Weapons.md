@@ -92,7 +92,6 @@ Based on main guns on ZSU-23-4 Shilka.
 
     DamageStartDelaySeconds      2.5       -> 1
     DamageIntervalSeconds        2.5       -> 0.5
-    DamageAreaLengthMeters       1800      -> 3000
     Damage                       1         -> 15
     LifeTime                     6.5       -> 4
     MaxSpawnAngle                2         -> 0.6
