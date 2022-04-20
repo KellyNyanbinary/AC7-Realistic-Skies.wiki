@@ -99,8 +99,8 @@ Based on S-300 9M96E2.
     OmnidirectionalDuration      3.3       -> 5
     MaxRotationAngle             55        -> 40
     HomingReductionInCloud       0.3       -> 0
-    SpeedMaximum                 13333.33  -> 100000
-    Acceleration                 1527.778  -> 1500 
+    SpeedMaximum                 13333.33  -> 10000
+    Acceleration                 1527.778  -> 2000 
     DistanceFromTargetSquared    8.1E+07   -> 8.1E+07
     InitialSpeed                 833.3334  -> 500  
     Damage                       40        -> 80  
