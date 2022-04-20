@@ -43,12 +43,24 @@
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
 
     Import Data
-    /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0) | wp_gun_AAGun_C(0)          | -59 | Default__wp_gun_AAGun_C(0)
-    /Script/Engine(0)                               | BlueprintGeneratedClass(0) | -59 | wp_gun_AAGun_C(0)
-    /Script/CoreUObject(0)                          | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0)
+    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
+    /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_gun_ciws_C(0)
+    /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+
+    Fire Control System
+    Weapon2                      N/A       -> -58
+
+#### common_kuzn_kashtan
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_kashtan.uasset`
+
+    Import Data
+    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
+    /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
+    /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
 
     Fire Control System
     Weapon1                      -5        -> -58
+    Weapon2                      N/A       -> -5
 
 ### Slava-Class (Cruiser)
 #### common_slav_s300f
