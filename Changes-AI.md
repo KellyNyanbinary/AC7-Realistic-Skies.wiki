@@ -54,6 +54,8 @@
     /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
     /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
     /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+    
+    ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
 
     Fire Control System
     EnemySearchLockRadius        30000     -> N/A
