@@ -76,9 +76,13 @@ Based on main guns on ZSU-23-4 Shilka.
 ### AA Gun Emitter
 Based on main guns on ZSU-23-4 Shilka.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_emitter.uasset`
-
+    
+    DamageStartDelaySeconds      2.5       -> 1
+    DamageIntervalSeconds        2.5       -> 0.5
     Damage                       1         -> 15
+    LifeTime                     6         -> 4
     MaxSpawnAngle                12        -> 0.6
+    FCSVolleyRestInterval        9         -> 5
     FCSForesightAmount           0.09      -> 1
     FCSActivationDist            20000     -> 30000
 
@@ -86,9 +90,13 @@ Based on main guns on ZSU-23-4 Shilka.
 Based on main guns on ZSU-23-4 Shilka.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_vessels_emitter.uasset`
 
+    DamageStartDelaySeconds      2.5       -> 1
+    DamageIntervalSeconds        2.5       -> 0.5
+    DamageAreaLengthMeters       1800      -> 3000
     Damage                       1         -> 15
-    LifeTime                     6.5       -> 6
+    LifeTime                     6.5       -> 4
     MaxSpawnAngle                2         -> 0.6
+    FCSVolleyRestInterval        6         -> 5
     FCSForesightAmount           0.09      -> 1
     FCSActivationDist            22000     -> 30000
 
