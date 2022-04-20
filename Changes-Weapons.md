@@ -97,7 +97,7 @@ Based on Kashtan.
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ciws.uasset`
     
     InterceptDistanceSquared     2.1025E+08-> 9E+10
-    LifeTime                     5         -> 6
+    LifeTime                     5         -> 4
     LoadTime                     5         -> 0.1
     FCSForesightAmount           0.09      -> 1
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
