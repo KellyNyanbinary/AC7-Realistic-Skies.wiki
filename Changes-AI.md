@@ -59,6 +59,11 @@
     /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
 
     Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+    EnemySearchType(0)	                   -> N/A
     Weapon1                      -5        -> -58
     Weapon2                      N/A       -> -5
 
