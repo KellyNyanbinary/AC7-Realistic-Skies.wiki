@@ -4,16 +4,16 @@ The weapon load limit is the same as hardpoints… mostly
 Weapon maneuverability (rotation angle): 
 * Long-range: 30
 * Medium-range 40
-* Short-range: 60
+* Short-range: 60  
 Homing angle: 
 * Radar: 60
 * Infrared: 90
 * Laser: 90
-* Non-laser A2G (Radar/GPS): 120
+* Non-laser A2G (Radar/GPS): 120  
 Lockon angle: 
 * Radar: 60
 * Infrared: 90
 * Laser: 45
-* GPS: 120
+* GPS: 120  
 Mach 1 ~= 340 m/s
 4 s per air-to-air missile load
