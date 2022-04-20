@@ -92,6 +92,26 @@ Based on main guns on ZSU-23-4 Shilka.
     FCSForesightAmount           0.09      -> 1
     FCSActivationDist            22000     -> 30000
 
+### CIWS
+Based on Kashtan.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ciws.uasset`
+    
+    InterceptDistanceSquared     2.1025E+08-> 9E+10
+    LifeTime                     5         -> 6
+    LoadTime                     5         -> 0.1
+    FCSForesightAmount           0.09      -> 1
+    SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
+    Damage                       N/A       -> 35
+
+### Artillery Vessel
+Based on AK130.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_artillery_vesselgun.uasset`
+
+    Damage                       40        -> 80
+    LoadTime                     5         -> 1
+    FCSActivationTime            100       -> 5
+    FCSVolleyRestInterval        6.5       -> 1
+
 ### VLS
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
