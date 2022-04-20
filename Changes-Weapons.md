@@ -108,8 +108,9 @@ Based on Kashtan.
     LifeTime                     5         -> 4
     LoadTime                     5         -> 0.1
     FCSForesightAmount           0.09      -> 1
+    FCSActivationDist            80000     -> 40000
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
-    Damage                       N/A       -> 35
+    Damage                       N/A       -> 5
 
 ### Artillery Vessel
 Based on AK130.  
