@@ -68,37 +68,35 @@ Based on main guns on ZSU-23-4 Shilka.
     SpeedInitial                 4166.667  -> 9800
     Damage                       1         -> 15
     MaxSpawnAngle                3         -> 0.6
+    FCSActivationTime            1         -> 0.5
     FCSVolleyTime                4.5       -> 2
     FCSVolleyFireInterval        0.3       -> 0.015
-    FCSVolleyRestInterval        3         -> 5
+    FCSVolleyRestInterval        3         -> 2
     FCSActivationDist            20000     -> 30000
 
 ### AA Gun Emitter
 Based on main guns on ZSU-23-4 Shilka.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_emitter.uasset`
     
-    DamageStartDelaySeconds      2.5       -> 1
-    DamageIntervalSeconds        2.5       -> 0.5
-    Damage                       1         -> 15
-    LifeTime                     6         -> 4
-    MaxSpawnAngle                12        -> 0.6
-    FCSVolleyRestInterval        9         -> 5
-    FCSForesightAmount           0.09      -> 1
-    FCSActivationDist            20000     -> 30000
+Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`  
+
+    Export Information
+    3                            wp_gun_AAGun_C(0) -> wp_gun_AAGun_emitter_C(0)
+    4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_emitter_C(0) 
 
 ### AA Gun Vessel Emitter
-Based on main guns on ZSU-23-4 Shilka.  
+Based on AK-630.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun_vessels_emitter.uasset`
 
-    DamageStartDelaySeconds      2.5       -> 1
-    DamageIntervalSeconds        2.5       -> 0.5
-    Damage                       1         -> 15
-    LifeTime                     6.5       -> 4
-    MaxSpawnAngle                2         -> 0.6
-    FCSVolleyRestInterval        6         -> 5
-    FCSForesightAmount           0.09      -> 1
-    FCSActivationDist            22000     -> 30000
+Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`  
 
+    Export Information
+    3                            wp_gun_AAGun_C(0) -> wp_gun_AAGun_vessels_emitter_C(0)
+    4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
+
+    Damage                       15        -> 30
+    FCSVolleyFireInterval        0.015     -> 0.01
+    
 ### CIWS
 Based on Kashtan.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ciws.uasset`
@@ -110,6 +108,8 @@ Based on Kashtan.
     FCSActivationDist            80000     -> 40000
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
     Damage                       N/A       -> 5
+    DamageStartDelaySeconds      2.5       -> 1
+    DamageIntervalSeconds        2.5       -> 0.5
 
 ### Artillery Vessel
 Based on AK130.  
