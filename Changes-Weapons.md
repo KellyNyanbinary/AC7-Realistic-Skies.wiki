@@ -99,9 +99,9 @@ Based on S-300 9M96E2.
     OmnidirectionalDuration      3.3       -> 5
     MaxRotationAngle             55        -> 40
     HomingReductionInCloud       0.3       -> 0
-    SpeedMaximum                 13333.33  -> 10000
+    SpeedMaximum                 13333.33  -> 100000
     Acceleration                 1527.778  -> 1500 
-    DistanceFromTargetSquared    8.1E+07   -> N/A
+    DistanceFromTargetSquared    8.1E+07   -> 8.1E+07
     InitialSpeed                 833.3334  -> 500  
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
@@ -112,7 +112,6 @@ Based on S-300 9M96E2.
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
-    FullEffectDistanceUU         N/A       -> N/A
     TickDistanceUU               N/A       -> 500000
 
 ### VLS 2
