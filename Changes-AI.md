@@ -75,22 +75,27 @@
 `Nimbus\Content\Blueprint\AI\Difficulty\FlrConfig\AI_Flr_Config.uasset`
 
     1
+    EffectiveRange               1000      -> 10000
     ReloadTime                   15        -> 1
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
     2
+    EffectiveRange               1000      -> 10000
     ReloadTime                   15        -> 1
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
     3
+    EffectiveRange               1000      -> 10000
     ReloadTime                   15        -> 1
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
     4
+    EffectiveRange               1000      -> 10000
     ReloadTime                   15        -> 1
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
     5
+    EffectiveRange               1000      -> 10000
     ReloadTime                   15        -> 1
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
