@@ -1,6 +1,6 @@
 # Actors
 ## Vessel 
-### Gors
+### Admiral Gorshkov-class (Aegis)
 #### common_gors_3k96 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
@@ -19,47 +19,48 @@
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### krov
+### Kirov-class (Battlecruiser)
 #### common_krov_3k95 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
 
     Fire Control System
-    EnemySearchLockRadius        30000     -> 250000
-    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
-    EnemySearchLossRadius        35000     -> 300000
-    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
 #### common_krov_s300fm
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
 
     Fire Control System
-    EnemySearchLockRadius        30000     -> 250000
-    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
-    EnemySearchLossRadius        35000     -> 300000
-    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### kuzn
+### Kuznetsov-Class (Aircraft carrier)
 #### common_kuzn_ak630
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
 
     Import Data
-    /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0) | wp_gun_AAGun_C(0) | -58 | Default__wp_gun_AAGun_C(0)
-    /Script/CoreUObject(0)                          | Package(0)        | 0   | /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0)
+    /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0) | wp_gun_AAGun_C(0)          | -59 | Default__wp_gun_AAGun_C(0)
+    /Script/Engine(0)                               | BlueprintGeneratedClass(0) | -59 | wp_gun_AAGun_C(0)
+    /Script/CoreUObject(0)                          | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_gun_AAGun(0)
 
     Fire Control System
-    Weapon1                      -2        -> -58
+    Weapon1                      -5        -> -58
 
-### slav
+### Slava-Class (Cruiser)
 #### common_slav_s300f
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
 
     Fire Control System
-    EnemySearchLockRadius        30000     -> 250000
-    EnemySearchLockRadiusSquared 9E+8      -> 6.25E+10
-    EnemySearchLossRadius        35000     -> 300000
-    EnemySearchLossRadiusSquared 1.225E+09 -> 9E+10
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### udal
+### Udaloy-class (Destroyer)
 #### common_udal_3k95
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
 
