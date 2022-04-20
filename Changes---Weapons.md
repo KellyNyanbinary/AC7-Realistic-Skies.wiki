@@ -105,14 +105,15 @@ Based on S-300 9M96E2.
     InitialSpeed                 833.3334  -> 500  
     Damage                       40        -> 80  
     LifeTime                     9         -> 40  
-    LoadTime                     11        -> 5  
+    LoadTime                     11        -> 1
     HomingForesightAmount        0.2       -> 1
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
-    FullEffectDistanceUU         N/A       -> 100000
+    FullEffectDistanceUU         N/A       -> N/A
+    TickDistanceUU               N/A       -> 500000
 
 ### VLS 2
 Based on S-300 9M96E2.  
