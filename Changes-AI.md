@@ -47,9 +47,6 @@
     /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_gun_ciws_C(0)
     /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
 
-    Fire Control System
-    Weapon2                      N/A       -> -58
-
 #### common_kuzn_kashtan
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_kashtan.uasset`
 
