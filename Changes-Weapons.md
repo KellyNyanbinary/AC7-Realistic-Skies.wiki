@@ -75,7 +75,7 @@ Based on main guns on ZSU-23-4 Shilka.
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
 
     SpeedInitial                 4166.667  -> 9800
-    Damage                       1         -> 15
+    Damage                       1         -> 10
     MaxSpawnAngle                3         -> 0.6
     FCSActivationTime            1         -> 0.5
     FCSVolleyTime                4.5       -> 2
@@ -105,7 +105,6 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
     4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
 
     Damage                       15        -> 30
-    FCSVolleyFireInterval        0.015     -> 0.01
     
 ### CIWS
 Based on Kashtan.  
