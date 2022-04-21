@@ -289,7 +289,7 @@ Based on S-300 9M96E2.
     
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls.uasset` 
 
-    Export Date
+    Export Information
     1                            ms11_wp_vls_C(0) -> wp_ex02_vls_normal_C(0)
     2                            Default__ms11_wp_vls_C(0) -> Default__wp_ex02_vls_normal_C(0)
 
@@ -299,7 +299,7 @@ Based on S-300 9M96E2.
     
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls_2.uasset` 
 
-    Export Date
+    Export Information
     1                            ms11_wp_vls_2_C(0) -> wp_ex02_vls_2_normal_C(0)
     2                            Default__ms11_wp_vls_2_C(0) -> Default__wp_ex02_vls_2_normal_C(0)
 
