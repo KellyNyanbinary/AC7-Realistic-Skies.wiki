@@ -83,7 +83,7 @@
 #### common_udal_3k95
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
