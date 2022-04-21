@@ -163,7 +163,7 @@
 ### AIAlicornHatch_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -173,7 +173,7 @@
 ### AIDummy_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -183,7 +183,7 @@
 ### AIHeli_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIHeli_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -193,7 +193,7 @@
 ### AIMapObj_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIMapObj_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -203,7 +203,7 @@
 ### AIPlane_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     bRegulateTick                N/A       -> False
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
@@ -213,7 +213,7 @@
 ### AIGroundVehicle_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -223,7 +223,7 @@
 ### AIShip_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -233,7 +233,7 @@
 ### AITurret_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AITurret_Pawn.uasset`
 
-    Fire Control System
+    Export 4 Fire Control System
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
