@@ -43,20 +43,20 @@
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
 
     Import Data
-    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
-    /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_gun_ciws_C(0)
-    /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+    -57 N/A -> /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
+    -58 N/A -> /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_gun_ciws_C(0)
+    -59 N/A -> /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
 
 #### common_kuzn_kashtan
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_kashtan.uasset`
 
     Import Data
-    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)    | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
-    /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
-    /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
-    /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0) | wp_ciws_C(0)               | -62 | Default__wp_msl_SAM_C(0)
-    /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -62 | wp_msl_SAM_C(0)
-    /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0)
+    -57 N/A -> /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)    | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
+    -58 N/A -> /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
+    -59 N/A -> /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+    -60 N/A -> /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0) | wp_ciws_C(0)               | -62 | Default__wp_msl_SAM_C(0)
+    -61 N/A -> /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -62 | wp_msl_SAM_C(0)
+    -62 N/A -> /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0)
     
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
 
