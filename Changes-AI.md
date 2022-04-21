@@ -4,7 +4,7 @@
 #### common_gors_3k96 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -13,7 +13,7 @@
 #### common_gors_3r14 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -23,7 +23,7 @@
 #### common_krov_3k95 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -32,7 +32,7 @@
 #### common_krov_s300fm
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -60,7 +60,7 @@
     
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -73,7 +73,7 @@
 #### common_slav_s300f
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -83,7 +83,7 @@
 #### common_udal_3k95
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -99,13 +99,16 @@
 
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws
 
-    Fire Control System
+    Export 5 Fire Control System
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
     EnemySearchType                        -> N/A
     Weapon2                      N/A       -> -63
+
+    Export 6 AITurnToTarget\AITurnToTargetComponent
+    PitchAngleOffsetMax          18        -> 60
     
 
 # Difficulty 
