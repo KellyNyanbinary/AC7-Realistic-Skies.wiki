@@ -8,11 +8,11 @@
     PeakActiveParticles          35        -> 500
 
     Export 43 (ParticleModuleSpawn)\ParticleModuleSpawn\Rate
-    MinValue                     8         -> 80
-    MaxValue                     8         -> 80
+    MinValue                     8         -> 40
+    MaxValue                     8         -> 40
 
     Export 43 (ParticleModuleSpawn)\ParticleModuleSpawn\Rate\Table\Values
-    0                            8         -> 80
+    0                            8         -> 40
 
     Export 52 (ParticleModuleVelocity)\ParticleModuleVelocity\StartVelocity\MinValueVec
     MinValueVec                  4166.667  -> 10000
@@ -31,11 +31,11 @@
     PeakActiveParticles          74        -> 1000
 
     Export 46 (ParticleModuleSpawn)\ParticleModuleSpawn\Rate
-    MinValue                     18        -> 150
-    MaxValue                     18        -> 150
+    MinValue                     18        -> 90
+    MaxValue                     18        -> 90
 
     Export 46 (ParticleModuleSpawn)\ParticleModuleSpawn\Rate\Table\Values
-    0                            18        -> 150
+    0                            18        -> 90
 
     Export 56 (ParticleModuleVelocity)\ParticleModuleVelocity\StartVelocity\MinValueVec
     MinValueVec                  4166.667  -> 10000
