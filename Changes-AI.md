@@ -67,8 +67,7 @@
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
     EnemySearchType                        -> N/A
     Weapon1                      -5        -> -58
-    Weapon2                      N/A       -> -5
-    Weapon3                      N/A       -> -61
+    Weapon2                      N/A       -> -61
 
 ### Slava-Class (Cruiser)
 #### common_slav_s300f
