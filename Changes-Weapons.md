@@ -59,9 +59,10 @@ Based on M61 vulcan cannon.
     Damage                       1         -> 10
     LifeTime                     1.5       -> 3
     MaxSpawnAngle                3         -> 0.6
-    FCSVolleyTime                1.5       -> 0.2
+    FCSVolleyTime                1.5       -> 0.5
     FCSVolleyFireInterval        0.15      -> 0.01
     FCSVolleyRestInterval        1         -> 2
+    FCSForesightAmount           N/A       -> 1
 
 ### Gun Ally
 Based on M61 vulcan cannon.  
@@ -81,6 +82,7 @@ Based on main guns on ZSU-23-4 Shilka.
     FCSVolleyFireInterval        0.3       -> 0.015
     FCSVolleyRestInterval        3         -> 2
     FCSActivationDist            20000     -> 30000
+    FCSForesightAmount           N/A       -> 1
 
 ### AA Gun Emitter
 Based on main guns on ZSU-23-4 Shilka.  
@@ -110,21 +112,28 @@ Based on Kashtan.
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ciws.uasset`
     
     InterceptDistanceSquared     2.1025E+08-> 4E+8
+    InterceptFireDuration        1.3       -> 1
     LifeTime                     5         -> 4
     LoadTime                     5         -> 0.1
     FCSForesightAmount           0.09      -> 1
     FCSActivationDist            80000     -> 160000
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
+    FCSVolleyTime                5         -> 1
+    FCSVolleyFireInterval        5         -> 0.5
     Damage                       N/A       -> 5
     DamageStartDelaySeconds      N/A       -> 1
     DamageIntervalSeconds        N/A       -> 0.5
     DamageAreaRadiusMeters       N/A       -> 5
+    bPrediction                  N/A       -> True
+    BulletSpeedKmphForPrediction N/A       -> 3600
+    MissileRefCountLimit         N/A       -> 3
 
 ### APC Gun
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_APC.uasset`
 
     Damage                       0.1       -> 5
     LoadTime                     2         -> 0.1
+    FCSVolleyFireInterval        0.2       -> 0.1
     
 
 ### Artillery Vessel
@@ -178,6 +187,17 @@ Based on M61 vulcan cannon.
 
     Damage                       0         -> N/A
 
+### CIWS SP Mission 2 Aegis Ashore
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_ciws_AegisAshore.uasset`
+
+    InterceptDistanceSquared     1.3225E+08-> N/A
+    InterceptAngle               32        -> N/A
+    InterceptFireDuration        0.9       -> N/A
+    bPrediction                  True      -> N/A
+    BulletSpeedKmphForPrediction 2300      -> N/A
+    MissileRefCountLimit         3         -> N/A
+    
+
 ### MSL No Damage
 Variation of MSL.  
 Based on Aim-9M Sidewinder.  
@@ -220,6 +240,21 @@ Based on Aim-9M Sidewinder.
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX10.uasset`
     
     Damage                       400       -> N/A
+
+### MSL SP Mission 2 Ally X20
+Variation of MSL.  
+Based on Aim-9M Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ex02_ally_mslX20_AntiGround.uasset`
+    
+    MaxRotationAngle             70        -> N/A
+    Acceleration                 277.7778  -> N/A
+    ExplosionRadius              2000      -> N/A
+    AreaOfEffectDamage           400       -> N/A
+    DamageDelay                  0.2       -> N/A
+    InitialSpeed                 2500      -> N/A
+    Damage                       400       -> N/A
+    HomingForesightAmount        0.1       -> N/A
+    LockonAngle                  45        -> N/A
 
 ### Gun No Damage
 Variation of Gun.  
