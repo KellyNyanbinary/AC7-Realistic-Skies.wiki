@@ -18,9 +18,11 @@ Based on Aim-9M Sidewinder.
     LoadTime                     5         -> 8
     LockonRangeReductionInCloud  0.5       -> 0.2
     FCSAngleLimit                45        -> 90
-    FCSVolleyRestInterval        10        -> 8
+    FCSVolleyRestInterval        10        -> 4
     FCSActivationDist            25000     -> 30000
     HomingForesightAmount        N/A       -> 1
+    MaxLoadedCount               N/A       -> 2
+    
 
 ### MSL Ally
 Based on Aim-9M Sidewinder.  
@@ -105,11 +107,13 @@ Based on Kashtan.
     LifeTime                     5         -> 4
     LoadTime                     5         -> 0.1
     FCSForesightAmount           0.09      -> 1
-    FCSActivationDist            80000     -> 40000
+    FCSActivationDist            80000     -> 160000
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
     Damage                       N/A       -> 5
-    DamageStartDelaySeconds      2.5       -> 1
-    DamageIntervalSeconds        2.5       -> 0.5
+    DamageStartDelaySeconds      N/A       -> 1
+    DamageIntervalSeconds        N/A       -> 0.5
+    DamageAreaRadiusMeters       N/A       -> 5
+    
 
 ### Artillery Vessel
 Based on AK130.  
