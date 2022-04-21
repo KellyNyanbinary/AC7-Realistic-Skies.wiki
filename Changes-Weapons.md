@@ -101,7 +101,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
 Based on Kashtan.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ciws.uasset`
     
-    InterceptDistanceSquared     2.1025E+08-> 9E+10
+    InterceptDistanceSquared     2.1025E+08-> 4E+8
     LifeTime                     5         -> 4
     LoadTime                     5         -> 0.1
     FCSForesightAmount           0.09      -> 1
