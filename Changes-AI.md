@@ -51,9 +51,12 @@
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_kashtan.uasset`
 
     Import Data
-    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0) | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
-    /Script/Engine(0)                          | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
-    /Script/CoreUObject(0)                     | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+    /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)    | wp_ciws_C(0)               | -59 | Default__wp_ciws_C(0)
+    /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -59 | wp_ciws_C(0)
+    /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+    /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0) | wp_ciws_C(0)               | -62 | Default__wp_msl_SAM_C(0)
+    /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -62 | wp_msl_SAM_C(0)
+    /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM(0)
     
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
 
@@ -65,6 +68,7 @@
     EnemySearchType(0)	                   -> N/A
     Weapon1                      -5        -> -58
     Weapon2                      N/A       -> -5
+    Weapon3                      N/A       -> -61
 
 ### Slava-Class (Cruiser)
 #### common_slav_s300f
