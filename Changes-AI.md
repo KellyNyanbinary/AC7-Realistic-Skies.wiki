@@ -4,7 +4,7 @@
 #### common_gors_3k96 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -13,7 +13,7 @@
 #### common_gors_3r14 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3r14.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -23,7 +23,7 @@
 #### common_krov_3k95 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -32,7 +32,7 @@
 #### common_krov_s300fm
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_s300fm.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -60,7 +60,7 @@
     
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -73,7 +73,7 @@
 #### common_slav_s300f
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -99,7 +99,7 @@
 
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws
 
-    Export 5 Fire Control System
+    Export 5 (Fire Control System)
     EnemySearchLockRadius        30000     -> N/A
     EnemySearchLockRadiusSquared 9E+8      -> N/A
     EnemySearchLossRadius        35000     -> N/A
@@ -107,7 +107,7 @@
     EnemySearchType                        -> N/A
     Weapon2                      N/A       -> -63
 
-    Export 6 AITurnToTarget\AITurnToTargetComponent
+    Export 6 (AITurnToTarget\AITurnToTargetComponent)
     PitchAngleOffsetMax          18        -> 60
     
 
@@ -163,7 +163,7 @@
 ### AIAlicornHatch_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -173,7 +173,7 @@
 ### AIDummy_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIDummy_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -183,7 +183,7 @@
 ### AIHeli_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIHeli_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
@@ -193,7 +193,7 @@
 ### AIMapObj_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIMapObj_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -203,7 +203,7 @@
 ### AIPlane_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIPlane_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     bRegulateTick                N/A       -> False
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
@@ -213,7 +213,7 @@
 ### AIGroundVehicle_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIGroundVehicle_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -223,7 +223,7 @@
 ### AIShip_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIShip_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        40000     -> 500000
     EnemySearchLockRadiusSquared 1.6E+09   -> 2.5E+11
     EnemySearchLossRadius        45000     -> 600000
@@ -233,7 +233,7 @@
 ### AITurret_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AITurret_Pawn.uasset`
 
-    Export 4 Fire Control System
+    Export 4 (Fire Control System)
     EnemySearchLockRadius        N/A       -> 500000
     EnemySearchLockRadiusSquared N/A       -> 2.5E+11
     EnemySearchLossRadius        N/A       -> 600000
