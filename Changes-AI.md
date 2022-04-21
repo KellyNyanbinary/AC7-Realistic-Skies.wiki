@@ -130,13 +130,13 @@
 `Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WpnPilotRankConfig.uasset`
 
     3
-    FCSForesightAmount          1.05       -> 1
+    FCSForesightAmount           1.05       -> 1
 
     4
-    FCSForesightAmount          1.1        -> 1
+    FCSForesightAmount           1.1        -> 1
     
     5
-    FCSForesightAmount          1.1        -> 1
+    FCSForesightAmount           1.1        -> 1
 
 # Pawn
 ### AIAlicornHatch_Pawn
