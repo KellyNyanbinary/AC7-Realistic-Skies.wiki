@@ -126,7 +126,7 @@ Based on Kashtan.
     DamageAreaRadiusMeters       N/A       -> 5
     bPrediction                  N/A       -> True
     BulletSpeedKmphForPrediction N/A       -> 3600
-    MissileRefCountLimit         N/A       -> 3
+    MissileRefCountLimit         N/A       -> 1
 
 ### APC Gun
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_APC.uasset`
