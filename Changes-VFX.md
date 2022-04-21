@@ -38,7 +38,7 @@
     0                            18        -> 90
 
     Export 56 (ParticleModuleVelocity)\ParticleModuleVelocity\StartVelocity\MinValueVec
-    MinValueVec                  4166.667  -> 10000
+    MinValueVec                  4166.667  -> 9000
 
     Export 56 (ParticleModuleVelocity)\ParticleModuleVelocity\StartVelocity\MaxValueVec
     MaxValueVec                  4166.667  -> 10000
