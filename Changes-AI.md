@@ -89,6 +89,25 @@
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
+#### common_udal_kashtan 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_kashtan.uasset`
+
+    Import Data
+    -62 N/A -> /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)    | wp_ciws_C(0)               | -64 | Default__wp_ciws_C(0)
+    -63 N/A -> /Script/Engine(0)                             | BlueprintGeneratedClass(0) | -64 | wp_ciws_C(0)
+    -64 N/A -> /Script/CoreUObject(0)                        | Package(0)                 | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws(0)
+
+    ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws
+
+    Fire Control System
+    EnemySearchLockRadius        30000     -> N/A
+    EnemySearchLockRadiusSquared 9E+8      -> N/A
+    EnemySearchLossRadius        35000     -> N/A
+    EnemySearchLossRadiusSquared 1.225E+09 -> N/A
+    EnemySearchType                        -> N/A
+    Weapon2                      N/A       -> -63
+    
+
 # Difficulty 
 ## FlrConfig 
 ### AI_Flr_Config
