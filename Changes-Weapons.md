@@ -197,6 +197,15 @@ Based on M61 vulcan cannon.
     BulletSpeedKmphForPrediction 2300      -> N/A
     MissileRefCountLimit         3         -> N/A
     
+### MSL No Collision
+Variation of MSL.  
+Based on Aim-9M Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noCollision.uasset`
+
+    Damage                       0         -> N/A
+    bIsHoming                    False     -> N/A
+    FCSVolleyTime                5         -> N/A
+    FCSVolleyFireInterval        5         -> N/A
 
 ### MSL No Damage
 Variation of MSL.  
