@@ -45,6 +45,12 @@ Based on 9K33 Osa.
     LockonRange                  35000     -> 30000
     HomingForesightAmount        N/A       -> 1
 
+### SAM Ally
+Based on 9K33 Osa.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_msl_SAM.uasset`
+
+    Damage                       N/A       -> 800
+
 ### Gun
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun.uasset`
@@ -113,6 +119,12 @@ Based on Kashtan.
     DamageStartDelaySeconds      N/A       -> 1
     DamageIntervalSeconds        N/A       -> 0.5
     DamageAreaRadiusMeters       N/A       -> 5
+
+### APC Gun
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_APC.uasset`
+
+    Damage                       0.1       -> 5
+    LoadTime                     2         -> 0.1
     
 
 ### Artillery Vessel
@@ -123,6 +135,8 @@ Based on AK130.
     LoadTime                     5         -> 1
     FCSActivationTime            100       -> 5
     FCSVolleyRestInterval        6.5       -> 1
+    MaxSpawnAngle                7         -> 0.6
+    FCSVolleyFireInterval        0.2       -> 0.1
 
 ### VLS
 Based on S-300 9M96E2.  
@@ -224,6 +238,26 @@ Based on S-300 9M96E2.
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls_2.uasset`
     
     LoadTime                     20        -> N/A
+
+### VLS SP Mission 2
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_normal.uasset`
+    
+Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls.uasset` 
+
+    Export Date
+    1                            ms11_wp_vls_C(0) -> wp_ex02_vls_normal_C(0)
+    2                            Default__ms11_wp_vls_C(0) -> Default__wp_ex02_vls_normal_C(0)
+
+### VLS 2 SP Mission 2
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_2_normal.uasset`
+    
+Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls_2.uasset` 
+
+    Export Date
+    1                            ms11_wp_vls_2_C(0) -> wp_ex02_vls_2_normal_C(0)
+    2                            Default__ms11_wp_vls_2_C(0) -> Default__wp_ex02_vls_2_normal_C(0)
 
 # Player
 ## Base
