@@ -1,6 +1,6 @@
 # Actors
 ## Vessel 
-### Admiral Gorshkov-class (Aegis)
+### Admiral Gorshkov-class (Aegis) sub structures
 #### common_gors_3k96 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
@@ -19,7 +19,7 @@
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### Kirov-class (Battlecruiser)
+### Kirov-class (Battlecruiser) sub structures
 #### common_krov_3k95 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\krov\common_krov_3k95.uasset`
 
@@ -38,7 +38,7 @@
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### Kuznetsov-Class (Aircraft carrier)
+### Kuznetsov-Class (Aircraft carrier) sub structures
 #### common_kuzn_ak630
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\kuzn\common_kuzn_ak630.uasset`
 
@@ -69,7 +69,7 @@
     Weapon1                      -5        -> -58
     Weapon2                      N/A       -> -61
 
-### Slava-Class (Cruiser)
+### Slava-Class (Cruiser) sub structures
 #### common_slav_s300f
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\slav\common_slav_s300f.uasset`
 
@@ -79,7 +79,7 @@
     EnemySearchLossRadius        35000     -> N/A
     EnemySearchLossRadiusSquared 1.225E+09 -> N/A
 
-### Udaloy-class (Destroyer)
+### Udaloy-class (Destroyer) sub structures
 #### common_udal_3k95
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\udal\common_udal_3k95.uasset`
 
@@ -110,6 +110,11 @@
     Export 6 (AITurnToTarget\AITurnToTargetComponent)
     PitchAngleOffsetMax          18        -> 60
     
+### Admiral Gorshkov-class (Aegis)
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_gors.uasset`
+
+    MaxHealth                    200       -> 450
+    KillBountyScore              700       -> 1500
 
 # Difficulty 
 ## FlrConfig 
