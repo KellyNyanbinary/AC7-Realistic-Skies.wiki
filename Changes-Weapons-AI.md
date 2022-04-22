@@ -178,7 +178,7 @@ Based on S-300 9M96E2.
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
 
-## Variation
+# Variation
 ### Gun No Damage Variant
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_gun_noDmg.uasset`
