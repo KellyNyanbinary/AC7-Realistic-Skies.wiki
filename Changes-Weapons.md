@@ -506,6 +506,7 @@ Based on AGM-84 Harpoon and Kh-31.
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_ugb_a0.uasset`
 
     InitialSpeed                 1388.889  -> 0  
+    Damage                       60        -> 160
     LoadTime                     7         -> 8  
     MaxLoadedCount               2         -> 4  
 
@@ -513,6 +514,7 @@ Based on AGM-84 Harpoon and Kh-31.
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gpb_a0.uasset`
 
     InitialSpeed                 277.7778  -> 0  
+    Damage                       120       -> 240
     LoadTime                     11        -> 12  
     MaxLoadedCount               2         -> 4  
     LockonAngle                  22.5      -> 45  
@@ -523,6 +525,11 @@ Based on AGM-84 Harpoon and Kh-31.
     ChildInitialSpeed            555.5555  -> 0  
     InitialSpeed                 694.4445  -> 0  
     FreefallAcceleration         735       -> 980  
+
+#### SFFS Child
+`Nimbus\Content\Blueprint\Weapons\Player\Base\SFFS_Child_Bomb.uasset`
+
+    Damage                       40        -> 80
 
 ### SOD
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sod_a0.uasset`
@@ -542,15 +549,16 @@ Based on AGM-84 Harpoon and Kh-31.
 #### SOD_Child
 `Nimbus\Content\Blueprint\Weapons\Player\Base\SOD_Child_Bomb.uasset`
 
+    FreefallAcceleration         800       -> 980
     InitialSpeed                 138.888   -> 0  
-    Damage                       40        -> 60  
+    Damage                       40        -> 80
 
 ### FAEB
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_faeb_a0.uasset`
 
     InitialSpeed                 1388.889  -> 0  
     LoadTime                     10.5      -> 12  
-    Damage                       67        -> 80  
+    Damage                       67        -> 120  
     MaxLoadedCount               N/A       -> 2  
 
 ### GRKT
