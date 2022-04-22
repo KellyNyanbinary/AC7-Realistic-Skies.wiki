@@ -332,6 +332,7 @@ Based on AIM-120D AMRAAM.
     ReducedHomingRotationAngle   30        -> 20  
     SpeedMaximum                 13333.33  -> 12000  
     Acceleration                 3333.3333 -> 1500  
+    Damage                       80        -> 120
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 12  
     LockonAngle                  32.5      -> 60  
@@ -351,6 +352,7 @@ Based on AIM-120D AMRAAM.
     ReducedHomingRotationAngle   30        -> 20  
     SpeedMaximum                 13333.33  -> 12000  
     Acceleration                 3333.3333 -> 1500  
+    Damage                       80        -> 120
     LifeTime                     9         -> 40  
     LockonAngle                  32.5      -> 60  
     LockonRange                  45000     -> 300000  
@@ -369,6 +371,7 @@ Based on AIM-120D AMRAAM.
     ReducedHomingRotationAngle   30        -> 20  
     SpeedMaximum                 13333.33  -> 12000  
     Acceleration                 3333.3333 -> 1500  
+    Damage                       80        -> 120
     LifeTime                     9         -> 40  
     bMultipleLockOn              True      -> False  
     LoadTime                     18        -> 24  
@@ -404,6 +407,7 @@ AIM-7 Sparrow on crack.
     Acceleration                 8333.334  -> 2000  
     InitialDropSpeed             5555.556  -> 0  
     IgnitionInitialSpeed         1666.667  -> 1000  
+    Damage                       80        -> 120
     LifeTime                     9         -> 40  
     LockonAngle                  27.5      -> 60  
     LockonRange                  50000     -> 350000  
@@ -421,6 +425,7 @@ Based on AIM-54 Phoenix and Meteor.
     SpeedMaximum                 27777.78  -> 17000  
     Acceleration                 5000      -> 2000  
     IgnitionInitialSpeed         833.3334  -> 1000  
+    Damage                       80        -> 120
     LifeTime                     15        -> 40  
     LockonAngle                  27.5      -> 60  
     LockonRange                  50000     -> 400000  
@@ -460,8 +465,8 @@ Based on Storm Shadow / SCALP.
     SpeedMaximum                 18055.56  -> 3400  
     Acceleration                 1805.556  -> 200  
     ExplosionRadius              1500      -> 2000  
-    AreaOfEffectDamage           100       -> 200  
-    Damage                       100       -> 200  
+    AreaOfEffectDamage           100       -> 300  
+    Damage                       100       -> 300  
     LifeTime                     15        -> 300  
     LoadTime                     13        -> 12  
     LockonRange                  100000    -> 1000000  
@@ -477,8 +482,8 @@ Based on AGM-88 HARM.
     SpeedMaximum                 12500     -> 7000  
     Acceleration                 2361.111  -> 1000  
     IgnitionInitialSpeed         277.7778  -> 100  
-    AreaOfEffectDamage           60        -> 80  
-    Damage                       60        -> 80  
+    AreaOfEffectDamage           60        -> 160  
+    Damage                       60        -> 160  
     LifeTime                     15        -> 40  
     LockonAngle                  32.5      -> 60  
     LockonRange                  65000     -> 300000  
@@ -491,7 +496,8 @@ Based on AGM-84 Harpoon and Kh-31.
     ReducedHomingRotationAngle   10        -> 15  
     SpeedMaximum                 16666.67  -> 5000  
     Acceleration                 2777.778  -> 1000  
-    Damage                       80        -> 120  
+    AreaOfEffectDamage           80        -> 120
+    Damage                       80        -> 200  
     LifeTime                     15        -> 40  
     LockonAngle                  32.5      -> 60  
     LockonRange                  70000     -> 250000  
@@ -595,7 +601,7 @@ Based on AGM-84 Harpoon and Kh-31.
     MaxRotationAngle             33        -> 40  
     SpeedMaximum                 11666.67  -> 12000  
     Acceleration                 1805.556  -> 1500  
-    Damage                       100       -> 160  
+    Damage                       100       -> 250  
     LifeTime                     8         -> 40  
     LockonAngle                  45        -> 60  
     LockonRange                  36000     -> 200000  
@@ -606,6 +612,16 @@ Based on AGM-84 Harpoon and Kh-31.
 ### Gun
 Based on M61 Vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gun_x0.uasset`
+
+    EffectiveTime                1.08      -> 2  
+    SpeedInitial                 13888.89  -> 10500  
+    Damage                       5         -> 10  
+    LifeTime                     1.224     -> 3  
+    LoadTime                     0.05      -> 0.01  
+
+### Machine Gun Pod
+Based on M61 Vulcan cannon.  
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_mgp_r0.uasset`
 
     EffectiveTime                1.08      -> 2  
     SpeedInitial                 13888.89  -> 10500  
