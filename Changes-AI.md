@@ -159,6 +159,10 @@
     5
     FCSForesightAmount           1.1        -> 1
 
+# Maneuver 
+### Fig_pursueTarget
+`Nimbus\Content\Blueprint\AI\Maneuver\Fig_pursueTarget.uasset`
+
 # Pawn
 ### AIAlicornHatch_Pawn
 `Nimbus\Content\Blueprint\AI\Pawn\AIAlicornHatch_Pawn.uasset`
