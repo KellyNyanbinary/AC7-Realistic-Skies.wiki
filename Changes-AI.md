@@ -1,6 +1,6 @@
 # Actors
 ## Vessel 
-### Admiral Gorshkov-class (Aegis) sub structures
+### Gorshkov-class (Aegis) sub structures
 #### common_gors_3k96 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\gors\common_gors_3k96.uasset`
 
@@ -110,11 +110,41 @@
     Export 6 (AITurnToTarget\AITurnToTargetComponent)
     PitchAngleOffsetMax          18        -> 60
     
-### Admiral Gorshkov-class (Aegis)
+### Gorshkov-class (Aegis)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_gors.uasset`
 
-    MaxHealth                    200       -> 450
-    KillBountyScore              700       -> 1500
+    MaxHealth                    200       -> 350
+    KillBountyScore              700       -> 800
+
+### Grigorovich-class (Frigate) 
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_grig.uasset`
+
+    MaxHealth                    80        -> 300
+    KillBountyScore              200       -> 700
+
+### Kirov-class (Battlecruiser)
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_krov.uasset`
+
+    MaxHealth                    320       -> 800
+    KillBountyScore              450       -> 2200
+
+### Kuznetsov-class (Aircraft carrier)
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_kuzn.uasset`
+
+    MaxHealth                    400       -> 1000
+    KillBountyScore              1000      -> 3000
+
+### Slava-class (Cruiser)
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_slav.uasset`
+
+    MaxHealth                    200       -> 500
+    KillBountyScore              400       -> 1200
+
+### Udaloy-class (Cruiser)
+`Nimbus\Content\Blueprint\AI\Actors\Vessel\common_udal.uasset`
+
+    MaxHealth                    120       -> 450
+    KillBountyScore              300       -> 1000
 
 # Difficulty 
 ## FlrConfig 
