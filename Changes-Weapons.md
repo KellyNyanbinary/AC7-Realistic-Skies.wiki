@@ -600,6 +600,8 @@ Based on AGM-84 Harpoon and Kh-31.
     LockonAngle                  45        -> 60  
     LockonRange                  36000     -> 200000  
     HomingForesightAmount        N/A       -> 1  
+    MaxLoadedCount               N/A       -> 2
+    AreaOfEffectDamage           N/A       -> 160
 
 ### Gun
 Based on M61 Vulcan cannon.  
