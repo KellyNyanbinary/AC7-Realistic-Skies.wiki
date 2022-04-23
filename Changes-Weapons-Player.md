@@ -13,7 +13,7 @@ Based on Aim-9M Sidewinder.
     InitialDropSpeed             5555.556  -> 0  
     InitialSpeed                 1111.111  -> 500  
     HomingForesightAmount        N/A       -> 1  
-    LockonRange                  N/A       -> 30000  
+    LockonRange                  N/A       -> 40000  
     MaxRotationAngle             N/A       -> 60  
 
 ### 4AAM
@@ -90,6 +90,43 @@ Modified AIM-9 Sidewinder.
     LockonAngle                  32.5      -> 60  
     LockonRange                  25000     -> 40000  
     HomingForesightAmount        N/A       -> 1  
+
+### HPAA
+Modified AIM-9 Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hpaa_a0.uasset`
+
+    MaxHomingAngle               65        -> 75   
+    HomingReductionInCloud       0         -> 0.2
+    HomingCloudThreshold         0         -> 0.2
+    SpeedMaximum                 13333.33  -> 12000  
+    Acceleration                 3333.333  -> 1500  
+    InitialDropSpeed             5555.556  -> 0
+    InitialSpeed                 1111.111  -> 500
+    Damage                       60        -> 80  
+    LifeTime                     9         -> 20   
+    LockonAngle                  32.5      -> 60  
+    LockonRange                  37500     -> 40000  
+    HomingForesightAmount        N/A       -> 1  
+    LockonReductionInCloud       0         -> 0.1
+    LockonRangeReductionInCloud  0         -> 0.1
+
+### QAAM
+Based on Aim-9X Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_qaam_a0.uasset`
+
+    MaxHomingAngle               120       -> 180   
+    MaxRotationAngle             65        -> 90
+    HomingReductionInCloud       0         -> 0.1
+    HomingCloudThreshold         0         -> 0.1
+    SpeedMaximum                 13333.33  -> 12000  
+    Acceleration                 2500      -> 1500  
+    InitialDropSpeed             5555.556  -> 0
+    Damage                       60        -> 80  
+    LifeTime                     9         -> 20  
+    HomingForesightAmount        0.25      -> 1   
+    LockonAngle                  120       -> 150  
+    LockonRange                  30000     -> 50000  
+    InitialSpeed                 N/A       -> 500
 
 ### HVAA
 AIM-7 Sparrow on crack.  
