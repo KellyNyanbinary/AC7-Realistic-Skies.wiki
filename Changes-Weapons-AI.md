@@ -16,7 +16,7 @@ Based on Aim-9M Sidewinder.
     LifeTime                     11        -> 20
     LoadTime                     5         -> 8
     LockonRangeReductionInCloud  0.5       -> 0.2
-    FCSAngleLimit                45        -> 90
+    FCSAngleLimit                45        -> 75
     FCSVolleyRestInterval        10        -> 4
     FCSActivationDist            25000     -> 30000
     HomingForesightAmount        N/A       -> 1
@@ -66,6 +66,7 @@ Based on 9K33 Osa.
     FCSVolleyRestInterval        5         -> 4
     FCSActivationDist            40000     -> 250000
     HomingForesightAmount        N/A       -> 1
+    FCSForesightAmount           N/A       -> 1
 
 ### VLS
 Based on S-300 9M96E2.  
@@ -88,6 +89,7 @@ Based on S-300 9M96E2.
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
     TickDistanceUU               N/A       -> 500000
+    FCSForesightAmount           N/A       -> 1
 
 ### VLS 2
 Based on S-300 9M96E2.  
