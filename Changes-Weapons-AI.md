@@ -344,7 +344,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls.uasset`
 
 ### VLS 2 SP Mission 2
 Based on S-300 9M96E2.  
-`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_2_easy.uasset`
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_2_normal.uasset`
     
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_2_normal.uasset` 
 
