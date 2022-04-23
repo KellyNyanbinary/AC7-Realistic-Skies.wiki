@@ -105,6 +105,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
     4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
 
     Damage                       10        -> 20
+    SearchType                   N/A       -> EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
     
 ### CIWS
 Based on Kashtan.  
