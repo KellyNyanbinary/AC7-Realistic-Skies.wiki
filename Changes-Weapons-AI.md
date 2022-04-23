@@ -50,6 +50,57 @@ Based on 9K33 Osa.
 
     Damage                       N/A       -> 800
 
+### Arsenal Bird AAM
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_aias_aam.uasset`
+
+    TickDistanceUU               50000     -> 500000
+    MaxRotationAngle             50        -> 40
+    HomingReductionInCloud       0.3       -> 0
+    SpeedMaximum                 9722.223  -> 10000
+    Acceleration                 1111.111  -> 2000
+    InitialSpeed                 1666.667  -> 500
+    Damage                       40        -> 120
+    LifeTime                     11        -> 40
+    LoadTime                     5         -> 1
+    LockonRange                  36000     -> 300000
+    FCSVolleyRestInterval        5         -> 4
+    FCSActivationDist            40000     -> 250000
+    HomingForesightAmount        N/A       -> 1
+
+### VLS
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
+
+    OmnidirectionalDuration      3.3       -> 5
+    MaxRotationAngle             55        -> 40
+    HomingReductionInCloud       0.3       -> 0
+    SpeedMaximum                 13333.33  -> 10000
+    Acceleration                 1527.778  -> 2000 
+    DistanceFromTargetSquared    8.1E+07   -> 8.1E+07
+    InitialSpeed                 833.3334  -> 500  
+    Damage                       40        -> 120  
+    LifeTime                     9         -> 40  
+    LoadTime                     11        -> 1
+    HomingForesightAmount        0.2       -> 1
+    LockonRange                  42000     -> 300000
+    FCSVolleyTime                5         -> 2
+    FCSVolleyFireInterval        5         -> 1
+    FCSVolleyRestInterval        9         -> 4
+    FCSActivationDist            38000     -> 250000 
+    TickDistanceUU               N/A       -> 500000
+
+### VLS 2
+Based on S-300 9M96E2.  
+`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
+    
+    FullEffectDistanceUU         500       -> N/A
+    MaxHomingAngle               75        -> N/A
+    MaxRotationAngle             43        -> 60
+    Acceleration                 1111.111  -> N/A
+    LockonRange                  N/A       -> 160000
+    FCSActivationDist            N/A       -> 150000 
+    Damage                       N/A       -> 80
+
 ### Gun
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun.uasset`
@@ -146,39 +197,6 @@ Based on AK130.
     FCSVolleyRestInterval        6.5       -> 1
     MaxSpawnAngle                7         -> 0.6
     FCSVolleyFireInterval        0.2       -> 0.1
-
-### VLS
-Based on S-300 9M96E2.  
-`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
-
-    OmnidirectionalDuration      3.3       -> 5
-    MaxRotationAngle             55        -> 40
-    HomingReductionInCloud       0.3       -> 0
-    SpeedMaximum                 13333.33  -> 10000
-    Acceleration                 1527.778  -> 2000 
-    DistanceFromTargetSquared    8.1E+07   -> 8.1E+07
-    InitialSpeed                 833.3334  -> 500  
-    Damage                       40        -> 80  
-    LifeTime                     9         -> 40  
-    LoadTime                     11        -> 1
-    HomingForesightAmount        0.2       -> 1
-    LockonRange                  42000     -> 300000
-    FCSVolleyTime                5         -> 2
-    FCSVolleyFireInterval        5         -> 1
-    FCSVolleyRestInterval        9         -> 4
-    FCSActivationDist            38000     -> 250000 
-    TickDistanceUU               N/A       -> 500000
-
-### VLS 2
-Based on S-300 9M96E2.  
-`Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
-    
-    FullEffectDistanceUU         500       -> N/A
-    MaxHomingAngle               75        -> N/A
-    MaxRotationAngle             43        -> 60
-    Acceleration                 1111.111  -> N/A
-    LockonRange                  N/A       -> 160000
-    FCSActivationDist            N/A       -> 150000 
 
 # Variation
 ### Gun No Damage Variant
