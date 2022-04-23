@@ -2,7 +2,7 @@
 ## Weapon
 ### CIWS 
 #### FX_AAGun_AI_Vessels01
-`Nimbus\Content\VFX\Vehicles\Weapon\CIWS\FX_AAGun_AI_Vessels01.uasset"
+`Nimbus\Content\VFX\Vehicles\Weapon\CIWS\FX_AAGun_AI_Vessels01.uasset`
 
     Export 8 (ParticleLODLevel)\ParticleLODLevel
     PeakActiveParticles          35        -> 500
@@ -25,7 +25,7 @@
     3                            4166.667  -> 10000
 
 #### FX_Gun_Ciws
-`Nimbus\Content\VFX\Vehicles\Weapon\CIWS\FX_Gun_Ciws.uasset"
+`Nimbus\Content\VFX\Vehicles\Weapon\CIWS\FX_Gun_Ciws.uasset`
 
     Export 8 (ParticleLODLevel)\ParticleLODLevel
     PeakActiveParticles          74        -> 1000
