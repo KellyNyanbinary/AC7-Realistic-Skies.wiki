@@ -42,6 +42,7 @@ Based on 9K33 Osa.
     Damage                       40        -> 80
     LifeTime                     10        -> 20
     LockonRange                  35000     -> 30000
+    FCSAngleLimit                30        -> 180
     HomingForesightAmount        N/A       -> 1
 
 ### SAM Ally
