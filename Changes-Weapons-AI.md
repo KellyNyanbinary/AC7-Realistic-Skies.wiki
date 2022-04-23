@@ -292,6 +292,34 @@ Variation of Gun.
     
     Damage                       0         -> 10
 
+### Arsenal Bird AAM Rehoming
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_aias_aam_rehoming.uasset`
+
+    OmnidirectionalDuration      3.3       -> N/A
+    MaxHomingAngle               150       -> N/A
+    MaxRotationAngle             37        -> N/A
+    MaxAngleForDelayedAcc        70        -> N/A
+    HomingDelayFromStart         3.5       -> N/A
+    SpeedMaximum                 6944.444  -> N/A
+    LifeTime                     11.5      -> N/A
+
+### Arsenal Bird AAM Mission 3
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ms03_aias_aam.uasset`
+
+    OmnidirectionalDuration      0.2       -> N/A
+    OmnidirectionalAbility       160       -> N/A
+    MaxHomingAngle               120       -> N/A
+    MaxRotationAngle             75        -> N/A
+    HomingDelayFromStart         0         -> N/A
+    MaxReductionInCloud          0         -> N/A
+    SpeedMaximum                 13888.89  -> N/A
+    InitialSpeed                 13888.89  -> N/A
+    LifeTime                     13        -> N/A
+    LoadTime                     10        -> N/A
+    HomingForesightAmount        0.4       -> N/A
+    FCSActivationTime            1         -> N/A
+    FCSVolleyRestInterval        10        -> N/A
+
 ### VLS Mission 11
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls.uasset`
