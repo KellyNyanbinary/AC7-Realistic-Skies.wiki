@@ -478,3 +478,23 @@ Based on AIM-54 Phoenix and Meteor.
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
 
+### TLS x1
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_tls_x1.uasset`
+
+    DamageDistance               62000     -> 200000
+    DamageInterval               0.4       -> 0.1
+    Damage                       18        -> 20
+
+### TLS x2
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_tls_x2.uasset`
+
+    DamageDistance               62000     -> 200000
+    DamageInterval               0.35      -> 0.1
+    Damage                       22.5      -> 25
+
+### TLS x3
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_tls_x3.uasset`
+
+    DamageDistance               62000     -> 200000
+    DamageInterval               0.4       -> 0.1
+    Damage                       18        -> 20
