@@ -123,6 +123,7 @@ Based on Aim-9X Sidewinder.
     Acceleration                 2500      -> 1500  
     InitialDropSpeed             5555.556  -> 0
     Damage                       60        -> 80  
+    MaxLoadedCount               2         -> 64
     LifeTime                     9         -> 20  
     HomingForesightAmount        0.25      -> 1   
     LockonAngle                  120       -> 150  
