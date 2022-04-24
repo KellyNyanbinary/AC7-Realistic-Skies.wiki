@@ -82,7 +82,7 @@ Modified AIM-9 Sidewinder.
 
     MaxHomingAngle               70        -> 75  
     MaxRotationAngle             47.5      -> 50  
-    SpeedMaximum                 13333.33  -> 12000  
+    SpeedMaximum                 13333.33  -> 8500  
     Acceleration                 2500      -> 1500  
     Damage                       60        -> 80  
     LifeTime                     9         -> 20  
@@ -90,6 +90,24 @@ Modified AIM-9 Sidewinder.
     LockonAngle                  32.5      -> 60  
     LockonRange                  25000     -> 40000  
     HomingForesightAmount        N/A       -> 1  
+
+### SASM
+Based on AIM-132 ASRAAM.  
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sasm_a0.uasset`
+
+    MaxHomingAngle               75        -> 90  
+    MaxRotationAngle             35        -> 60  
+    HomingReductionInCloud       0         -> 0.2
+    HomingCloudThreshold         0         -> 0.2
+    SpeedMaximum                 13333.33  -> 8500  
+    Acceleration                 2500      -> 1500  
+    AreaOfEffectDamage           30        -> 40
+    Damage                       50        -> 80  
+    LifeTime                     9         -> 20  
+    MaxLoadedCount               2         -> 64
+    LockonAngle                  45        -> 60  
+    LockonRange                  30000     -> 40000  
+    HomingForesightAmount        N/A       -> 1 
 
 ### HPAA
 Modified AIM-9 Sidewinder.  
@@ -167,6 +185,24 @@ Based on AIM-54 Phoenix and Meteor.
     LockonRange                  50000     -> 400000  
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
+
+### SAAM
+Based on AIM-7 Sparrow.  
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_saam_a0.uasset`
+
+    MaxHomingAngle               120       -> 60  
+    MaxRotationAngle             90        -> 40  
+    SpeedMaximum                 16666.67  -> 12000  
+    Acceleration                 4166.667  -> 1500  
+    InitialDropSpeed             5555.556  -> 0  
+    IgnitionInitialSpeed         1666.667  -> 1000  
+    Damage                       80        -> 120
+    LifeTime                     15        -> 40  
+    MaxLoadedCount               2         -> 64
+    HomingForesightAmount        0.1       -> 1
+    LockonAngle                  27.5      -> 60  
+    LockonRange                  60000     -> 300000  
+    TargetSelectionMidRange      100000    -> 500000 
 
 ### 4AGM
 Based on Maverick.  
@@ -300,6 +336,15 @@ Based on AGM-84 Harpoon and Kh-31.
     Damage                       67        -> 120  
     MaxLoadedCount               N/A       -> 2  
 
+### XSDB
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_xsdb_a0.uasset`
+
+    InitialSpeed                 277.7778  -> 0  
+    Damage                       60        -> 80 
+    MaxLoadedCount               4         -> 64
+    LockonAngle                  30        -> 45
+    LockonRange                  30000     -> 50000
+
 ### GRKT
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_grkt_a0.uasset`
 
@@ -340,6 +385,13 @@ Based on AGM-84 Harpoon and Kh-31.
     EffectiveTime                1.8       -> 0.08  
     SpeedInitial                 27777.78  -> 1000000  
     LifeTime                     2.1       -> 0.1  
+
+### TLS
+`Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_tls_x0.uasset`
+
+    DamageDistance               62000     -> 200000
+    DamageInterval               0.4       -> 0.1
+    Damage                       18        -> 20
 
 ### MPBM
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_mpbm_x0.uasset`
