@@ -203,6 +203,8 @@ Based on AIM-7 Sparrow.
     LockonAngle                  27.5      -> 60  
     LockonRange                  60000     -> 300000  
     TargetSelectionMidRange      100000    -> 500000 
+    SelectionAssistAngle         6.5       -> 60
+    SelectionAssistAngleForRemotePlayer 13 -> 60
 
 ### 4AGM
 Based on Maverick.  
