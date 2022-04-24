@@ -254,7 +254,7 @@ Based on AGM-84 Harpoon and Kh-31.
 ### SFFS
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sffs_a0.uasset`
 
-    ChildInitialSpeed            555.5555  -> 0  
+    ChildInitialSpeed            555.5555  -> 500  
     InitialSpeed                 694.4445  -> 0  
     FreefallAcceleration         735       -> 980  
 
