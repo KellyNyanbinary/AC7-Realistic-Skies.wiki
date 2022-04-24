@@ -73,7 +73,6 @@ Based on 9K33 Osa.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
 
-    OmnidirectionalDuration      3.3       -> 5
     MaxRotationAngle             55        -> 40
     HomingReductionInCloud       0.3       -> 0
     SpeedMaximum                 13333.33  -> 10000
@@ -83,7 +82,7 @@ Based on S-300 9M96E2.
     Damage                       40        -> 120  
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 1
-    HomingForesightAmount        0.2       -> 1
+    HomingForesightAmount        0.2       -> 0.9
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 1
