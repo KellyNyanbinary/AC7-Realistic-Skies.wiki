@@ -406,3 +406,22 @@ Based on GAU-22.
 
     Damage                       7.5       -> 20  
     LoadTime                     N/A       -> 0.018  
+
+### LAAM x0
+Based on AIM-54 Phoenix and Meteor.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_x0.uasset`
+
+    MaxHomingAngle               70        -> 60  
+    MaxRotationAngle             55        -> 30  
+    ReducedHomingRotationAngle   20        -> 15 
+    SpeedMaximum                 27777.78  -> 17000  
+    Acceleration                 5000      -> 2000  
+    IgnitionInitialSpeed         833.3334  -> 1000  
+    Damage                       80        -> 120
+    LifeTime                     15        -> 40
+    MaxLoadedCount               2         -> 64 
+    LockonAngle                  27.5      -> 60  
+    LockonRange                  50000     -> 400000  
+    TargetSelectionMidRange      100000    -> 500000
+    HomingForesightAmount        N/A       -> 1  
+
