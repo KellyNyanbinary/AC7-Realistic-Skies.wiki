@@ -322,6 +322,7 @@ Based on S-300 9M96E2.
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\ms11_wp_vls.uasset`
     
     LoadTime                     20        -> N/A
+    HomingForesightAmount        N/A       -> 1
 
 ### VLS 2 Mission 11
 Based on S-300 9M96E2.  
