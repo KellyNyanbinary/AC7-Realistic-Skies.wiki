@@ -86,7 +86,7 @@ Modified AIM-9 Sidewinder.
     Acceleration                 2500      -> 1500  
     Damage                       60        -> 80  
     LifeTime                     9         -> 20  
-    MaxLoadedCount               2         -> 4  
+    MaxLoadedCount               2         -> 64
     LockonAngle                  32.5      -> 60  
     LockonRange                  25000     -> 40000  
     HomingForesightAmount        N/A       -> 1  
@@ -104,6 +104,7 @@ Modified AIM-9 Sidewinder.
     InitialSpeed                 1111.111  -> 500
     Damage                       60        -> 80  
     LifeTime                     9         -> 20   
+    MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
     LockonRange                  37500     -> 40000  
     HomingForesightAmount        N/A       -> 1  
@@ -141,6 +142,7 @@ AIM-7 Sparrow on crack.
     IgnitionInitialSpeed         1666.667  -> 1000  
     Damage                       80        -> 120
     LifeTime                     9         -> 40  
+    MaxLoadedCount               2         -> 64 
     LockonAngle                  27.5      -> 60  
     LockonRange                  50000     -> 350000  
     TargetSelectionMidRange      100000    -> 500000
@@ -158,7 +160,8 @@ Based on AIM-54 Phoenix and Meteor.
     Acceleration                 5000      -> 2000  
     IgnitionInitialSpeed         833.3334  -> 1000  
     Damage                       80        -> 120
-    LifeTime                     15        -> 40  
+    LifeTime                     15        -> 40
+    MaxLoadedCount               2         -> 64 
     LockonAngle                  27.5      -> 60  
     LockonRange                  50000     -> 400000  
     TargetSelectionMidRange      100000    -> 500000
@@ -217,6 +220,7 @@ Based on AGM-88 HARM.
     AreaOfEffectDamage           60        -> 160  
     Damage                       60        -> 160  
     LifeTime                     15        -> 40  
+    MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
     LockonRange                  65000     -> 300000  
 
@@ -231,6 +235,7 @@ Based on AGM-84 Harpoon and Kh-31.
     AreaOfEffectDamage           80        -> 120
     Damage                       80        -> 200  
     LifeTime                     15        -> 40  
+    MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
     LockonRange                  70000     -> 250000  
 
@@ -240,7 +245,7 @@ Based on AGM-84 Harpoon and Kh-31.
     InitialSpeed                 1388.889  -> 0  
     Damage                       60        -> 160
     LoadTime                     7         -> 8  
-    MaxLoadedCount               2         -> 4  
+    MaxLoadedCount               2         -> 64
 
 ### GPB
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gpb_a0.uasset`
@@ -248,7 +253,7 @@ Based on AGM-84 Harpoon and Kh-31.
     InitialSpeed                 277.7778  -> 0  
     Damage                       120       -> 240
     LoadTime                     11        -> 12  
-    MaxLoadedCount               2         -> 4  
+    MaxLoadedCount               2         -> 64  
     LockonAngle                  22.5      -> 45  
 
 ### SFFS
@@ -256,7 +261,8 @@ Based on AGM-84 Harpoon and Kh-31.
 
     ChildInitialSpeed            555.5555  -> 500  
     InitialSpeed                 694.4445  -> 0  
-    FreefallAcceleration         735       -> 980  
+    FreefallAcceleration         735       -> 980
+    MaxLoadedCount               2         -> 64 
 
 #### SFFS Child
 `Nimbus\Content\Blueprint\Weapons\Player\Base\SFFS_Child_Bomb.uasset`
