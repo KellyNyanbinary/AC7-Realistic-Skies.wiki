@@ -73,6 +73,9 @@ Based on 9K33 Osa.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
 
+    OmnidirectionalDuration      3.3       -> N/A
+    OmnidirectionalAbility       135       -> N/A
+    MaxHomingAngle               90        -> 120
     MaxRotationAngle             55        -> 40
     HomingReductionInCloud       0.3       -> 0
     SpeedMaximum                 13333.33  -> 10000
@@ -88,12 +91,12 @@ Based on S-300 9M96E2.
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
-    TickDistanceUU(0)
 
 ### VLS 2
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
     
+    OmnidirectionalAbility       112       -> N/A
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
     MaxRotationAngle             43        -> 60
@@ -101,7 +104,6 @@ Based on S-300 9M96E2.
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
     Damage                       N/A       -> 80
-    HomingForesightAmount        N/A       -> 1
 
 ### Gun
 Based on M61 vulcan cannon.  
