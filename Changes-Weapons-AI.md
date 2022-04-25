@@ -101,6 +101,7 @@ Based on S-300 9M96E2.
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
     Damage                       N/A       -> 80
+    HomingForesightAmount        N/A       -> 1
 
 ### Gun
 Based on M61 vulcan cannon.  
