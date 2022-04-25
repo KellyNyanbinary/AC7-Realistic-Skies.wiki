@@ -82,7 +82,7 @@ Based on S-300 9M96E2.
     Damage                       40        -> 120  
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 1
-    HomingForesightAmount        0.2       -> 0.9
+    HomingForesightAmount        0.2       -> 1
     LockonRange                  42000     -> 300000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 1
