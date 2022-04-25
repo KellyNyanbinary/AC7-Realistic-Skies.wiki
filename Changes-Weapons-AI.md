@@ -76,7 +76,7 @@ Based on S-300 9M96E2.
     OmnidirectionalDuration      3.3       -> N/A
     OmnidirectionalAbility       135       -> N/A
     MaxHomingAngle               90        -> 120
-    MaxRotationAngle             55        -> 40
+    MaxRotationAngle             55        -> 90
     HomingReductionInCloud       0.3       -> 0
     SpeedMaximum                 13333.33  -> 10000
     Acceleration                 1527.778  -> 2000 
@@ -99,7 +99,7 @@ Based on S-300 9M96E2.
     OmnidirectionalAbility       112       -> N/A
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
-    MaxRotationAngle             43        -> 60
+    MaxRotationAngle             43        -> 120
     Acceleration                 1111.111  -> N/A
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
