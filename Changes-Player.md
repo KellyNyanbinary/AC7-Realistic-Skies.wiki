@@ -8,3 +8,12 @@
     FlareEffectiveRangeSquared   1E+08     -> 9E+08
     FlareReloadTime              5         -> 1
     MaxFlareCount                5         -> 50
+
+### AcePlayerPawn_f15c
+`Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn_f15c.uasset`
+
+    Import Data
+    -8   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0)
+    -62  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) -> 
+ |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0)
+    -88 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) | plwp_4aam_a0_C(0) | -62 | Default__plwp_4aam_a0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) | plwp_6aam_a0_C(0) | -62 | Default__plwp_6aam_a0_C(0)
