@@ -1,3 +1,5 @@
+# Deprecated, go [here](https://docs.google.com/spreadsheets/u/0/d/1BKWbxQ8D6JemnWy4QNVH3Kn1WwUVxyXw7yZbXjsaCow/htmlview#)
+
 # Base Game
 ## American/Japanese
 ### F-104C 
