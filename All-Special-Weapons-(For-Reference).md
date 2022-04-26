@@ -2,23 +2,30 @@
 ## American/Japanese
 ### F-104C 
 ![SAAM](https://i.imgur.com/EbO86VO.png)  
+AIM-7 Sparrow  
 ![GRKT](https://i.imgur.com/jYVlz3U.png)  
 ![HPAA](https://i.imgur.com/8DZkaMs.png)  
+AIM-9X Sidewinder  
 ### A-10C 
 ![UGB](https://i.imgur.com/MIHnsEx.png)  
 ![RKT](https://i.imgur.com/eu1vejf.png)  
 ![4AGM](https://i.imgur.com/j9MZ5Nc.png)  
+AGM-65 Maverick  
 ### F-2A 
 ![LASM](https://i.imgur.com/fcijrWI.png)  
 ![HVAA](https://i.imgur.com/FcCl3sP.png)  
 ![RKT](https://i.imgur.com/DzJW1vh.png)  
 ### F-14D 
 ![LAAM](https://i.imgur.com/8SMJMmN.png)  
+AIM-54 Phoenix  
 ![GPB](https://i.imgur.com/rmA1BxD.png)  
 ![8AAM](https://i.imgur.com/xCXqQUF.png)
+AIM-120D AMRAAM  
 ### F-15C 
 ![SASM](https://i.imgur.com/czgKCoc.png)  
+AIM-132 ASRAAM  
 ![4AAM](https://i.imgur.com/5HU5AlG.png)  
+AIM-120D AMRAAM  
 ![PLSL](https://i.imgur.com/QHLWOE8.png)  
 ### F-15J 
 ![HCAA](https://i.imgur.com/w5phyyb.png)  
@@ -26,6 +33,7 @@
 ![QAAM](https://i.imgur.com/RRtfiNK.png)  
 ### F-15E 
 ![6AAM](https://i.imgur.com/ObxJMma.png)  
+AIM-120D AMRAAM  
 ![SFFS](https://i.imgur.com/bTCPCEO.png)  
 ![TLS](https://i.imgur.com/hq1a2ux.png)  
 ### F/A-18F 
