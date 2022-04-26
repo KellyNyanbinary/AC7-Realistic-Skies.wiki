@@ -75,6 +75,7 @@
 
     f35c
     GunLoadCount                 2400      -> 2200
+    SpWeaponID2                  4aam      -> 6aam
     SpWeaponLoadCount3           32        -> 64
     FlareLoadCount               4         -> 50
 
