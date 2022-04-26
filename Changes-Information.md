@@ -62,6 +62,7 @@
 
     f15c
     GunLoadCount                 2400      -> 9400
+    SpWeaponID2                  4aam      -> 6aam
     FlareLoadCount               4         -> 50
 
     f18f
