@@ -2,7 +2,6 @@
 # AAM 
 ## 4AAM 
 ### AIM-120C AMRAAM 
-Users: 
 * F-16C 
 * F-15C 
 * F-35C 
@@ -12,7 +11,6 @@ Users:
 * F/A-18F Block III
 
 ### R-77-1 
-Users: 
 * MiG-29A 
 * Su-37 
 
@@ -29,12 +27,10 @@ Users:
 
 ## 8AAM 
 ### AIM-120C AMRAAM
-Users: 
 * F-14D  
 * F-22A  
 
 ## SAAM 
 ### AIM-7 Sparrow 
-Users: 
 * F-104C 
 * F-15J 
