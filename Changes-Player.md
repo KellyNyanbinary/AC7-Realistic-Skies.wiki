@@ -14,6 +14,5 @@
 
     Import Data
     -8   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0)
-    -62  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) -> 
- |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0)
+    -62  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) ->  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0)
     -88 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) | plwp_4aam_a0_C(0) | -62 | Default__plwp_4aam_a0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) | plwp_6aam_a0_C(0) | -62 | Default__plwp_6aam_a0_C(0)
