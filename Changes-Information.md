@@ -161,6 +161,7 @@
 
     su30
     GunLoadCount                 800       -> 1500
+    SpWeaponID3                  4aam      -> 6aam
     FlareLoadCount               4         -> 50
 
     adf11f
