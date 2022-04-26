@@ -16,3 +16,19 @@
     -8   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0)
     -62  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) ->  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0)
     -88 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) | plwp_4aam_a0_C(0) | -62 | Default__plwp_4aam_a0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) | plwp_6aam_a0_C(0) | -62 | Default__plwp_6aam_a0_C(0)
+
+### AcePlayerPawn_f35c
+`Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn_f35c.uasset`
+
+    Import Data
+    -9   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0)
+    -68  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) ->  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0)
+    -95 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) | plwp_4aam_a0_C(0) | -62 | Default__plwp_4aam_a0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) | plwp_6aam_a0_C(0) | -62 | Default__plwp_6aam_a0_C(0)
+
+### AcePlayerPawn_su30
+`Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn_su30.uasset`
+
+    Import Data
+    -8   |  |  | plwp_4aam_r0_C(0) ->  |  |  | plwp_6aam_r0_C(0)
+    -64  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_r0(0) ->  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_r0(0)
+    -95 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_r0(0) | plwp_4aam_r0_C(0) | -62 | Default__plwp_4aam_r0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_r0(0) | plwp_6aam_r0_C(0) | -62 | Default__plwp_6aam_r0_C(0)
