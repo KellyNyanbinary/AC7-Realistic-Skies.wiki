@@ -168,6 +168,7 @@
     FlareLoadCount               2         -> 50
 
     x02s
+    SpWeaponID1                  4aam      -> 6aam
     FlareLoadCount               2         -> 50
 
     su30sm
