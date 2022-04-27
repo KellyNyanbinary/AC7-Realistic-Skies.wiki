@@ -176,11 +176,11 @@ AIM-7 Sparrow on crack.
     LoadTime                     N/A       -> 8  
 
 ### LAAM
-Based on AIM-54 Phoenix and Meteor.  
+Based on AIM-54 Phoenix.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_laam_a0.uasset`
 
     MaxHomingAngle               70        -> 60  
-    MaxRotationAngle             55        -> 30  
+    MaxRotationAngle             55        -> 25  
     ReducedHomingRotationAngle   20        -> 15 
     SpeedMaximum                 27777.78  -> 17000  
     Acceleration                 5000      -> 2000  
@@ -189,7 +189,7 @@ Based on AIM-54 Phoenix and Meteor.
     LifeTime                     15        -> 40
     MaxLoadedCount               2         -> 64 
     LockonAngle                  27.5      -> 60  
-    LockonRange                  50000     -> 400000  
+    LockonRange                  100000    -> 380000  
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
 
@@ -463,7 +463,7 @@ Based on AAM-4B.
     LockonRange                  N/A       -> 240000  
 
 ### 6AAM r0 
-Based on AAM-4B.  
+Based on R-77-1.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_r0.uasset`
 
     LockonRange                  N/A       -> 220000  
@@ -483,8 +483,29 @@ New file based on `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_x
     1 plwp_4aam_x0_C(0) -> plwp_6aam_x0_C(0)
     2 Default__plwp_4aam_x0_C(0) -> Default__plwp_6aam_x0_C(0)
 
+### LAAM e0
+Based on Meteor.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_e0.uasset`
+
+    MaxRotationAngle             N/A       -> 30  
+    LockonRange                  N/A       -> 400000  
+
+### LAAM r0
+Based on R-33S.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_r0.uasset`
+
+    SpeedMaximum                 N/A       -> 15300  
+    LockonRange                  N/A       -> 320000  
+
+### LAAM r1
+Based on R-77PD.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_r1.uasset`
+
+    MaxRotationAngle             N/A       -> 30  
+    LockonRange                  N/A       -> 360000  
+
 ### LAAM x0
-Based on AIM-54 Phoenix and Meteor.  
+Based on VFDR-FVC.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_x0.uasset`
 
     MaxHomingAngle               70        -> 60  
@@ -497,7 +518,7 @@ Based on AIM-54 Phoenix and Meteor.
     LifeTime                     15        -> 40
     MaxLoadedCount               2         -> 64 
     LockonAngle                  27.5      -> 60  
-    LockonRange                  50000     -> 400000  
+    LockonRange                  100000    -> 400000  
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
 
