@@ -7,7 +7,7 @@
     HomingForesightAmount        N/A       -> 1
 
 ### MSL
-Based on Aim-9M Sidewinder.  
+Based on Aim-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_msl_a0.uasset`
 
     SpeedMaximum                 10833.33  -> 8500  
@@ -32,7 +32,7 @@ Based on AIM-120C AMRAAM.
     HomingDelayFromStart         0.3       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
     ReducedHomingRotationAngle   30        -> 20  
-    SpeedMaximum                 13333.33  -> 12000  
+    SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
     LifeTime                     9         -> 40  
@@ -52,7 +52,7 @@ Based on AIM-120C AMRAAM.
     HomingDelayFromStart         0.5       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
     ReducedHomingRotationAngle   30        -> 20  
-    SpeedMaximum                 13333.33  -> 12000  
+    SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
     LifeTime                     9         -> 40  
@@ -71,7 +71,7 @@ Based on AIM-120C AMRAAM.
     HomingDelayFromStart         0.6       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
     ReducedHomingRotationAngle   30        -> 20  
-    SpeedMaximum                 13333.33  -> 12000  
+    SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
     LifeTime                     9         -> 40  
@@ -438,11 +438,41 @@ Based on M61 Vulcan cannon.
     LoadTime                     0.05      -> 0.01  
 
 # Variation
-### 6AAM_x0 Dark Fire
+### 4AAM f0 
+Based on MICA-EM.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_f0.uasset`
+
+    LockonRange                  N/A       -> 120000  
+
+### 4AAM r0 
+Based on R-77-1.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_r0.uasset`
+
+    LockonRange                  N/A       -> 220000  
+
+### 4AAM r1 
+Based on R-77M.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_r1.uasset`
+
+    LockonRange                  N/A       -> 380000  
+
+### 6AAM j0 
+Based on AAM-4B.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_j0.uasset`
+
+    LockonRange                  N/A       -> 240000  
+
+### 6AAM r0 
+Based on AAM-4B.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_r0.uasset`
+
+    LockonRange                  N/A       -> 220000  
+
+### 6AAM x0 Dark Fire
 Dark Fire 6AAM for X-02S
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_x0.uasset`
 
-Based on `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_x0.uasset`
+New file based on `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_x0.uasset`
 
     Import Data
     -1   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0) 
@@ -471,7 +501,7 @@ Based on AIM-54 Phoenix and Meteor.
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
 
-### Gun_x1 
+### Gun x1 
 Variation of Gun for GSh-30-1.  
 Based on GSh-30-1.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x1.uasset`
@@ -480,7 +510,7 @@ Based on GSh-30-1.
     Damage                       15        -> 35  
     LoadTime                     0.15      -> 0.0333  
 
-### Gun_x2 
+### Gun x2 
 Variation of Gun for GAU-8 Avenger.  
 Based on GAU-8 Avenger.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x2.uasset`
@@ -488,7 +518,7 @@ Based on GAU-8 Avenger.
     Damage                       7.5       -> 40  
     LoadTime                     N/A       -> 0.015  
 
-### Gun_35 (Copy of Gun_x2) (Broken) 
+### Gun 35 (Copy of Gun_x2) (Broken) 
 Variation of Gun for GAU-22.  
 Based on GAU-22.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_35.uasset`
