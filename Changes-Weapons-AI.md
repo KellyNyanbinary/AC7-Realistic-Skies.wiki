@@ -1,9 +1,4 @@
 # Base 
-### MSL_CaseClass
-`Nimbus\Content\Blueprint\Weapons\MSL_BaseClass.uasset`
-
-    HomingForesightAmount        N/A       -> 1
-
 ### MSL
 Based on Aim-9M Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
