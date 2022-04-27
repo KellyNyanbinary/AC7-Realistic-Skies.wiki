@@ -1,6 +1,6 @@
 # Base 
 ### MSL
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
 
     MaxHomingAngle               60        -> 90
@@ -24,7 +24,7 @@ Based on Aim-9M Sidewinder.
     
 
 ### MSL Ally
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_msl.uasset`
 
     Damage                       N/A       -> 800
@@ -221,7 +221,7 @@ Based on M61 vulcan cannon.
     
 ### MSL No Collision
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noCollision.uasset`
 
     Damage                       0         -> N/A
@@ -231,14 +231,14 @@ Based on Aim-9M Sidewinder.
 
 ### MSL No Damage
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_noDmg.uasset`
 
     Damage                       0         -> N/A
 
 ### MSL X5_Hihoming
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_msl_X5_Hihoming.uasset`
     
     InitialSpeed                 1111.111  -> N/A
@@ -246,35 +246,35 @@ Based on Aim-9M Sidewinder.
 
 ### MSL X2
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX2.uasset`
     
     Damage                       80        -> N/A
 
 ### MSL X3
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX3.uasset`
     
     Damage                       120       -> N/A
 
 ### MSL X5
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX5.uasset`
     
     Damage                       200       -> N/A
 
 ### MSL X10
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX10.uasset`
     
     Damage                       400       -> N/A
 
 ### MSL SP Mission 2 Ally X20
 Variation of MSL.  
-Based on Aim-9M Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ex02_ally_mslX20_AntiGround.uasset`
     
     MaxRotationAngle             70        -> N/A
