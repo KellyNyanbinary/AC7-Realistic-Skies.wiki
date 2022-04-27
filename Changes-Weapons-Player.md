@@ -1,5 +1,5 @@
 # Base
-### MSL_CaseClass
+### MSL_BaseClass
 `Nimbus\Content\Blueprint\Weapons\MSL_BaseClass.uasset`
 
     TickDistanceUU               50000     -> 500000
