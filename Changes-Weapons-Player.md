@@ -468,7 +468,7 @@ Based on R-77-1.
 
     LockonRange                  N/A       -> 220000  
 
-### 6AAM x0 Dark Fire
+### 6AAM x0 
 Dark Fire 6AAM for X-02S
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_x0.uasset`
 
