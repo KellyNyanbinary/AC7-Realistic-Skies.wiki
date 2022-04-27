@@ -431,6 +431,39 @@ Based on M61 Vulcan cannon.
     LoadTime                     0.05      -> 0.01  
 
 # Variation
+### 6AAM_x0 Dark Fire
+Dark Fire 6AAM for X-02S
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_6aam_x0.uasset`
+
+Based on `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_x0.uasset`
+
+    Import Data
+    -1   |  |  | plwp_4aam_a0_C(0) ->  |  |  | plwp_6aam_a0_C(0) 
+    -14  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) ->  |  |  | /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) 
+    -23 /Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0(0) | plwp_4aam_a0_C(0) | -14 | Default__plwp_4aam_a0_C(0) -> /Game/Blueprint/Weapons/Player/Base/plwp_6aam_a0(0) | plwp_6aam_a0_C(0) | -14 | Default__plwp_6aam_a0_C(0) 
+
+    Export Information
+    1 plwp_4aam_x0_C(0) -> plwp_6aam_x0_C(0)
+    2 Default__plwp_4aam_x0_C(0) -> Default__plwp_6aam_x0_C(0)
+
+### LAAM x0
+Based on AIM-54 Phoenix and Meteor.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_x0.uasset`
+
+    MaxHomingAngle               70        -> 60  
+    MaxRotationAngle             55        -> 30  
+    ReducedHomingRotationAngle   20        -> 15 
+    SpeedMaximum                 27777.78  -> 17000  
+    Acceleration                 5000      -> 2000  
+    IgnitionInitialSpeed         833.3334  -> 1000  
+    Damage                       80        -> 120
+    LifeTime                     15        -> 40
+    MaxLoadedCount               2         -> 64 
+    LockonAngle                  27.5      -> 60  
+    LockonRange                  50000     -> 400000  
+    TargetSelectionMidRange      100000    -> 500000
+    HomingForesightAmount        N/A       -> 1  
+
 ### Gun_x1 
 Variation of Gun for GSh-30-1.  
 Based on GSh-30-1.  
@@ -461,24 +494,6 @@ Based on GAU-22.
 
     Damage                       7.5       -> 20  
     LoadTime                     N/A       -> 0.018  
-
-### LAAM x0
-Based on AIM-54 Phoenix and Meteor.  
-`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_x0.uasset`
-
-    MaxHomingAngle               70        -> 60  
-    MaxRotationAngle             55        -> 30  
-    ReducedHomingRotationAngle   20        -> 15 
-    SpeedMaximum                 27777.78  -> 17000  
-    Acceleration                 5000      -> 2000  
-    IgnitionInitialSpeed         833.3334  -> 1000  
-    Damage                       80        -> 120
-    LifeTime                     15        -> 40
-    MaxLoadedCount               2         -> 64 
-    LockonAngle                  27.5      -> 60  
-    LockonRange                  50000     -> 400000  
-    TargetSelectionMidRange      100000    -> 500000
-    HomingForesightAmount        N/A       -> 1  
 
 ### TLS x1
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_tls_x1.uasset`
