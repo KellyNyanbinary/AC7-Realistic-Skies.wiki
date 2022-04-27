@@ -24,7 +24,7 @@ Based on Aim-9M Sidewinder.
     MaxRotationAngle             N/A       -> 60  
 
 ### 4AAM
-Based on AIM-120D AMRAAM.  
+Based on AIM-120C AMRAAM.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_4aam_a0.uasset`
 
     MaxRotationAngle             43.5      -> 40  
@@ -44,7 +44,7 @@ Based on AIM-120D AMRAAM.
     IgnitionInitialSpeed         N/A       -> 500  
 
 ### 6AAM
-Based on AIM-120D AMRAAM.  
+Based on AIM-120C AMRAAM.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_6aam_a0.uasset`
 
     MaxRotationAngle             38        -> 40  
@@ -63,7 +63,7 @@ Based on AIM-120D AMRAAM.
     HomingForesightAmount        N/A       -> 1  
 
 ### 8AAM
-Based on AIM-120D AMRAAM.  
+Based on AIM-120C AMRAAM.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_8aam_a0.uasset`
 
     MaxRotationAngle             35        -> 40  
