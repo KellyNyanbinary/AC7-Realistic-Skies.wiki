@@ -38,7 +38,7 @@ Based on AIM-120D AMRAAM.
     LifeTime                     9         -> 40  
     LoadTime                     11        -> 12  
     LockonAngle                  32.5      -> 60  
-    LockonRange                  45000     -> 300000  
+    LockonRange                  45000     -> 200000  
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
     IgnitionInitialSpeed         N/A       -> 500  
@@ -57,7 +57,7 @@ Based on AIM-120D AMRAAM.
     Damage                       80        -> 120
     LifeTime                     9         -> 40  
     LockonAngle                  32.5      -> 60  
-    LockonRange                  45000     -> 300000  
+    LockonRange                  45000     -> 200000  
     TargetSelectionMidRange      100000    -> 500000
     IgnitionInitialSpeed         416.6667  -> 500  
     HomingForesightAmount        N/A       -> 1  
@@ -78,7 +78,7 @@ Based on AIM-120D AMRAAM.
     bMultipleLockOn              True      -> False  
     LoadTime                     18        -> 24  
     LockonAngle                  32.5      -> 60  
-    LockonRange                  55000     -> 300000  
+    LockonRange                  55000     -> 200000  
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
     IgnitionInitialSpeed         N/A       -> 500  
