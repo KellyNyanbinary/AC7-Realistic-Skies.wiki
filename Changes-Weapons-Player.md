@@ -7,7 +7,7 @@
     HomingForesightAmount        N/A       -> 1
 
 ### MSL
-Based on Aim-9L Sidewinder.  
+Based on AIM-9L Sidewinder.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_msl_a0.uasset`
 
     SpeedMaximum                 10833.33  -> 8500  
