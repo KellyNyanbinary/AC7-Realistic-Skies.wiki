@@ -113,38 +113,38 @@
 ### Gorshkov-class (Aegis)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_gors.uasset`
 
-    MaxHealth                    200       -> 350
-    KillBountyScore              700       -> 800
+    MaxHealth                    200       -> 3400
+    KillBountyScore              700       -> 3200
 
 ### Grigorovich-class (Frigate) 
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_grig.uasset`
 
-    MaxHealth                    80        -> 300
-    KillBountyScore              200       -> 700
+    MaxHealth                    80        -> 3100
+    KillBountyScore              200       -> 2800
 
 ### Kirov-class (Battlecruiser)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_krov.uasset`
 
-    MaxHealth                    320       -> 800
-    KillBountyScore              450       -> 2200
+    MaxHealth                    320       -> 7800
+    KillBountyScore              450       -> 8600
 
 ### Kuznetsov-class (Aircraft carrier)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_kuzn.uasset`
 
-    MaxHealth                    400       -> 1000
-    KillBountyScore              1000      -> 3000
+    MaxHealth                    400       -> 11000
+    KillBountyScore              1000      -> 13000
 
 ### Slava-class (Cruiser)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_slav.uasset`
 
-    MaxHealth                    200       -> 500
-    KillBountyScore              400       -> 1200
+    MaxHealth                    200       -> 4900
+    KillBountyScore              400       -> 4900
 
 ### Udaloy-class (Cruiser)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_udal.uasset`
 
-    MaxHealth                    120       -> 450
-    KillBountyScore              300       -> 1000
+    MaxHealth                    120       -> 4200
+    KillBountyScore              300       -> 4100
 
 # Difficulty 
 ## FlrConfig 
