@@ -214,24 +214,26 @@ Based on AIM-7 Sparrow.
     SelectionAssistAngleForRemotePlayer 13 -> 60
 
 ### 4AGM
-Based on Maverick.  
+Based on AGM-65D Maverick.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_4agm_a0.uasset`
 
     MaxHomingAngle               120       -> 90  
     SpeedMaximum                 10000     -> 3200  
     Acceleration                 1805.556  -> 500  
+    Damage                       80        -> 600
     LifeTime                     9         -> 20  
     InitialSpeed                 1805.556  -> 0  
     LockonAngle                  27.5      -> 45  
     LockonRange                  35000     -> 40000  
 
 ### 8AGM
-Based on SPEAR 3 and Brimstone.  
+Based on Brimstone.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_8agm_a0.uasset`
 
     MaxHomingAngle               120       -> 90  
     SpeedMaximum                 10000     -> 4500  
     Acceleration                 1805.556  -> 500  
+    Damage                       80        -> 70
     LifeTime                     9         -> 20  
     InitialSpeed                 1805.556  -> 0  
     bMultipleLockOn              True      -> False  
@@ -239,15 +241,15 @@ Based on SPEAR 3 and Brimstone.
     LockonRange                  40000     -> 100000  
 
 ### LACM
-Based on Storm Shadow / SCALP.  
+Based on SCALP-EG.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lacm_f0.uasset`
 
     MaxRotationAngle             45        -> 30  
     SpeedMaximum                 18055.56  -> 3400  
     Acceleration                 1805.556  -> 200  
-    ExplosionRadius              1500      -> 2000  
-    AreaOfEffectDamage           100       -> 300  
-    Damage                       100       -> 300  
+    ExplosionRadius              1500      -> 9000  
+    AreaOfEffectDamage           100       -> 4500 
+    Damage                       100       -> 4500
     LifeTime                     15        -> 300  
     LoadTime                     13        -> 12  
     LockonRange                  100000    -> 1000000  
@@ -263,63 +265,75 @@ Based on AGM-88 HARM.
     SpeedMaximum                 12500     -> 7000  
     Acceleration                 2361.111  -> 1000  
     IgnitionInitialSpeed         277.7778  -> 100  
-    AreaOfEffectDamage           60        -> 160  
-    Damage                       60        -> 160  
+    ExplosionRadius              1000      -> 1400
+    AreaOfEffectDamage           60        -> 700  
+    Damage                       60        -> 700  
     LifeTime                     15        -> 40  
     MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
-    LockonRange                  65000     -> 300000  
+    LockonRange                  65000     -> 220000  
 
 ### LASM
-Based on AGM-84 Harpoon and Kh-31.  
+Based on AGM-84 Harpoon.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_lasm_a0.uasset`
 
     ReducedHomingDuration        2.1       -> 0
     ReducedHomingRotationAngle   10        -> 15  
-    SpeedMaximum                 16666.67  -> 5000  
+    SpeedMaximum                 16666.67  -> 3400  
     Acceleration                 2777.778  -> 1000  
-    AreaOfEffectDamage           80        -> 120
-    Damage                       80        -> 200  
+    ExplosionRadius              500       -> 2300
+    AreaOfEffectDamage           80        -> 1100
+    Damage                       80        -> 2300  
     LifeTime                     15        -> 40  
     MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
     LockonRange                  70000     -> 250000  
 
 ### UGB
+Based on Mk 82 bomb.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_ugb_a0.uasset`
 
-    InitialSpeed                 1388.889  -> 0  
-    Damage                       60        -> 160
+    InitialSpeed                 1388.889  -> 0
+    ImpactRadius                 1250      -> 1900
+    Damage                       60        -> 870
     LoadTime                     7         -> 8  
     MaxLoadedCount               2         -> 64
 
-### GPB
+### GPB  
+Based on GBU-24/BLU-109 bomb.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gpb_a0.uasset`
 
     InitialSpeed                 277.7778  -> 0  
-    Damage                       120       -> 240
+    ImpactRadius                 600       -> 2400
+    Damage                       120       -> 2400
     LoadTime                     11        -> 12  
     MaxLoadedCount               2         -> 64  
     LockonAngle                  22.5      -> 45  
 
 ### SFFS
+Based on CBU-87 bomb.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sffs_a0.uasset`
 
+    ScatterCount                 12        -> 20
     ChildInitialSpeed            555.5555  -> 500  
     InitialSpeed                 694.4445  -> 0  
     FreefallAcceleration         735       -> 980
+    Damage                       40        -> 600
     MaxLoadedCount               2         -> 64 
 
 #### SFFS Child
+Based on BLU-97/B.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\SFFS_Child_Bomb.uasset`
 
-    Damage                       40        -> 80
+    ImpactRadius                 800       -> 300
+    Damage                       40        -> 30
 
 ### SOD
+Based on AGM-154A.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sod_a0.uasset`
 
     DispersionIntervalSquared    250000    -> 160000  
-    DispersionCount              11        -> 16  
+    DispersionCount              11        -> 15  
     MaxRotationAngle             60        -> 30  
     HomingReductionInCloud       0         -> 0.3  
     HomingCloudThreshold         0         -> 0.3  
@@ -331,25 +345,31 @@ Based on AGM-84 Harpoon and Kh-31.
     LockonRangeReductionInCloud  0         -> 0.2  
 
 #### SOD_Child
+Based on BLU-97/B.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\SOD_Child_Bomb.uasset`
 
+    ImpactRadius                 500       -> 300
     FreefallAcceleration         800       -> 980
     InitialSpeed                 138.888   -> 0  
-    Damage                       40        -> 80
+    Damage                       40        -> 30
 
 ### FAEB
+Based on BLU-96.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_faeb_a0.uasset`
 
     InitialSpeed                 1388.889  -> 0  
-    LoadTime                     10.5      -> 12  
-    Damage                       67        -> 120  
+    ImpactRadius                 2850      -> 8000
+    Damage                       67        -> 4000  
+    LoadTime                     10.5      -> 12 
     MaxLoadedCount               N/A       -> 2  
 
 ### XSDB
+Based on GBU-53B.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_xsdb_a0.uasset`
 
+    ImpactRadius                 300       -> 960
     InitialSpeed                 277.7778  -> 0  
-    Damage                       60        -> 80 
+    Damage                       60        -> 480 
     MaxLoadedCount               4         -> 64
     LockonAngle                  30        -> 45
     LockonRange                  30000     -> 50000
