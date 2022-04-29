@@ -20,7 +20,7 @@ Lockon angle:
 * GPS: 120  
 
 Ship health: 50 * displacement (tons) ^ 0.5 rounded up to the nearest 100.  
-Ship points: 5 * displacement (tons) ^ 0.6 rounded up to the nearest 100. 
+Ship points: 10 * displacement (tons) ^ 0.6 rounded up to the nearest 100. 
 
 Mach 1 ~= 340 m/s  
 4 s per air-to-air missile load
