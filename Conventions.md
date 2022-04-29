@@ -19,7 +19,7 @@ Lockon angle:
 * Laser: 45
 * GPS: 120  
 
-Ship health: 5 * displacement (tons) ^ 0.5 rounded up to the nearest 50 or 100.  
+Ship health: 50 * displacement (tons) ^ 0.5 rounded up to the nearest 100.  
 Ship points: 5 * displacement (tons) ^ 0.6 rounded up to the nearest 100. 
 
 Mach 1 ~= 340 m/s  
