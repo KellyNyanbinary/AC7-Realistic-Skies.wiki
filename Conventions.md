@@ -19,10 +19,10 @@ Lockon angle:
 * Laser: 45
 * GPS: 120  
 
-Ship health: 50 * displacement (tons) ^ 0.5 rounded up to the nearest 100.  
-Ship points: 20 * displacement (tons) ^ 0.6 rounded up to the nearest 100.  
-Missiles and bombs deal approximately 10 * warhead mass in kg.  
-Impact radius/damage radius in meters is approximately 2 * warhead mass in kg. 
+Ship health: `50 * displacement (tons) ^ 0.5 rounded up to the nearest 100`.  
+Ship points: `20 * displacement (tons) ^ 0.6 rounded up to the nearest 100`.  
+Missiles and bombs deal approximately `10 * warhead mass in kg`.  
+Impact radius/damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration missile/bombs. 
 
 Mach 1 ~= 340 m/s  
 4 s per air-to-air missile load
