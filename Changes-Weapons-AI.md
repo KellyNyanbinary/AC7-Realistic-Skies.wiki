@@ -174,7 +174,7 @@ Based on Kashtan.
     FCSActivationDist            80000     -> 160000
     SearchType                   N/A       -> EnumProperty(0) | | EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
     FCSVolleyTime                5         -> 2
-    FCSVolleyFireInterval        5         -> 2
+    FCSVolleyFireInterval        5         -> 5
     Damage                       N/A       -> 5
     DamageStartDelaySeconds      N/A       -> 1
     DamageIntervalSeconds        N/A       -> 0.5
