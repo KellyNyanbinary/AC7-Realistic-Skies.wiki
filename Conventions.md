@@ -22,6 +22,7 @@ Lockon angle:
 Ship health: 50 * displacement (tons) ^ 0.5 rounded up to the nearest 100.  
 Ship points: 20 * displacement (tons) ^ 0.6 rounded up to the nearest 100. 
 Missiles deal approximately 10 * warhead mass in kg. 
+Impact radius/damage radius in meters is approximately 2 * warhead mass in kg. 
 
 Mach 1 ~= 340 m/s  
 4 s per air-to-air missile load
