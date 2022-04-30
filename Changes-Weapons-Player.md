@@ -306,7 +306,7 @@ Based on GBU-24/BLU-109 bomb.
     InitialSpeed                 277.7778  -> 0  
     ImpactRadius                 600       -> 2400
     Damage                       120       -> 2400
-    LoadTime                     11        -> 12  
+    LoadTime                     11        -> 6
     MaxLoadedCount               2         -> 64  
     LockonAngle                  22.5      -> 45  
 
