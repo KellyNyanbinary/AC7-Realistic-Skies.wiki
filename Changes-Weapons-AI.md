@@ -138,6 +138,7 @@ Based on main guns on ZSU-23-4 Shilka.
     FCSVolleyRestInterval        3         -> 2
     FCSActivationDist            20000     -> 30000
     FCSForesightAmount           N/A       -> 1
+    FreefallAcceleration         N/A       -> 980
 
 ### AA Gun Emitter
 Based on main guns on ZSU-23-4 Shilka.  
@@ -195,6 +196,7 @@ Based on Kashtan.
 Based on AK130.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_artillery_vesselgun.uasset`
 
+    FreefallAcceleration         0         -> 980
     Damage                       40        -> 80
     LoadTime                     5         -> 1
     FCSActivationTime            100       -> 5
@@ -218,6 +220,21 @@ Based on M61 vulcan cannon.
     bPrediction                  True      -> N/A
     BulletSpeedKmphForPrediction 2300      -> N/A
     MissileRefCountLimit         3         -> N/A
+
+### Vessel Gun Artillery SP Mission 2
+`Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_artillery_vesselgun.uasset`
+
+    InitialSpeed                 13888.89  -> N/A
+    FreefallAcceleration         0         -> N/A
+    Damage                       8         -> N/A
+    LoadTime                     5         -> N/A
+    FCSAngleLimit                180       -> N/A
+    FCSActivationTime            8         -> N/A
+    FCSVolleyTime                4         -> N/A
+    FCSVolleyFireInterval        0.75      -> N/A
+    FCSVolleyRestInterval        6.5       -> N/A
+    FCSForesightAmount           0.09      -> N/A
+    FCSActivationDist            200000    -> N/A
     
 ### MSL No Collision
 Variation of MSL.  
