@@ -48,10 +48,10 @@ Area of effect damage is `1 * normal damage` for normal missiles and `0.5 * norm
     100 against planes, 100 against light armor, 125 against tough armor 
 
     Category07: general bomb (UGB, SFFS, etc. ) 
-    100 against planes, 125 against light armor, 50 against tough armor 
+    100 against planes, 100 against light armor, 50 against tough armor 
     
     Category08: high explosive (GRKT, RKT)
-    100 against planes, 125 against light armor, 50 against tough armor 
+    100 against planes, 100 against light armor, 50 against tough armor 
 
     Category09: laser (PLSL, TLS)
     100 against planes, 75 against light armor, 25 against tough armor
