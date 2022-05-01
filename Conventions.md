@@ -42,7 +42,7 @@ Area of effect damage is `1 * normal damage` for normal missiles and `0.5 * norm
     100 against planes, 100 against light armor, 125 against tough armor 
     
     Category05: shaped-charge anti-armor (4AGM, LACM, etc. )
-    100 against planes, 100 against light armor, 100 against tough armor 
+    100 against planes, 100 against light armor, 75 against tough armor 
     
     Category06: penetration bomb (GPB)
     100 against planes, 100 against light armor, 125 against tough armor 
