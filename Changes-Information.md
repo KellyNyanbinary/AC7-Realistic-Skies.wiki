@@ -177,6 +177,7 @@
 
     f104
     GunLoadCount                 2400      -> 7250
+    SpWeaponLoadCount2           20        -> 160
     FlareLoadCount               6         -> 50
 
     zoef
