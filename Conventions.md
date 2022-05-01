@@ -32,7 +32,7 @@ Area of effect damage is `1 * normal damage` for normal missiles and `0.5 * norm
     Category01: fragmentation (MSL)
     100 against planes, 50 against light armor, 25 against tough armor
 
-    Categor02: gun
+    Category02: gun
     100 against planes, 75 against light armor, 25 against tough armor
 
     Category03: fragmentation (4AAM, LAAM, etc. )
