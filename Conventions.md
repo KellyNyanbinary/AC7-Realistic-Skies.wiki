@@ -25,5 +25,50 @@ Missiles and bombs deal approximately `10 * warhead mass in kg`.
 Impact radius/damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration missiles/bombs. 
 Area of effect damage is `1 * normal damage` for normal missiles and `0.5 * normal damage` for penetration missiles. 
 
+Weapon Durability Config: 
+    Category01: fragmentation (MSL)
+    100 against planes, 50 against light armor, 25 against tough armor
+
+    Categor02: gun
+    100 against planes, 75 against light armor, 25 against tough armor
+
+    Category03: fragmentation (4AAM, LAAM, etc. )
+    100 against planes, 50 against light armor, 25 against tough armor 
+
+    Category04: penetration high-explosive blast (LASM)
+    100 against planes, 100 against light armor, 125 against tough armor 
+
+    Category05: shaped-charge anti-armor (4AGM, LACM, etc. )
+    100 against planes, 100 against light armor, 75 against tough armor 
+
+    Category06: penetration bomb (GPB)
+    100 against planes, 100 against light armor, 125 against tough armor 
+
+    Category07: general bomb (UGB, SFFS, etc. ) 
+    100 against planes, 125 against light armor, 50 against tough armor 
+    
+    Category08: high explosive (GRKT, RKT)
+    100 against planes, 125 against light armor, 50 against tough armor 
+
+    Category09: laser (PLSL, TLS)
+    100 against planes, 75 against light armor, 25 against tough armor
+
+    Category10: kinetic penetrator (EML)
+    100 against planes, 100 against light armor, 75 against tough armor
+
+    Category11: penetration bomb (TGTP)
+    100 against planes, 100 against light armor, 100 against tough armor 
+
+    Category12: ???
+
+    Category13: thermobaric bomb (FAEB)
+    100 against planes, 75 against light armor, 25 against tough armor 
+
+    Category14: special missile?
+    100 against planes, 100 against light armor, 100 against tough armor 
+
+    Category15: UAV
+    100 against planes, 75 against light armor, 50 against tough armor 
+
 Mach 1 ~= 340 m/s  
 4 s per air-to-air missile load
