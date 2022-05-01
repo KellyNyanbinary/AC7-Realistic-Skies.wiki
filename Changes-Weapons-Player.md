@@ -233,7 +233,6 @@ Based on Brimstone.
     MaxHomingAngle               120       -> 90  
     SpeedMaximum                 10000     -> 4500  
     Acceleration                 1805.556  -> 500  
-    Damage                       80        -> 70
     LifeTime                     9         -> 20  
     InitialSpeed                 1805.556  -> 0  
     bMultipleLockOn              True      -> False  
@@ -375,6 +374,7 @@ Based on GBU-53B.
     LockonRange                  30000     -> 50000
 
 ### GRKT
+Based on LAU-131/A (AGR-20A).  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_grkt_a0.uasset`
 
     MaxRotationAngle             45        -> 30  
@@ -383,18 +383,22 @@ Based on GBU-53B.
     SpeedMaximum                 6944.444  -> 8000  
     Acceleration                 0.2777778 -> 1000  
     InitialSpeed                 6944.444  -> 1000  
+    Damage                       40        -> 50
     LifeTime                     7.2       -> 20  
+    MaxLoadedCount               8         -> 64
     bFireAllInOneShot            True      -> False  
     bReloadOnFire                False     -> True  
     bReloadAfterAllFired         True      -> False  
     LockonAngle                  22.5      -> 45  
 
 ### RKT
+Based on LAU-131/A (M151).  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_rkt_a0.uasset`
 
     SpeedMaximum                 6944.444  -> 8000  
     InitialSpeed                 6944.444  -> 1000  
     LifeTime                     7.2       -> 20  
+    MaxLoadedCount               8         -> 64
     bFireAllInOneShot            True      -> False  
     bReloadOnFire                False     -> True  
     bReloadAfterAllFired         True      -> False  
