@@ -231,6 +231,200 @@
     MaxCount                     1         -> 2
     Delay                        0.8       -> 0.5
 
+## WeaponDurabilityConfig 
+### WeaponDurabilityConfig_ADTank
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_ADTank.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_ADTank)
+    Category01                   100       -> 50
+    Category02                   40        -> 75
+    Category03                   100       -> 50
+    Category04                   80        -> 100
+    Category05                   80        -> 100
+    Category06                   60        -> 100
+    Category07                   100       -> 100
+    Category08                   80        -> 100
+    Category09                   60        -> 75
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   80        -> 75
+    Category14                   100       -> 100
+    Category15                   100       -> 75
+
+### WeaponDurabilityConfig_AIAS
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_AIAS.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_AIAS)
+    Category01                   100       -> 100
+    Category02                   40        -> 100
+    Category03                   100       -> 100
+    Category04                   40        -> 100
+    Category05                   40        -> 100
+    Category06                   25        -> 100
+    Category07                   25        -> 100
+    Category08                   15        -> 100
+    Category09                   50        -> 100
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   67        -> 100
+    Category14                   50        -> 100
+    Category15                   100       -> 100
+
+### WeaponDurabilityConfig_Plane
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Plane.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Plane)
+    Category08                   50        -> 100
+    Category12                   20        -> 100
+
+### WeaponDurabilityConfig_obj_md
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_obj_md.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_obj_md)
+    Category02                   60        -> 100
+
+### WeaponDurabilityConfig_Submarine
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Submarine.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Submarine)
+    Category01                   100       -> 25
+    Category02                   10        -> 25
+    Category03                   50        -> 25
+    Category04                   50        -> 125
+    Category05                   50        -> 75
+    Category06                   30        -> 125
+    Category07                   20        -> 50
+    Category08                   20        -> 50
+    Category09                   30        -> 25
+    Category10                   100       -> 75
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   60        -> 25
+    Category14                   80        -> 100
+    Category15                   100       -> 50
+
+### WeaponDurabilityConfig_Submarine_CIWS
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Submarine_CIWS.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Submarine_CIWS)
+    Category01                   100       -> 25
+    Category02                   10        -> 25
+    Category03                   50        -> 25
+    Category04                   50        -> 125
+    Category05                   50        -> 75
+    Category06                   30        -> 125
+    Category07                   20        -> 50
+    Category08                   20        -> 50
+    Category09                   30        -> 25
+    Category10                   100       -> 75
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   60        -> 25
+    Category14                   25        -> 100
+    Category15                   100       -> 50
+
+### WeaponDurabilityConfig_Tank
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Tank.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Tank)
+    Category01                   100       -> 50
+    Category02                   40        -> 75
+    Category03                   100       -> 50
+    Category04                   100       -> 100
+    Category05                   100       -> 100
+    Category06                   100       -> 100
+    Category07                   100       -> 100
+    Category08                   100       -> 100
+    Category09                   100       -> 75
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   100       -> 75
+    Category14                   100       -> 100
+    Category15                   100       -> 75
+
+### WeaponDurabilityConfig_UAV
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_UAV.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_UAV)
+    Category01                   200       -> 100
+    Category02                   100       -> 100
+    Category03                   100       -> 100
+    Category04                   100       -> 100
+    Category05                   100       -> 100
+    Category06                   100       -> 100
+    Category07                   100       -> 100
+    Category08                   50        -> 100
+    Category09                   100       -> 100
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   100       -> 100
+    Category14                   147       -> 100
+    Category15                   100       -> 100
+
+### WeaponDurabilityConfig_UAVS
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_UAVS.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_UAVS)
+    Category01                   200       -> 100
+    Category02                   100       -> 100
+    Category03                   200       -> 100
+    Category04                   100       -> 100
+    Category05                   100       -> 100
+    Category06                   100       -> 100
+    Category07                   100       -> 100
+    Category08                   50        -> 100
+    Category09                   100       -> 100
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   100       -> 100
+    Category14                   147       -> 100
+    Category15                   100       -> 100
+
+### WeaponDurabilityConfig_Vessel
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Vessel.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Vessel)
+    Category01                   100       -> 25
+    Category02                   10        -> 25
+    Category03                   20        -> 25
+    Category04                   150       -> 125
+    Category05                   50        -> 75
+    Category06                   50        -> 125
+    Category07                   75        -> 50
+    Category08                   50        -> 50
+    Category09                   40        -> 25
+    Category10                   100       -> 75
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   100       -> 25
+    Category14                   80        -> 100
+    Category15                   100       -> 50
+
+### WeaponDurabilityConfig_Vessel_OBJ
+`Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WeaponDurabilityConfig_Vessel_OBJ.uasset`  
+
+    Export 1 (WeaponDurabilityConfig_Vessel_OBJ)
+    Category01                   100       -> 50
+    Category02                   100       -> 75
+    Category03                   100       -> 50
+    Category04                   100       -> 100
+    Category05                   100       -> 100
+    Category06                   50        -> 100
+    Category07                   70        -> 100
+    Category08                   50        -> 100
+    Category09                   100       -> 75
+    Category10                   100       -> 100
+    Category11                   100       -> 100
+    Category12                   20        -> 20
+    Category13                   100       -> 75
+    Category14                   100       -> 100
+    Category15                   100       -> 75
+
 ## WpnConfig
 ### WpnPilotRankConfig
 `Nimbus\Content\Blueprint\AI\Difficulty\WpnConfig\WpnPilotRankConfig.uasset`
