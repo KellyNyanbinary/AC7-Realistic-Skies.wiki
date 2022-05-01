@@ -221,3 +221,77 @@
     m35d
     GunLoadCount                 800       -> 1500
     FlareLoadCount               3         -> 50
+
+# PlayerWeaponDataTable (Logging purposes)
+`Nimbus\Content\Information\PlayerWeaponDataTable.uasset`
+
+    Category 00
+    UAV
+    FAEB
+    MPBM
+    ECM
+
+    Category 1
+    MSL
+    MSTM
+
+    Catrgory 2
+    MG
+    MGP
+
+    Category 3
+    4AAM
+    6AAM
+    8AAM
+    HCAA
+    HPAA
+    HVAA
+    LAAM
+    QAAM
+    SAAM
+    SASM
+
+    Category 4
+    LASM
+
+    Category 5
+    4AGM
+    8AGM
+    LACM
+    LAGM
+
+    Category 6
+    GPB
+
+    Category 7
+    SFFS
+    SOD
+    UGB
+    XSDB
+    
+    Category 8
+    GRKT
+    RKT
+    
+    Category 9
+    PLSL
+    TLS
+    PGUN
+    
+    Category 10
+    EML
+    
+    Category 11
+    TGTP
+    
+    Category 12
+    
+    Category 13
+    FAEB
+    
+    Category 14
+    MPBM
+    ADMM
+    
+    Category 15
+    UAV
