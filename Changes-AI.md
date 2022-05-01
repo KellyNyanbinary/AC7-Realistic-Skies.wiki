@@ -190,7 +190,7 @@
     MaxHealth                    200       -> 4900
     KillBountyScore              400       -> 4900
 
-### Udaloy-class (Cruiser)
+### Udaloy-class (Destroyer)
 `Nimbus\Content\Blueprint\AI\Actors\Vessel\common_udal.uasset`
 
     MaxHealth                    120       -> 4200
