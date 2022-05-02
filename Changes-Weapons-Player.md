@@ -447,8 +447,7 @@ Based on M61 Vulcan cannon.
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_gun_x0.uasset`
 
     EffectiveTime                1.08      -> 2  
-    SpeedInitial                 13888.89  -> 10500  
-    Damage                       5         -> 10  
+    SpeedInitial                 13888.89  -> 10500    
     LifeTime                     1.224     -> 3  
     LoadTime                     0.05      -> 0.01  
 
@@ -457,8 +456,7 @@ Based on M61 Vulcan cannon.
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_mgp_r0.uasset`
 
     EffectiveTime                1.08      -> 2  
-    SpeedInitial                 13888.89  -> 10500  
-    Damage                       5         -> 10  
+    SpeedInitial                 13888.89  -> 10500   
     LifeTime                     1.224     -> 3  
     LoadTime                     0.05      -> 0.01  
 
@@ -553,7 +551,7 @@ Based on GSh-30-1.
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x1.uasset`
 
     SpeedInitial                 N/A       -> 9000  
-    Damage                       15        -> 35  
+    Damage                       15        -> 17  
     LoadTime                     0.15      -> 0.0333  
 
 ### Gun x2 
@@ -561,7 +559,7 @@ Variation of Gun for GAU-8 Avenger.
 Based on GAU-8 Avenger.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_gun_x2.uasset`
 
-    Damage                       7.5       -> 40  
+    Damage                       7.5       -> 20  
     LoadTime                     N/A       -> 0.015  
 
 ### Gun 35 (Copy of Gun_x2) (Broken) 
