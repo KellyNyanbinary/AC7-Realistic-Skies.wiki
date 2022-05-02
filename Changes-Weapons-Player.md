@@ -2,9 +2,10 @@
 ### MSL_BaseClass
 `Nimbus\Content\Blueprint\Weapons\MSL_BaseClass.uasset`
 
-    TickDistanceUU               50000     -> 500000
+    TickDistanceUU               50000     -> 600000
     InitialSpeed                 1666.667  -> 0
     HomingForesightAmount        N/A       -> 1
+    FullEffectDistanceUU         N/A       -> 500000
 
 ### MSL
 Based on AIM-9L Sidewinder.  
