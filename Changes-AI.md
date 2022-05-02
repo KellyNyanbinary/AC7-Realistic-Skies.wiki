@@ -1,4 +1,13 @@
 # Actors
+## Plane 
+### common_a10a 
+`Nimbus\Content\Blueprint\AI\Actors\Plane\common_a10a.uasset`
+
+    DetectionDistanceMeters      N/A       -> 60000
+    bNeedsDetection              N/A       -> True
+
+    Doesn't work. Despite `AI\Actor\Others\ms13_MissileSilo_Dummy.uasset` having DetectionDistanceMeters at 1500. 
+
 ## Vessel 
 ### Gorshkov-class (Aegis) sub structures
 #### common_gors_3k96 
