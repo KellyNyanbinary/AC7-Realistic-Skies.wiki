@@ -110,7 +110,7 @@ Based on M61 vulcan cannon.
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun.uasset`
 
     SpeedInitial                 8333.334  -> 10500
-    Damage                       1         -> 10
+    Damage                       1         -> 5
     LifeTime                     1.5       -> 3
     MaxSpawnAngle                3         -> 0.6
     FCSVolleyTime                1.5       -> 0.5
@@ -160,7 +160,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`
     3                            wp_gun_AAGun_C(0) -> wp_gun_AAGun_vessels_emitter_C(0)
     4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
 
-    Damage                       10        -> 20
+    Damage                       5         -> 10
     SearchType                   N/A       -> EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
     
 ### CIWS
