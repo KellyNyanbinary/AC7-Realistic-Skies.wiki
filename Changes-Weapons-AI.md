@@ -122,7 +122,7 @@ Based on M61 vulcan cannon.
 Based on M61 vulcan cannon.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_ally_gun.uasset`
 
-    Damage                       N/A       -> 100
+    Damage                       N/A       -> 50
 
 ### AA Gun
 Based on main guns on ZSU-23-4 Shilka.  
@@ -308,7 +308,7 @@ Based on AIM-9L Sidewinder.
 Variation of Gun.  
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_gun_NoDmg.uasset`
     
-    Damage                       0         -> 10
+    Damage                       0         -> N/A
 
 ### Arsenal Bird AAM Rehoming
 `Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_aias_aam_rehoming.uasset`
