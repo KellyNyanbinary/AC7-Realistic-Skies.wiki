@@ -8,6 +8,8 @@ Weapon maneuverability (rotation angle):
 * Medium-range 40
 * Short-range: 60  
 
+Update: use 360\cdot\frac{x}{2\pi r}\left\{0<x\right\} and r=\frac{x^{2}}{9.8g}\left\{0<x\right\} where g is maximum g load the missile can take and x is velocity in m/s. 
+
 Homing angle:  
 * Radar: 60
 * Infrared: 90
