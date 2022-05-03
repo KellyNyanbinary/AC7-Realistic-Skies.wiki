@@ -6,6 +6,7 @@
     InitialSpeed                 1666.667  -> 0
     HomingForesightAmount        N/A       -> 1
     FullEffectDistanceUU         N/A       -> 500000
+    DistanceFromTargetSquared    N/A       -> 3.6E+11
 
 ### MSL
 Based on AIM-9L Sidewinder.  
