@@ -2,12 +2,40 @@
 ### AcePlayerPawn 
 `Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn.uasset` 
 
+    Import Data
+    //-337: Object Name: Default__TargetSelectionComponent -> TargetSelectionComponent
+
+    Export Information
+    2: 
+    //SerializatoinBeforeSerializationDependencies: -78,1,4,83,85,87,86,84,78,76,75,67,73,72,71,74,53,93,91,66,55,54,89,65,59,77,90,80,81,58,79,57,82,56,88,26,68,32,92,-288,6,-58,-305,-62,-318,-63,-61,-316,-315,-332,-334,-333,-331,-57,-297,-80,-290 -> -78,1,4,83,85,87,86,84,78,76,75,67,73,72,71,74,53,93,91,66,55,54,89,65,59,77,90,80,81,58,79,57,82,56,26,68,32,92,-288,6,-58,-305,-62,-318,-63,-61,-316,-315,-332,-334,-333,-331,-57,-297,-80,-290,-81,-337
+
+    3:
+    //CreateBeforeSerializationDependencies: -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103 -> -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103,88
+    //SerializationBeforeCreateDependencies: 2,-288,-305,-318,-316,-315,-332,-334,-333,-331,-297,-290 -> 2,-288,-305,-318,-316,-315,-332,-334,-333,-331,-297,-290,-337
+
+    88: 
+    //OuterIndex:                 2         -> 3
+    //ClassIndex:                 -46       -> -81
+    //TemplateIndex:              -157      -> -337
+    //ObjectFlags: RF_Public -> RF_Public, RF_Transactional, RF_ArchetypeObject, RF_DefaultSubObject
+    //bNotAlwaysLoadedForEditorGame: False -> True
+    //SerializatoinBeforeSerializationDependencies: N/A -> 3
+    //CreateBeforeSerializationDependencies: -81 -> N/A
+    //SerializationBeforeCreateDependencies: N/A -> -81,-337
+    //CreateBeforeCreateDependencies: 2 -> 3
+
+    //TargetSelection              N/A       -> Variant: 88
+
     Export 97 (PlayerWeaponActivator)\PlayerWeaponActivator
     FlareParticlePerActivation   5         -> 10
     FlareParticlePeriod          0.24      -> 0.1
     FlareEffectiveRangeSquared   1E+08     -> 9E+08
     FlareReloadTime              5         -> 1
     MaxFlareCount                5         -> 50
+
+    Export 160 (TargetSelection)
+    MinimumHudBoxScale           0.4       -> 10
+    TargetDistanceLimit          N/A       -> 600000
 
 ### AcePlayerPawn_f15c
 `Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn_f15c.uasset`
