@@ -35,7 +35,7 @@
     MaxFlareCount                5         -> 50
 
     Export 160 (TargetSelection)
-    //TargetDistanceLimit          N/A       -> 600000
+    TargetDistanceLimit          N/A       -> 600000
 
     Export 160 (TargetSelection)/CloudVisibilityDistanceSettings3
     //MaxDistanceMeters            15000     -> 60000
