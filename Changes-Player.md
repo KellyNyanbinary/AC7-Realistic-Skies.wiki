@@ -11,6 +11,7 @@
 
     3:
     //CreateBeforeSerializationDependencies: -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103 -> -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103,88
+    //CreateBeforeSerializationDependencies: -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103 -> -152,-270,-278,143,142,152,154,153,151,98,-151,-271,-89,-272,-370,97,-98,-96,-95,-99,-97,144,-280,-279,103,160
     //SerializationBeforeCreateDependencies: 2,-288,-305,-318,-316,-315,-332,-334,-333,-331,-297,-290 -> 2,-288,-305,-318,-316,-315,-332,-334,-333,-331,-297,-290,-337
 
     88: 
@@ -24,7 +25,7 @@
     //SerializationBeforeCreateDependencies: N/A -> -81,-337
     //CreateBeforeCreateDependencies: 2 -> 3
 
-    //TargetSelection              N/A       -> Variant: 88
+    //TargetSelection              N/A       -> Variant: 160
 
     Export 97 (PlayerWeaponActivator)\PlayerWeaponActivator
     FlareParticlePerActivation   5         -> 10
@@ -34,8 +35,13 @@
     MaxFlareCount                5         -> 50
 
     Export 160 (TargetSelection)
-    MinimumHudBoxScale           0.4       -> 10
-    TargetDistanceLimit          N/A       -> 600000
+    //TargetDistanceLimit          N/A       -> 600000
+
+    Export 160 (TargetSelection)/CloudVisibilityDistanceSettings3
+    //MaxDistanceMeters            15000     -> 60000
+
+    Export 160 (TargetSelection)/CloudVisibilityDistanceSettingsSWP3
+    //MaxDistanceMeters            15000     -> 60000
 
 ### AcePlayerPawn_f15c
 `Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn_f15c.uasset`
