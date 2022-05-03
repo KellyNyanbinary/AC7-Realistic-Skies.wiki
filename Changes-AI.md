@@ -94,6 +94,11 @@
     -61 N/A -> /Script/Engine                                | BlueprintGeneratedClass    | -62 | wp_msl_SAM_C   
     -62 N/A -> /Script/CoreUObject                           | Package                    | 0   | /Game/Blueprint/Weapons/AI/Base/wp_msl_SAM   
     
+    Export Information
+    5: 
+    CreateBeforeSerializationDependencies: -5,-3 -> -5,-3,-58,-61
+    
+
     MaxHealth                    65        -> 80
     KillBountyScore              150       -> 300
     ObjNameID                    ContainerGround_Name_Shipgun -> ContainerGround_Name_Ciws   
@@ -153,6 +158,10 @@
     -62 N/A -> /Game/Blueprint/Weapons/AI/Base/wp_ciws       | wp_ciws_C                  | -64 | Default__wp_ciws_C   
     -63 N/A -> /Script/Engine                                | BlueprintGeneratedClass    | -64 | wp_ciws_C   
     -64 N/A -> /Script/CoreUObject                           | Package                    | 0   | /Game/Blueprint/Weapons/AI/Base/wp_ciws   
+
+    Export Information
+    5: 
+    CreateBeforeSerializationDependencies: -5,-3 -> -5,-3,-63
 
     MaxHealth                    65        -> 80
     KillBountyScore              200       -> 300
