@@ -1,10 +1,11 @@
 # Base 
 ### MSL
 Based on AIM-9L Sidewinder.  
+G loading: 40 Gs.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
 
     MaxHomingAngle               60        -> 90
-    MaxRotationAngle             30        -> 60
+    MaxRotationAngle             30        -> 40
     HomingReductionInCloud       0.5       -> 0.3
     HomingCloudThreshold         0.15      -> 0.3
     SpeedMaximum                 8333.334  -> 8500
@@ -31,10 +32,11 @@ Based on AIM-9L Sidewinder.
 
 ### SAM
 Based on 9K33 Osa.  
+G loading: 40 Gs.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
 
     MaxHomingAngle               60        -> 90
-    MaxRotationAngle             15        -> 60
+    MaxRotationAngle             15        -> 35
     SpeedMaximum                 8333.334  -> 10200
     Acceleration                 833.3334  -> 3000
     InitialDropSpeed             5555.556  -> 0
