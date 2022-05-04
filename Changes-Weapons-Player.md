@@ -260,9 +260,9 @@ Based on SCALP-EG.
     MaxRotationAngle             45        -> 30  
     SpeedMaximum                 18055.56  -> 3400  
     Acceleration                 1805.556  -> 200  
-    ExplosionRadius              1500      -> 9000  
-    AreaOfEffectDamage           100       -> 4500 
-    Damage                       100       -> 4500
+    ExplosionRadius              1500      -> 4500  
+    AreaOfEffectDamage           100       -> 2250 
+    Damage                       100       -> 2250
     LifeTime                     15        -> 300  
     LoadTime                     13        -> 12  
     LockonRange                  100000    -> 1000000  
@@ -278,9 +278,9 @@ Based on AGM-88 HARM.
     SpeedMaximum                 12500     -> 7000  
     Acceleration                 2361.111  -> 1000  
     IgnitionInitialSpeed         277.7778  -> 100  
-    ExplosionRadius              1000      -> 1400
-    AreaOfEffectDamage           60        -> 700  
-    Damage                       60        -> 700  
+    ExplosionRadius              1000      -> 700
+    AreaOfEffectDamage           60        -> 350  
+    Damage                       60        -> 350  
     LifeTime                     15        -> 40  
     MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
@@ -294,9 +294,9 @@ Based on AGM-84 Harpoon.
     ReducedHomingRotationAngle   10        -> 15  
     SpeedMaximum                 16666.67  -> 3400  
     Acceleration                 2777.778  -> 1000  
-    ExplosionRadius              500       -> 2300
-    AreaOfEffectDamage           80        -> 1100
-    Damage                       80        -> 2300  
+    ExplosionRadius              500       -> 1150
+    AreaOfEffectDamage           80        -> 460
+    Damage                       80        -> 1840  
     LifeTime                     15        -> 40  
     MaxLoadedCount               2         -> 64 
     LockonAngle                  32.5      -> 60  
@@ -567,8 +567,8 @@ Based on Kh-31A.
     SpeedMaximum                 N/A       -> 7000  
     Acceleration                 N/A       -> 2000  
     ExplosionRadius              N/A       -> 500
-    AreaOfEffectDamage           N/A       -> 500
-    Damage                       N/A       -> 1000
+    AreaOfEffectDamage           N/A       -> 200
+    Damage                       N/A       -> 800
     LockonRange                  N/A       -> 140000  
 
 ### Gun x1 
