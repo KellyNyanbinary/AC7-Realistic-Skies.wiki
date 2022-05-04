@@ -30,7 +30,7 @@ Bombs deal approximately `10 * warhead mass in kg`.
 Damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration bombs. 
 
 Missiles deal `10 * warhead mass in kg` if no AoE, `5 * warhead mass in kg` if normal blast radius, `8 * warhead mass in kg` if penetration missile. 
-Impact radius in meters is approximate `warhead mass in kg` or `0.5 * warhead mass in kg` for penetration missiles. 
+Explosion radius in meters is approximate `warhead mass in kg` or `0.5 * warhead mass in kg` for penetration missiles. 
 The area of effect damage is `5 * warhead mass in kg` for normal missiles and `2 * warhead mass in kg` for penetration missiles. 
 
 # Weapon Durability Config: 
