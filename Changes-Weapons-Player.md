@@ -560,6 +560,17 @@ Based on VFDR-FVC.
     TargetSelectionMidRange      100000    -> 500000
     HomingForesightAmount        N/A       -> 1  
 
+### LASM r0
+Based on Kh-31A.  
+`Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_lasm_r0.uasset`
+
+    SpeedMaximum                 N/A       -> 7000  
+    Acceleration                 N/A       -> 2000  
+    ExplosionRadius              N/A       -> 500
+    AreaOfEffectDamage           N/A       -> 500
+    Damage                       N/A       -> 1000
+    LockonRange                  N/A       -> 140000  
+
 ### Gun x1 
 Variation of Gun for GSh-30-1.  
 Based on GSh-30-1.  
