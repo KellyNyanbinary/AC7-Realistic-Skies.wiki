@@ -9,6 +9,7 @@
 
 ### MSL
 Based on AIM-9L Sidewinder.  
+G loading: 40 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_msl_a0.uasset`
 
     SpeedMaximum                 10833.33  -> 8500  
@@ -22,17 +23,18 @@ Based on AIM-9L Sidewinder.
     InitialSpeed                 1111.111  -> 500  
     HomingForesightAmount        N/A       -> 1  
     LockonRange                  N/A       -> 40000  
-    MaxRotationAngle             N/A       -> 60  
+    MaxRotationAngle             N/A       -> 40  
 
 ### 4AAM
 Based on AIM-120C AMRAAM.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_4aam_a0.uasset`
 
-    MaxRotationAngle             43.5      -> 40  
+    MaxRotationAngle             43.5      -> 20  
     AccelerationDelayFromStart   0.4       -> 0.5  
     HomingDelayFromStart         0.3       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
-    ReducedHomingRotationAngle   30        -> 20  
+    ReducedHomingRotationAngle   30        -> 10  
     SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
@@ -46,13 +48,14 @@ Based on AIM-120C AMRAAM.
 
 ### 6AAM
 Based on AIM-120C AMRAAM.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_6aam_a0.uasset`
 
-    MaxRotationAngle             38        -> 40  
+    MaxRotationAngle             38        -> 20  
     AccelerationDelayFromStart   0.5       -> 0.5  
     HomingDelayFromStart         0.5       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
-    ReducedHomingRotationAngle   30        -> 20  
+    ReducedHomingRotationAngle   30        -> 10  
     SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
@@ -65,13 +68,14 @@ Based on AIM-120C AMRAAM.
 
 ### 8AAM
 Based on AIM-120C AMRAAM.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_8aam_a0.uasset`
 
-    MaxRotationAngle             35        -> 40  
+    MaxRotationAngle             35        -> 20  
     AccelerationDelayFromStart   0.5       -> 0.5  
     HomingDelayFromStart         0.6       -> 0.5  
     ReducedHomingDuration        1.2       -> 0.5  
-    ReducedHomingRotationAngle   30        -> 20  
+    ReducedHomingRotationAngle   30        -> 10  
     SpeedMaximum                 13333.33  -> 13000  
     Acceleration                 3333.3333 -> 1500  
     Damage                       80        -> 120
@@ -86,10 +90,11 @@ Based on AIM-120C AMRAAM.
 
 ### HCAA
 Modified AIM-9 Sidewinder.  
+G loading: 35 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hcaa_a0.uasset`
 
     MaxHomingAngle               70        -> 75  
-    MaxRotationAngle             47.5      -> 50  
+    MaxRotationAngle             47.5      -> 35  
     SpeedMaximum                 13333.33  -> 8500  
     Acceleration                 2500      -> 1500  
     Damage                       60        -> 80  
@@ -101,10 +106,11 @@ Modified AIM-9 Sidewinder.
 
 ### SASM
 Based on AIM-132 ASRAAM.  
+G loading: 50 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sasm_a0.uasset`
 
     MaxHomingAngle               75        -> 90  
-    MaxRotationAngle             35        -> 60  
+    MaxRotationAngle             35        -> 50  
     HomingReductionInCloud       0         -> 0.2
     HomingCloudThreshold         0         -> 0.2
     SpeedMaximum                 13333.33  -> 8500  
@@ -119,12 +125,14 @@ Based on AIM-132 ASRAAM.
 
 ### HPAA
 Modified AIM-9 Sidewinder.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hpaa_a0.uasset`
 
     MaxHomingAngle               65        -> 75   
+    MaxRotationAngle             45        -> 20
     HomingReductionInCloud       0         -> 0.2
     HomingCloudThreshold         0         -> 0.2
-    SpeedMaximum                 13333.33  -> 12000  
+    SpeedMaximum                 13333.33  -> 12000
     Acceleration                 3333.333  -> 1500  
     InitialDropSpeed             5555.556  -> 0
     InitialSpeed                 1111.111  -> 500
@@ -139,10 +147,11 @@ Modified AIM-9 Sidewinder.
 
 ### QAAM
 Based on Aim-9X Sidewinder.  
+G loading: 60 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_qaam_a0.uasset`
 
     MaxHomingAngle               120       -> 180   
-    MaxRotationAngle             65        -> 90
+    MaxRotationAngle             65        -> 45
     HomingReductionInCloud       0         -> 0.1
     HomingCloudThreshold         0         -> 0.1
     SpeedMaximum                 13333.33  -> 12000  
@@ -158,11 +167,12 @@ Based on Aim-9X Sidewinder.
 
 ### HVAA
 AIM-7 Sparrow on crack.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_hvaa_a0.uasset`
 
     MaxHomingAngle               65        -> 60  
-    MaxRotationAngle             47        -> 40  
-    ReducedHomingRotationAngle   35        -> 20  
+    MaxRotationAngle             47        -> 15  
+    ReducedHomingRotationAngle   35        -> 7  
     SpeedMaximum                 22222.22  -> 20400  
     Acceleration                 8333.334  -> 2000  
     InitialDropSpeed             5555.556  -> 0  
@@ -177,12 +187,13 @@ AIM-7 Sparrow on crack.
     LoadTime                     N/A       -> 8  
 
 ### LAAM
-Based on AIM-54 Phoenix.  
+Based on AIM-54C Phoenix.  
+G loading: 20 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_laam_a0.uasset`
 
     MaxHomingAngle               70        -> 60  
-    MaxRotationAngle             55        -> 25  
-    ReducedHomingRotationAngle   20        -> 15 
+    MaxRotationAngle             55        -> 10  
+    ReducedHomingRotationAngle   20        -> 5 
     SpeedMaximum                 27777.78  -> 17000  
     Acceleration                 5000      -> 2000  
     IgnitionInitialSpeed         833.3334  -> 1000  
@@ -196,10 +207,12 @@ Based on AIM-54 Phoenix.
 
 ### SAAM
 Based on AIM-7 Sparrow.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_saam_a0.uasset`
 
     MaxHomingAngle               120       -> 60  
-    MaxRotationAngle             90        -> 40  
+    MaxRotationAngle             90        -> 25  
+    ReducedHomingRotationAngle   20        -> 15
     SpeedMaximum                 16666.67  -> 12000  
     Acceleration                 4166.667  -> 1500  
     InitialDropSpeed             5555.556  -> 0  
@@ -332,7 +345,7 @@ Based on BLU-97/B.
 Based on AGM-154A.  
 `Nimbus\Content\Blueprint\Weapons\Player\Base\plwp_sod_a0.uasset`
 
-    DispersionIntervalSquared    250000    -> 160000  
+    DispersionIntervalSquared    250000    -> 90000  
     DispersionCount              11        -> 15  
     MaxRotationAngle             60        -> 30  
     HomingReductionInCloud       0         -> 0.3  
@@ -508,9 +521,10 @@ New file based on `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_4aam_x
 
 ### LAAM e0
 Based on Meteor.  
+G loading: 50 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_e0.uasset`
 
-    MaxRotationAngle             N/A       -> 30  
+    MaxRotationAngle             N/A       -> 25
     LockonRange                  N/A       -> 400000  
 
 ### LAAM r0
@@ -522,9 +536,10 @@ Based on R-33S.
 
 ### LAAM r1
 Based on R-77PD.  
+G loading: 40 Gs.  
 `Nimbus\Content\Blueprint\Weapons\Player\Variation\plwp_laam_r1.uasset`
 
-    MaxRotationAngle             N/A       -> 30  
+    MaxRotationAngle             N/A       -> 20  
     LockonRange                  N/A       -> 360000  
 
 ### LAAM x0
