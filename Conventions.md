@@ -25,9 +25,13 @@ Lockon angle:
 # Health 
 Ship health: `50 * displacement (tons) ^ 0.5 rounded up to the nearest 100`.  
 Ship points: `20 * displacement (tons) ^ 0.6 rounded up to the nearest 100`.  
-Missiles and bombs deal approximately `10 * warhead mass in kg`.  
-Impact radius/damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration missiles/bombs. 
-Area of effect damage is `1 * normal damage` for normal missiles and `0.5 * normal damage` for penetration missiles. 
+
+Bombs deal approximately `10 * warhead mass in kg`.  
+Damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration bombs. 
+
+Missiles deal `10 * warhead mass in kg` if no AoE, `5 * warhead mass in kg` if normal blast radius, `8 * warhead mass in kg` if penetration missile. 
+Impact radius in meters is approximate `warhead mass in kg` or `0.5 * warhead mass in kg` for penetration missiles. 
+The area of effect damage is `5 * warhead mass in kg` for normal missiles and `2 * warhead mass in kg` for penetration missiles. 
 
 # Weapon Durability Config: 
 
