@@ -3,7 +3,7 @@
 `Nimbus\Content\Blueprint\UI\HUD\AceMainFlightHUD.uasset`
 
     Export 739
-    MiniMapExtent                150000    -> 600000
+    MiniMapExtent                150000    -> 200000
 
 ## AceMainHUDParent
 `Nimbus\Content\Blueprint\UI\HUD\AceMainHUDParent.uasset`
