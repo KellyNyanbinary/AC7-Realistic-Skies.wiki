@@ -1,3 +1,45 @@
+# Capabilities 
+[Reference](https://docs.google.com/spreadsheets/d/1NSXrWD5KA8KZ6nbbdf1ryR93VutneGmJk_QwgeHGUd0/edit?usp=sharing)   
+### F-22A
+`Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f22a.uasset`  
+
+    SpeedBreak                   3100      -> 2655
+    SpeedMax                     2850      -> 2414
+    AcceleR                      2.4       -> 0.83
+    PowerAfterBurnerR            1.5       -> 1.39
+    AltStallStart                11000     -> 20000
+    AltStall                     12000     -> 22000
+    SpeedGraph1                  160       -> 180
+    SpeedGraph2                  240       -> 270
+    SpeedGraph3                  600       -> 360
+    SpeedGraph4                  1000      -> 450
+    SpeedGraph5                  1400      -> 540
+    SpeedGraph6                  1800      -> 720
+    SpeedGraph7                  2200      -> 1080
+    SpeedGraph8                  2850      -> 1620
+    SpeedGraph9                  3000      -> 2160
+    DriftPitchRate               1.5       -> 1.286
+    DriftSpeedDecR               150       -> 86
+
+    SpeedRot1
+    Value                        137.5     -> 150
+    SpeedRot2
+    Value                        200       -> 225
+    SpeedRot3
+    Value                        250       -> 300
+    SpeedRot4
+    Value                        250       -> 349
+    SpeedRot5
+    Value                        256.25    -> 291
+    SpeedRot6
+    Value                        256.25    -> 218
+    SpeedRot7
+    Value                        225       -> 146
+    SpeedRot8
+    Value                        200       -> 109
+    SpeedRot9
+    Value                        162.5     -> 73
+
 # Pawn 
 ### AcePlayerPawn 
 `Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn.uasset` 
