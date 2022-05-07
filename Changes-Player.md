@@ -5,7 +5,7 @@
 
     SpeedBreak                   3100      -> 2655
     SpeedMax                     2850      -> 2414
-    AcceleR                      2.4       -> 0.83
+    AcceleR                      2.4       -> 0.71
     PowerAfterBurnerR            1.5       -> 1.39
     AltStallStart                11000     -> 20000
     AltStall                     12000     -> 22000
@@ -18,19 +18,29 @@
     SpeedGraph7                  2200      -> 1080
     SpeedGraph8                  2850      -> 1620
     SpeedGraph9                  3000      -> 2160
+    DiffNoseVelocityR0           5         -> 36
+    DiffNoseVelocityR1           5         -> 36
+    DiffNoseVelocityR2           5         -> 29
+    DiffNoseVelocityR3           5         -> 25
+    DiffNoseVelocityR4           5         -> 22
+    DiffNoseVelocityR5           5         -> 19
+    DiffNoseVelocityR6           5         -> 13
+    DiffNoseVelocityR7           4         -> 7
+    DiffNoseVelocityR8           4         -> 5
+    DiffNoseVelocityR9           4         -> 5
     DriftPitchRate               1.5       -> 1.286
     DriftSpeedDecR               150       -> 86
 
     SpeedRot1
-    Value                        137.5     -> 150
+    Value                        137.5     -> 100
     SpeedRot2
-    Value                        200       -> 225
+    Value                        200       -> 146
     SpeedRot3
-    Value                        250       -> 300
+    Value                        250       -> 188
     SpeedRot4
-    Value                        250       -> 349
+    Value                        250       -> 228
     SpeedRot5
-    Value                        256.25    -> 291
+    Value                        256.25    -> 265
     SpeedRot6
     Value                        256.25    -> 218
     SpeedRot7
