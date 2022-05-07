@@ -32,23 +32,23 @@
     DriftPitchRate               1.5       -> 1.286
     DriftSpeedDecR               150       -> 86
 
-    SpeedRot1
+    SpeedRot1:
     Value                        160       -> 56
-    SpeedRot2
+    SpeedRot2:
     Value                        180       -> 84
-    SpeedRot3
+    SpeedRot3:
     Value                        220       -> 112
-    SpeedRot4
+    SpeedRot4:
     Value                        250       -> 140
-    SpeedRot5
+    SpeedRot5:
     Value                        220       -> 167
-    SpeedRot6
+    SpeedRot6:
     Value                        215       -> 218
-    SpeedRot7
+    SpeedRot7:
     Value                        200       -> 146
-    SpeedRot8
+    SpeedRot8:
     Value                        180       -> 109
-    SpeedRot9
+    SpeedRot9:
     Value                        160       -> 73
 
 ### F-22A
@@ -82,23 +82,23 @@
     DriftPitchRate               1.5       -> 1.286
     DriftSpeedDecR               150       -> 86
 
-    SpeedRot1
+    SpeedRot1:
     Value                        137.5     -> 100
-    SpeedRot2
+    SpeedRot2:
     Value                        200       -> 146
-    SpeedRot3
+    SpeedRot3:
     Value                        250       -> 188
-    SpeedRot4
+    SpeedRot4:
     Value                        250       -> 228
-    SpeedRot5
+    SpeedRot5:
     Value                        256.25    -> 265
-    SpeedRot6
+    SpeedRot6:
     Value                        256.25    -> 218
-    SpeedRot7
+    SpeedRot7:
     Value                        225       -> 146
-    SpeedRot8
+    SpeedRot8:
     Value                        200       -> 109
-    SpeedRot9
+    SpeedRot9:
     Value                        162.5     -> 73
 
 # Pawn 
