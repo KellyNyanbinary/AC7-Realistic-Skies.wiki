@@ -1,5 +1,56 @@
 # Capabilities 
 [Reference](https://docs.google.com/spreadsheets/d/1NSXrWD5KA8KZ6nbbdf1ryR93VutneGmJk_QwgeHGUd0/edit?usp=sharing)   
+
+### F-16C
+`Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f16c.uasset`  
+
+    SpeedBreak                   2600      -> 2400
+    SpeedMax                     2300      -> 2200
+    AcceleR                      2.1       -> 0.44
+    PowerAfterBurnerR            1.2       -> 1.72
+    AltStallStart                11000     -> 20000
+    AltStall                     12000     -> 22000
+    SpeedGraph1                  160       -> 180
+    SpeedGraph2                  240       -> 270
+    SpeedGraph3                  600       -> 360
+    SpeedGraph4                  1000      -> 450
+    SpeedGraph5                  1400      -> 540
+    SpeedGraph6                  1750      -> 720
+    SpeedGraph7                  2100      -> 1080
+    SpeedGraph8                  2400      -> 1440
+    SpeedGraph9                  3600      -> 2160
+    DiffNoseVelocityR0           5         -> 5
+    DiffNoseVelocityR1           5         -> 5
+    DiffNoseVelocityR2           5         -> 6
+    DiffNoseVelocityR3           5         -> 7
+    DiffNoseVelocityR4           5         -> 8
+    DiffNoseVelocityR5           5         -> 9
+    DiffNoseVelocityR6           5         -> 10
+    DiffNoseVelocityR7           4         -> 5
+    DiffNoseVelocityR8           4         -> 4
+    DiffNoseVelocityR9           4         -> 4
+    DriftPitchRate               1.5       -> 1.286
+    DriftSpeedDecR               150       -> 86
+
+    SpeedRot1
+    Value                        160       -> 56
+    SpeedRot2
+    Value                        180       -> 84
+    SpeedRot3
+    Value                        220       -> 112
+    SpeedRot4
+    Value                        250       -> 140
+    SpeedRot5
+    Value                        220       -> 167
+    SpeedRot6
+    Value                        215       -> 218
+    SpeedRot7
+    Value                        200       -> 146
+    SpeedRot8
+    Value                        180       -> 109
+    SpeedRot9
+    Value                        160       -> 73
+
 ### F-22A
 `Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f22a.uasset`  
 
@@ -16,18 +67,18 @@
     SpeedGraph5                  1400      -> 540
     SpeedGraph6                  1800      -> 720
     SpeedGraph7                  2200      -> 1080
-    SpeedGraph8                  2850      -> 1620
+    SpeedGraph8                  2850      -> 1440
     SpeedGraph9                  3000      -> 2160
-    DiffNoseVelocityR0           5         -> 36
-    DiffNoseVelocityR1           5         -> 36
-    DiffNoseVelocityR2           5         -> 29
-    DiffNoseVelocityR3           5         -> 25
-    DiffNoseVelocityR4           5         -> 22
-    DiffNoseVelocityR5           5         -> 19
-    DiffNoseVelocityR6           5         -> 13
-    DiffNoseVelocityR7           4         -> 7
-    DiffNoseVelocityR8           4         -> 5
-    DiffNoseVelocityR9           4         -> 5
+    DiffNoseVelocityR0           5         -> 9
+    DiffNoseVelocityR1           5         -> 9
+    DiffNoseVelocityR2           5         -> 11
+    DiffNoseVelocityR3           5         -> 12
+    DiffNoseVelocityR4           5         -> 13
+    DiffNoseVelocityR5           5         -> 14
+    DiffNoseVelocityR6           5         -> 10
+    DiffNoseVelocityR7           4         -> 5
+    DiffNoseVelocityR8           4         -> 4
+    DiffNoseVelocityR9           4         -> 4
     DriftPitchRate               1.5       -> 1.286
     DriftSpeedDecR               150       -> 86
 
