@@ -30,7 +30,7 @@
     DiffNoseVelocityR8           4         -> 4
     DiffNoseVelocityR9           4         -> 4
     DriftPitchRate               1.5       -> 1.286
-    DriftSpeedDecR               150       -> 86
+    DriftSpeedDecR               150       -> 29
 
     SpeedRot1:
     Value                        160       -> 56
