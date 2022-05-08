@@ -33,9 +33,9 @@
     DriftSpeedDecR               150       -> 29
 
     AddRotR
-    Value                        4         -> 0
-    Value 2                      4         -> 0
-    Value 3                      3         -> 0
+    Value                        4         -> 5.6
+    Value 2                      4         -> 4
+    Value 3                      3         -> 3
 
     SpeedRot1:
     Value                        160       -> 56
@@ -166,9 +166,9 @@
     DriftSpeedDecR               150       -> 88
 
     AddRotR
-    Value                        6.5       -> 0
-    Value 2                      7         -> 0
-    Value 3                      4         -> 0
+    Value                        6.5       -> 10.4
+    Value 2                      7         -> 7
+    Value 3                      4         -> 4
 
     SpeedRot1:
     Value                        137.4     -> 104
