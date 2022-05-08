@@ -32,6 +32,11 @@
     DriftPitchRate               1.5       -> 1.286
     DriftSpeedDecR               150       -> 29
 
+    AddRotR
+    Value                        4         -> 0
+    Value 2                      4         -> 0
+    Value 3                      3         -> 0
+
     SpeedRot1:
     Value                        160       -> 56
     SpeedRot2:
@@ -51,46 +56,33 @@
     SpeedRot9:
     Value                        160       -> 73
 
-    RotGravR0:
-    Value                        0         -> 36
-    Value 2                      0         -> 36
-    Value 3                      0         -> 
     RotGravR1:
-    Value                        17.5      -> 36
-    Value 2                      3.25      -> 36
-    Value 3                      0         -> 
+    Value                        17.5      -> 20
+    Value 2                      3.25      -> 2
     RotGravR2:
-    Value                        15        -> 36
-    Value 2                      3         -> 36
-    Value 3                      0         -> 
+    Value                        15        -> 10
+    Value 2                      3         -> 1
     RotGravR3:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 10
+    Value 2                      1.5       -> 1
     RotGravR4:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
     RotGravR5:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
     RotGravR6:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
     RotGravR7:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
     RotGravR8:
-    Value                        10        -> 36
-    Value 2                      1.5       -> 36
-    Value 3                      0         -> 
+    Value                        10        -> 1
+    Value 2                      1.5       -> 0
     RotGravR9:
-    Value                        7.5       -> 36
-    Value 2                      0.75      -> 36
-    Value 3                      0         -> 
+    Value                        7.5       -> 1
+    Value 2                      0.75      -> 0
 
 ### F-22A
 `Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f22a.uasset`  
@@ -141,6 +133,89 @@
     Value                        200       -> 109
     SpeedRot9:
     Value                        162.5     -> 73
+
+### Mirage 2000-5
+`Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_mr2k.uasset`  
+
+    SpeedBreak                   2750      -> 2574
+    SpeedMax                     2450      -> 2336
+    AcceleR                      2.25      -> 0.48
+    PowerAfterBurnerR            1.5       -> 1.46
+    AltStallStart                11000     -> 17000
+    AltStall                     12000     -> 19000
+    SpeedGraph1                  160       -> 180
+    SpeedGraph2                  240       -> 270
+    SpeedGraph3                  600       -> 360
+    SpeedGraph4                  1000      -> 450
+    SpeedGraph5                  1400      -> 540
+    SpeedGraph6                  1800      -> 720
+    SpeedGraph7                  2200      -> 1080
+    SpeedGraph8                  2600      -> 1440
+    SpeedGraph9                  2850      -> 2160
+    DiffNoseVelocityR0           5         -> 14
+    DiffNoseVelocityR1           5         -> 14
+    DiffNoseVelocityR2           5         -> 17
+    DiffNoseVelocityR3           5         -> 19
+    DiffNoseVelocityR4           5         -> 17
+    DiffNoseVelocityR5           5         -> 13
+    DiffNoseVelocityR6           5         -> 8
+    DiffNoseVelocityR7           4         -> 5
+    DiffNoseVelocityR8           4         -> 3
+    DiffNoseVelocityR9           4         -> 3
+    DriftPitchRate               1.5       -> 1.875
+    DriftSpeedDecR               150       -> 88
+
+    AddRotR
+    Value                        6.5       -> 0
+    Value 2                      7         -> 0
+    Value 3                      4         -> 0
+
+    SpeedRot1:
+    Value                        137.4     -> 104
+    SpeedRot2:
+    Value                        194.65    -> 155
+    SpeedRot3:
+    Value                        233.58    -> 207
+    SpeedRot4:
+    Value                        233.58    -> 204
+    SpeedRot5:
+    Value                        229       -> 170
+    SpeedRot6:
+    Value                        217.55    -> 127
+    SpeedRot7:
+    Value                        200.375   -> 85
+    SpeedRot8:
+    Value                        171.75    -> 64
+    SpeedRot9:
+    Value                        137.4     -> 42
+
+    RotGravR1:
+    Value                        17.5      -> 30
+    Value 2                      3.25      -> 3
+    RotGravR2:
+    Value                        15        -> 20
+    Value 2                      3         -> 2
+    RotGravR3:
+    Value                        10        -> 20
+    Value 2                      1.5       -> 2
+    RotGravR4:
+    Value                        10        -> 10
+    Value 2                      1.5       -> 1
+    RotGravR5:
+    Value                        10        -> 10
+    Value 2                      1.5       -> 1
+    RotGravR6:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR7:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR8:
+    Value                        10        -> 1
+    Value 2                      1.5       -> 0
+    RotGravR9:
+    Value                        7.5       -> 1
+    Value 2                      0.75      -> 0
 
 # Pawn 
 ### AcePlayerPawn 
