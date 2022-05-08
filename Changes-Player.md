@@ -8,8 +8,8 @@
     SpeedMax                     2300      -> 2200
     AcceleR                      2.1       -> 0.44
     PowerAfterBurnerR            1.2       -> 1.72
-    AltStallStart                11000     -> 20000
-    AltStall                     12000     -> 22000
+    AltStallStart                11000     -> 18000
+    AltStall                     12000     -> 20000
     SpeedGraph1                  160       -> 180
     SpeedGraph2                  240       -> 270
     SpeedGraph3                  600       -> 360
