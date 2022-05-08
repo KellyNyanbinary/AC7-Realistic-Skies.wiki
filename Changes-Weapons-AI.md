@@ -4,6 +4,8 @@ Based on AIM-9L Sidewinder.
 G loading: 40 Gs.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl.uasset`
 
+    TickDistanceUU               150000    -> N/A
+    FullEffectDistanceUU         15000     -> N/A
     MaxHomingAngle               60        -> 90
     MaxRotationAngle             30        -> 40
     HomingReductionInCloud       0.5       -> 0.3
@@ -17,7 +19,9 @@ G loading: 40 Gs.
     LifeTime                     11        -> 20
     LoadTime                     5         -> 8
     LockonRangeReductionInCloud  0.5       -> 0.2
-    FCSAngleLimit                45        -> 75
+    FCSAngleLimit                45        -> 60
+    FCSVolleyTime                2.5       -> 1
+    FCSVolleyFireInterval        2.5       -> 1
     FCSVolleyRestInterval        10        -> 4
     FCSActivationDist            25000     -> 30000
     HomingForesightAmount        N/A       -> 1
@@ -290,6 +294,13 @@ Based on AIM-9L Sidewinder.
 `Nimbus\Content\Blueprint\Weapons\AI\variation\wp_ally_mslX10.uasset`
     
     Damage                       400       -> N/A
+
+### MSL UAV
+Variation of MSL.  
+Based on AIM-9L Sidewinder.  
+`Nimbus\Content\Blueprint\Weapons\AI\variation\wp_msl_uav.uasset`
+    
+    MaxRotationAngle             15        -> N/A
 
 ### MSL SP Mission 2 Ally X20
 Variation of MSL.  
