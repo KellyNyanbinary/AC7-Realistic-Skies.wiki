@@ -52,44 +52,44 @@
     Value                        160       -> 73
 
     RotGravR0:
-    Value                        0         -> 
-    Value 2                      0         -> 
+    Value                        0         -> 36
+    Value 2                      0         -> 36
     Value 3                      0         -> 
     RotGravR1:
-    Value                        17.5      -> 
-    Value 2                      3.25      -> 
+    Value                        17.5      -> 36
+    Value 2                      3.25      -> 36
     Value 3                      0         -> 
     RotGravR2:
-    Value                        15        -> 
-    Value 2                      3         -> 
+    Value                        15        -> 36
+    Value 2                      3         -> 36
     Value 3                      0         -> 
     RotGravR3:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR4:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR5:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR6:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR7:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR8:
-    Value                        10        -> 
-    Value 2                      1.5       -> 
+    Value                        10        -> 36
+    Value 2                      1.5       -> 36
     Value 3                      0         -> 
     RotGravR9:
-    Value                        7.5       -> 
-    Value 2                      0.75      -> 
+    Value                        7.5       -> 36
+    Value 2                      0.75      -> 36
     Value 3                      0         -> 
 
 ### F-22A
