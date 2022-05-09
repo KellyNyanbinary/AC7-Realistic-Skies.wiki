@@ -175,8 +175,10 @@ Based on AK-630.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`  
 
     Export Information
-    3                            wp_gun_AAGun_C(0) -> wp_gun_AAGun_vessels_emitter_C(0)
-    4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
+    3:
+    ObjectName                   wp_gun_AAGun_C(0) -> wp_gun_AAGun_vessels_emitter_C(0)
+    4:
+    ObjectName                   Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_vessels_emitter_C(0)
 
     Damage                       5         -> 10
     SearchType                   N/A       -> EAttachedInterceptorWeaponSearchType(0) | EAttachedInterceptorWeaponSearchType::All(0)
@@ -382,8 +384,10 @@ Based on S-300 9M96E2.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls.uasset` 
 
     Export Information
-    1                            ms11_wp_vls_C(0) -> wp_ex02_vls_normal_C(0)
-    2                            Default__ms11_wp_vls_C(0) -> Default__wp_ex02_vls_normal_C(0)
+    1:
+    ObjectName                   ms11_wp_vls_C(0) -> wp_ex02_vls_normal_C(0)
+    2:
+    ObjectName                   Default__ms11_wp_vls_C(0) -> Default__wp_ex02_vls_normal_C(0)
 
 ### VLS 2 SP Mission 2
 Based on S-300 9M96E2.  
@@ -392,8 +396,10 @@ Based on S-300 9M96E2.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_2_normal.uasset` 
 
     Export Information
-    1                            ms11_wp_vls_2_C(0) -> wp_ex02_vls_2_normal_C(0)
-    2                            Default__ms11_wp_vls_2_C(0) -> Default__wp_ex02_vls_2_normal_C(0)
+    1:
+    ObjectName                   ms11_wp_vls_2_C(0) -> wp_ex02_vls_2_normal_C(0)
+    2:
+    ObjectName                   Default__ms11_wp_vls_2_C(0) -> Default__wp_ex02_vls_2_normal_C(0)
 
 ### VLS SP Mission 2 Easy
 Based on S-300 9M96E2.  
@@ -402,8 +408,10 @@ Based on S-300 9M96E2.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Variation\wp_ex02_vls_normal.uasset` 
 
     Export Information
-    1                            wp_ex02_vls_normal_C(0)          -> wp_ex02_vls_easy_C(0)
-    2                            Default__wp_ex02_vls_normal_C(0) -> Default__wp_ex02_vls_easy_C(0)
+    1:
+    ObjectName                   wp_ex02_vls_normal_C(0)          -> wp_ex02_vls_easy_C(0)
+    2:
+    ObjectName                   Default__wp_ex02_vls_normal_C(0) -> Default__wp_ex02_vls_easy_C(0)
 
 ### VLS 2 SP Mission 2 Easy
 Based on S-300 9M96E2.  
@@ -412,5 +420,7 @@ Based on S-300 9M96E2.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\ms11_wp_vls_2.uasset` 
 
     Export Information
-    1                            wp_ex02_vls_2_normal_C(0) -> wp_ex02_vls_2_easy_C(0)
-    2                            Default__wp_ex02_vls_2_normal_C(0) -> Default__wp_ex02_vls_2_easy_C(0)
+    1:
+    ObjectName                   wp_ex02_vls_2_normal_C(0) -> wp_ex02_vls_2_easy_C(0)
+    2:
+    ObjectName                   Default__wp_ex02_vls_2_normal_C(0) -> Default__wp_ex02_vls_2_easy_C(0)
