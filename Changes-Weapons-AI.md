@@ -109,8 +109,8 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     2: 
     ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
-    MaxHomingAngle               90        -> 120
-    MaxRotationAngle             35        -> 15
+    MaxHomingAngle               90        -> 90
+    MaxRotationAngle             35        -> 20
     HomingCloudThreshold         0.4       -> 0
     SpeedMaximum                 10200     -> 18000
     Acceleration                 3000      -> 2000 
@@ -125,6 +125,8 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     FCSActivationDist            38000     -> 300000
     HomingDelayFromStart         N/A       -> 1
     AccelerationDelayFromStart   N/A       -> 0.5
+    OmnidirectionalDuration      N/A       -> 3
+    OmnidirectionalAbility       N/A       -> 90
 
 ### VLS 2
 Based on S-300 9M96E2 but slower and more maneuverable.  
