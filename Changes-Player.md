@@ -166,7 +166,7 @@
     DriftSpeedDecR               150       -> 30
 
     AddRotR
-    Value                        6.5       -> 8.9
+    Value                        6.5       -> 7.4
     Value 2                      7         -> 7
     Value 3                      4         -> 4
 
