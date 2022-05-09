@@ -77,6 +77,7 @@ Based on 9K33 Osa.
 
 ### VLS
 Based on S-300 9M96E2.  
+G loading: 30 Gs.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
 
     /*
@@ -108,34 +109,36 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     2: 
     ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
-    MaxRotationAngle             35        -> 30
+    MaxRotationAngle             35        -> 15
     HomingCloudThreshold         0.4       -> 0
-    SpeedMaximum                 10200     -> 12000
+    SpeedMaximum                 10200     -> 18000
     Acceleration                 3000      -> 2000 
     InitialSpeed                 1000      -> 500  
-    Damage                       80        -> 120  
+    Damage                       80        -> 240  
     LifeTime                     20        -> 40  
     FCSAngleLimit                30        -> 180
-    LockonRange                  30000     -> 300000
+    LockonRange                  30000     -> 350000
     FCSVolleyTime                5         -> 2
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        10        -> 4
-    FCSActivationDist            38000     -> 250000
+    FCSActivationDist            38000     -> 300000
     HomingDelayFromStart         N/A       -> 1
 
 
 ### VLS 2
-Based on S-300 9M96E2.  
+Based on S-300 9M96E2 but slower and more maneuverable.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
     
     OmnidirectionalAbility       112       -> N/A
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
-    MaxRotationAngle             43        -> 120
-    Acceleration                 1111.111  -> N/A
+    MaxRotationAngle             43        -> 30
+    HomingDelayFromStart         0.7       -> 0.5
+    Acceleration                 1111.111  -> 2500
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
-    Damage                       N/A       -> 80
+    Damage                       N/A       -> 120
+    SpeedMaximum                 N/A       -> 12000
 
 ### Gun
 Based on M61 vulcan cannon.  
