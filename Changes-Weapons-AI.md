@@ -79,6 +79,7 @@ Based on 9K33 Osa.
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
 
+    /*
     OmnidirectionalDuration      3.3       -> N/A
     OmnidirectionalAbility       135       -> N/A
     MaxHomingAngle               90        -> 120
@@ -97,6 +98,15 @@ Based on S-300 9M96E2.
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        9         -> 4
     FCSActivationDist            38000     -> 250000 
+    */ 
+
+Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
+
+    Export Information
+    1: 
+    ObjectName                   wp_msl_SAM_C -> wp_vls_C
+    2: 
+    ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
 ### VLS 2
 Based on S-300 9M96E2.  
@@ -153,8 +163,10 @@ Based on main guns on ZSU-23-4 Shilka.
 Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_gun_AAGun.uasset`  
 
     Export Information
-    3                            wp_gun_AAGun_C(0) -> wp_gun_AAGun_emitter_C(0)
-    4                            Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_emitter_C(0) 
+    3:
+    ObjectName                   wp_gun_AAGun_C(0) -> wp_gun_AAGun_emitter_C(0)
+    4:
+    ObjectName                   Default__wp_gun_AAGun_C(0) -> Default__wp_gun_AAGun_emitter_C(0) 
 
 ### AA Gun Vessel Emitter
 Based on AK-630.  
