@@ -108,6 +108,22 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     2: 
     ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
+    MaxRotationAngle             35        -> 30
+    HomingCloudThreshold         0.4       -> 0
+    SpeedMaximum                 10200     -> 12000
+    Acceleration                 3000      -> 2000 
+    InitialSpeed                 1000      -> 500  
+    Damage                       80        -> 120  
+    LifeTime                     20        -> 40  
+    FCSAngleLimit                30        -> 180
+    LockonRange                  30000     -> 300000
+    FCSVolleyTime                5         -> 2
+    FCSVolleyFireInterval        5         -> 1
+    FCSVolleyRestInterval        10        -> 4
+    FCSActivationDist            38000     -> 250000
+    HomingDelayFromStart         N/A       -> 1
+
+
 ### VLS 2
 Based on S-300 9M96E2.  
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls_2.uasset`
