@@ -152,11 +152,11 @@
     SpeedGraph7                  2200      -> 1080
     SpeedGraph8                  2600      -> 1440
     SpeedGraph9                  2850      -> 2160
-    DiffNoseVelocityR0           5         -> 12
-    DiffNoseVelocityR1           5         -> 12
-    DiffNoseVelocityR2           5         -> 14
-    DiffNoseVelocityR3           5         -> 17
-    DiffNoseVelocityR4           5         -> 17
+    DiffNoseVelocityR0           5         -> 10
+    DiffNoseVelocityR1           5         -> 10
+    DiffNoseVelocityR2           5         -> 12
+    DiffNoseVelocityR3           5         -> 14
+    DiffNoseVelocityR4           5         -> 16
     DiffNoseVelocityR5           5         -> 13
     DiffNoseVelocityR6           5         -> 8
     DiffNoseVelocityR7           4         -> 5
@@ -171,13 +171,13 @@
     Value 3                      4         -> 4
 
     SpeedRot1:
-    Value                        137.4     -> 89
+    Value                        137.4     -> 74
     SpeedRot2:
-    Value                        194.65    -> 133
+    Value                        194.65    -> 111
     SpeedRot3:
-    Value                        233.58    -> 178
+    Value                        233.58    -> 148
     SpeedRot4:
-    Value                        233.58    -> 204
+    Value                        233.58    -> 185
     SpeedRot5:
     Value                        229       -> 170
     SpeedRot6:
