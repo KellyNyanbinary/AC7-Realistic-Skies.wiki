@@ -152,10 +152,10 @@
     SpeedGraph7                  2200      -> 1080
     SpeedGraph8                  2600      -> 1440
     SpeedGraph9                  2850      -> 2160
-    DiffNoseVelocityR0           5         -> 14
-    DiffNoseVelocityR1           5         -> 14
-    DiffNoseVelocityR2           5         -> 17
-    DiffNoseVelocityR3           5         -> 19
+    DiffNoseVelocityR0           5         -> 12
+    DiffNoseVelocityR1           5         -> 12
+    DiffNoseVelocityR2           5         -> 14
+    DiffNoseVelocityR3           5         -> 17
     DiffNoseVelocityR4           5         -> 17
     DiffNoseVelocityR5           5         -> 13
     DiffNoseVelocityR6           5         -> 8
@@ -163,19 +163,19 @@
     DiffNoseVelocityR8           4         -> 3
     DiffNoseVelocityR9           4         -> 3
     DriftPitchRate               1.5       -> 1.875
-    DriftSpeedDecR               150       -> 88
+    DriftSpeedDecR               150       -> 30
 
     AddRotR
-    Value                        6.5       -> 10.4
+    Value                        6.5       -> 8.9
     Value 2                      7         -> 7
     Value 3                      4         -> 4
 
     SpeedRot1:
-    Value                        137.4     -> 104
+    Value                        137.4     -> 89
     SpeedRot2:
-    Value                        194.65    -> 155
+    Value                        194.65    -> 133
     SpeedRot3:
-    Value                        233.58    -> 207
+    Value                        233.58    -> 178
     SpeedRot4:
     Value                        233.58    -> 204
     SpeedRot5:
