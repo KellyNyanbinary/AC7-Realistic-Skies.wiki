@@ -109,7 +109,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     2: 
     ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
-    MaxHomingAngle               90        -> 90
+    MaxHomingAngle               90        -> 150
     MaxRotationAngle             35        -> 20
     HomingCloudThreshold         0.4       -> 0
     SpeedMaximum                 10200     -> 18000
