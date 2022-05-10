@@ -217,6 +217,89 @@
     Value                        7.5       -> 1
     Value 2                      0.75      -> 0
 
+### Su-33
+`Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_su33.uasset`  
+
+    SpeedBreak                   2900      -> 2530
+    SpeedMax                     2600      -> 2300
+    AcceleR                      2.35      -> 0.52
+    PowerAfterBurnerR            1.5       -> 1.67
+    AltStallStart                11000     -> 17000
+    AltStall                     12000     -> 19000
+    SpeedGraph1                  160       -> 180
+    SpeedGraph2                  240       -> 270
+    SpeedGraph3                  600       -> 360
+    SpeedGraph4                  1000      -> 450
+    SpeedGraph5                  1400      -> 540
+    SpeedGraph6                  1800      -> 720
+    SpeedGraph7                  2200      -> 1080
+    SpeedGraph8                  2650      -> 1440
+    SpeedGraph9                  2950      -> 2160
+    DiffNoseVelocityR0           5         -> 7
+    DiffNoseVelocityR1           5         -> 7
+    DiffNoseVelocityR2           5         -> 9
+    DiffNoseVelocityR3           5         -> 10
+    DiffNoseVelocityR4           5         -> 11
+    DiffNoseVelocityR5           5         -> 12
+    DiffNoseVelocityR6           5         -> 9
+    DiffNoseVelocityR7           4         -> 5
+    DiffNoseVelocityR8           4         -> 3
+    DiffNoseVelocityR9           4         -> 3
+    DriftPitchRate               1.45       -> 1.455
+    DriftSpeedDecR               150       -> 30
+
+    AddRotR
+    Value                        8.5       -> 6.9
+    Value 2                      8         -> 8
+    Value 3                      6.5       -> 6.5
+
+    SpeedRot1:
+    Value                        129.25    -> 69
+    SpeedRot2:
+    Value                        188       -> 104
+    SpeedRot3:
+    Value                        235       -> 139
+    SpeedRot4:
+    Value                        233       -> 173
+    SpeedRot5:
+    Value                        240.875   -> 208
+    SpeedRot6:
+    Value                        240.875   -> 174
+    SpeedRot7:
+    Value                        211.5     -> 116
+    SpeedRot8:
+    Value                        188       -> 87
+    SpeedRot9:
+    Value                        152.75    -> 58
+
+    RotGravR1:
+    Value                        17.5      -> 20
+    Value 2                      3.25      -> 2
+    RotGravR2:
+    Value                        15        -> 10
+    Value 2                      3         -> 1
+    RotGravR3:
+    Value                        10        -> 10
+    Value 2                      1.5       -> 1
+    RotGravR4:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR5:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR6:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR7:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR8:
+    Value                        10        -> 1
+    Value 2                      1.5       -> 0
+    RotGravR9:
+    Value                        7.5       -> 1
+    Value 2                      0.75      -> 0
+
 # Pawn 
 ### AcePlayerPawn 
 `Nimbus\Content\Blueprint\Player\Pawn\AcePlayerPawn.uasset` 
