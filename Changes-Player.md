@@ -260,7 +260,7 @@
     SpeedRot3:
     Value                        235       -> 139
     SpeedRot4:
-    Value                        233       -> 173
+    Value                        235       -> 173
     SpeedRot5:
     Value                        240.875   -> 208
     SpeedRot6:
