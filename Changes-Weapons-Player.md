@@ -463,6 +463,7 @@ Based on M61 Vulcan cannon.
     SpeedInitial                 13888.89  -> 10500    
     LifeTime                     1.224     -> 3  
     LoadTime                     0.05      -> 0.01  
+    FreefallAcceleration         N/A       -> 980
 
 ### Machine Gun Pod
 Based on M61 Vulcan cannon.  
