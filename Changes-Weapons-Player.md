@@ -331,7 +331,7 @@ Based on CBU-87 bomb.
     ChildInitialSpeed            555.5555  -> 500  
     InitialSpeed                 694.4445  -> 0  
     FreefallAcceleration         735       -> 980
-    Damage                       40        -> 600
+    Damage                       40        -> 60
     MaxLoadedCount               2         -> 64 
 
 #### SFFS Child
