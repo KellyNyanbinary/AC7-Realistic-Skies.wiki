@@ -1,6 +1,89 @@
 # Capabilities 
 [Reference](https://docs.google.com/spreadsheets/d/1NSXrWD5KA8KZ6nbbdf1ryR93VutneGmJk_QwgeHGUd0/edit?usp=sharing)   
 
+### F-15C
+`Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f15c.uasset`  
+
+    SpeedBreak                   3200      -> 2921
+    SpeedMax                     2950      -> 2655
+    AcceleR                      2.5       -> 0.51
+    PowerAfterBurnerR            1.5       -> 1.62
+    AltStallStart                11000     -> 20000
+    AltStall                     12000     -> 22000
+    SpeedGraph1                  160       -> 180
+    SpeedGraph2                  240       -> 270
+    SpeedGraph3                  600       -> 360
+    SpeedGraph4                  1000      -> 450
+    SpeedGraph5                  1500      -> 540
+    SpeedGraph6                  2000      -> 720
+    SpeedGraph7                  2500      -> 1080
+    SpeedGraph8                  2950      -> 1440
+    SpeedGraph9                  3200      -> 2160
+    DiffNoseVelocityR0           5         -> 6
+    DiffNoseVelocityR1           5         -> 6
+    DiffNoseVelocityR2           5         -> 8
+    DiffNoseVelocityR3           5         -> 9
+    DiffNoseVelocityR4           5         -> 10
+    DiffNoseVelocityR5           5         -> 11
+    DiffNoseVelocityR6           5         -> 10
+    DiffNoseVelocityR7           4         -> 5
+    DiffNoseVelocityR8           4         -> 4
+    DiffNoseVelocityR9           4         -> 4
+    DriftPitchRate               1.5       -> 1.5
+    DriftSpeedDecR               150       -> 50
+
+    AddRotR
+    Value                        6.5       -> 5.9
+    Value 2                      7         -> 7
+    Value 3                      5.5       -> 5.5
+
+    SpeedRot1:
+    Value                        128.7     -> 59
+    SpeedRot2:
+    Value                        187.2     -> 89
+    SpeedRot3:
+    Value                        234       -> 118
+    SpeedRot4:
+    Value                        234       -> 148
+    SpeedRot5:
+    Value                        239.85    -> 178
+    SpeedRot6:
+    Value                        239.85    -> 187
+    SpeedRot7:
+    Value                        210.6     -> 125
+    SpeedRot8:
+    Value                        187.2     -> 94
+    SpeedRot9:
+    Value                        152.1     -> 62
+
+    RotGravR1:
+    Value                        17.5      -> 20
+    Value 2                      3.75      -> 2
+    RotGravR2:
+    Value                        15        -> 10
+    Value 2                      3         -> 1
+    RotGravR3:
+    Value                        10        -> 10
+    Value 2                      1.5       -> 1
+    RotGravR4:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR5:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR6:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR7:
+    Value                        10        -> 5
+    Value 2                      1.5       -> 0.5
+    RotGravR8:
+    Value                        10        -> 1
+    Value 2                      1.5       -> 0
+    RotGravR9:
+    Value                        7.5       -> 1
+    Value 2                      0.75      -> 0
+
 ### F-16C
 `Nimbus\Content\Blueprint\Player\Capabilities\PlayerPlaneConfig_f16c.uasset`  
 
@@ -18,7 +101,7 @@
     SpeedGraph6                  1750      -> 720
     SpeedGraph7                  2100      -> 1080
     SpeedGraph8                  2400      -> 1440
-    SpeedGraph9                  3600      -> 2160
+    SpeedGraph9                  2600      -> 2160
     DiffNoseVelocityR0           5         -> 5
     DiffNoseVelocityR1           5         -> 5
     DiffNoseVelocityR2           5         -> 6
