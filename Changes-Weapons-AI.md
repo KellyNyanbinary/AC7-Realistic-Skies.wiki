@@ -60,6 +60,7 @@ Based on 9K33 Osa.
 ### Arsenal Bird AAM
 `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_aias_aam.uasset`
 
+    /* 
     TickDistanceUU               50000     -> 500000
     MaxRotationAngle             50        -> 40
     HomingReductionInCloud       0.3       -> 0
@@ -74,6 +75,23 @@ Based on 9K33 Osa.
     FCSActivationDist            40000     -> 250000
     HomingForesightAmount        N/A       -> 1
     FCSForesightAmount           N/A       -> 1
+    */
+
+Replaced with revised `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
+
+    Export Information
+    1: 
+    ObjectName                   wp_vls_C -> wp_aias_aam_C
+    2: 
+    ObjectName                   Default__wp_vls_C -> Default__wp_aias_aam_C
+
+    MaxRotationAngle             30        -> 40
+    WeaponID: 
+    Value 2                      EWeaponID::WID_AI_vls -> EWeaponID::WID_AI_aias_aam
+    FCSAngleLimit                180       -> 120
+    FCSVolleyTime                2         -> 1
+    HomingDelayFromStart         1         -> N/A
+    AccelerationDelayFromStart   0.5       -> N/A
 
 ### VLS
 Based on S-300 9M96E2.  
@@ -110,11 +128,13 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     ObjectName                   Default__wp_msl_SAM_C -> Default__wp_vls_C
 
     MaxHomingAngle               90        -> 150
-    MaxRotationAngle             35        -> 20
+    MaxRotationAngle             35        -> 30
     HomingCloudThreshold         0.4       -> 0
     SpeedMaximum                 10200     -> 18000
     Acceleration                 3000      -> 2000 
     InitialSpeed                 1000      -> 500  
+    WeaponID: 
+    Value 2                      EWeaponID::WID_AI_sam -> EWeaponID::WID_AI_vls
     Damage                       80        -> 240  
     LifeTime                     20        -> 40  
     FCSAngleLimit                30        -> 180
@@ -135,7 +155,7 @@ Based on S-300 9M96E2 but slower and more maneuverable.
     OmnidirectionalAbility       112       -> N/A
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
-    MaxRotationAngle             43        -> 30
+    MaxRotationAngle             43        -> 40
     HomingDelayFromStart         0.7       -> 0.5
     Acceleration                 1111.111  -> 2500
     LockonRange                  N/A       -> 160000
