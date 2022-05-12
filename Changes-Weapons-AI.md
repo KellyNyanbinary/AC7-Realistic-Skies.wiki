@@ -90,7 +90,6 @@ Replaced with revised `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_vls.uasset`
     Value 2                      EWeaponID::WID_AI_vls -> EWeaponID::WID_AI_aias_aam
     FCSAngleLimit                180       -> 120
     FCSVolleyTime                2         -> 1
-    HomingDelayFromStart         1         -> N/A
     AccelerationDelayFromStart   0.5       -> N/A
 
 ### VLS
@@ -129,7 +128,7 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
 
     MaxHomingAngle               90        -> 150
     MaxRotationAngle             35        -> 30
-    HomingCloudThreshold         0.4       -> 0
+    HomingCloudThreshold         0.4       -> N/A
     SpeedMaximum                 10200     -> 18000
     Acceleration                 3000      -> 2000 
     InitialSpeed                 1000      -> 500  
@@ -143,7 +142,6 @@ Replaced with `Nimbus\Content\Blueprint\Weapons\AI\Base\wp_msl_SAM.uasset`
     FCSVolleyFireInterval        5         -> 1
     FCSVolleyRestInterval        10        -> 4
     FCSActivationDist            38000     -> 300000
-    HomingDelayFromStart         N/A       -> 1
     AccelerationDelayFromStart   N/A       -> 0.5
     OmnidirectionalDuration      N/A       -> 3
     OmnidirectionalAbility       N/A       -> 90
@@ -156,7 +154,6 @@ Based on S-300 9M96E2 but slower and more maneuverable.
     FullEffectDistanceUU         500       -> N/A
     MaxHomingAngle               75        -> N/A
     MaxRotationAngle             43        -> 40
-    HomingDelayFromStart         0.7       -> 0.5
     Acceleration                 1111.111  -> 2500
     LockonRange                  N/A       -> 160000
     FCSActivationDist            N/A       -> 150000 
