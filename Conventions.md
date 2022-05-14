@@ -26,14 +26,16 @@ Lockon angle:
 Ship health: `50 * displacement (tons) ^ 0.5 rounded up to the nearest 100`.  
 Ship points: `20 * displacement (tons) ^ 0.6 rounded up to the nearest 100`.  
 
-Bombs deal approximately `10 * warhead mass in kg`.  
-Damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration bombs. 
 
-Missiles deal `10 * warhead mass in kg` if no AoE, `5 * warhead mass in kg` if normal blast radius, `8 * warhead mass in kg` if penetration missile. 
-Explosion radius in meters is approximate `warhead mass in kg` or `0.5 * warhead mass in kg` for penetration missiles. 
+# Damage
+Bombs deal approximately `10 * warhead mass in kg`.  
+Damage radius in meters is approximate `2 * warhead mass in kg` or `warhead mass in kg` for penetration bombs.  
+
+Missiles deal `10 * warhead mass in kg` if no AoE, `5 * warhead mass in kg` if normal blast radius, `8 * warhead mass in kg` if penetration missile.  
+Explosion radius in meters is approximate `warhead mass in kg` or `0.5 * warhead mass in kg` for penetration missiles.  
 The area of effect damage is `5 * warhead mass in kg` for normal missiles and `2 * warhead mass in kg` for penetration missiles. 
 
-# Weapon Durability Config: 
+# Weapon Durability Config
 
     Category01: fragmentation (MSL)
     100 against planes, 50 against light armor, 25 against tough armor
@@ -79,6 +81,6 @@ The area of effect damage is `5 * warhead mass in kg` for normal missiles and `2
     Category15: UAV
     100 against planes, 75 against light armor, 50 against tough armor 
 
-# Misc: 
+# Misc
 Mach 1 ~= 340 m/s  
 4 s per air-to-air missile load
